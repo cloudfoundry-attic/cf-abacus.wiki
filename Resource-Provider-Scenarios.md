@@ -31,18 +31,29 @@ I am a service provider and like to meter usage of my service. The service is a 
 
 Fields:
 * `"organization_id": "us-south:54257f98-83f0-4eca-ae04-9ea35277a538"`
+
    Can be broken into:
    * us-south: datacenter or CF installation name. The schema is optional
    * 54257f98-83f0-4eca-ae04-9ea35277a538: GUID of the consumer's `shop` organization
+
 * `"space_id": "d98b5916-3c77-44b9-ac12-04456df23eae"`
+
    GUID of the consumer's `cart` space (under `shop` organization)
+
 * `"consumer_id": "app:d98b5916-3c77-44b9-ac12-045678edabae"`
+
    GUID of the consumer's `emporiumify` application
+
 * `"resource_id": "mongodb"`
+
    mongodb Resource Provider ID
+
 * `"plan_id": "basic"`
+
    Resource Provider (mongodb) plan ID
+
 * `"resource_instance_id": "d98b5916-3c77-44b9-ac12-04d61c7a4eae"`
+
    ID of the resource used. We are using MongoDB database, so this can be the ID of the database (or service instance) created for us.
 
 # Multi-tenant application 
