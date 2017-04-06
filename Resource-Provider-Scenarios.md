@@ -1,9 +1,9 @@
 This page lists Resource Provider scenarios and the recommended [usage documents](./Resource-usage-document) to use:
-* **[Resource/Service provider](#resourceservice-provider)** - CF Broker
+* **[Service provider](#service-provider)** - CF Broker
 * **[Multi-tenant application](#multi-tenant-application)** - Application with users
 * **[Multi-tenant Service Provider](#multi-tenant-service-provider)** - Application with users acting as Broker
 
-# Resource/Service provider
+# Service provider
 
 I am a service provider and like to meter usage of my service. The service is a CF service which is consumed via Service Broker API.
 
