@@ -57,10 +57,66 @@ Fields:
 
    ID of the MongoDB database (or service instance) created for us.
 
-# Multi-tenant application 
-**Description:** I like to meter data of my multi-tenant application. Application is called by a consumer tenant who does not necessarily has an org/space. Consumer calls app with a tenant-specific URL, API key or OAuth scope to identify itself.
+*  `"measured_usage"`
 
-**Usage document:**
+   KiB of storage used in the database
+
+# Multi-tenant application 
+
+I like to meter data of my multi-tenant application. Application is called by a consumer tenant who does not necessarily has an org/space. Consumer calls app with a tenant-specific URL, API key or OAuth scope to identify itself.
+
+## Agents
+**Resource provider** runs as the `emporiumify` application in organization `shop`, space `cart`. It provides marketplace services to end-users.
+
+**Consumers** access the `emporiumify` application to add items to the marketplace so end-users can add them to cart and buy them.
+
+## Usage document
+
+```
+{
+  "start": 1396421450000,
+  "end": 1396421451000,
+  "organization_id": "us-south:54257f98-83f0-4eca-ae04-9ea35277a538",
+  "space_id": "d98b5916-3c77-44b9-ac12-04456df23eae",
+  "consumer_id": "app:d98b5916-3c77-44b9-ac12-045678edabae",
+  "resource_id": "emporiumify",
+  "plan_id": "shared",
+  "resource_instance_id": "customer:d98b5916-3c77-44b9-ac12-04d61c7a4eae",
+  "measured_usage": [
+    {
+      "measure": "storage",
+      "quantity": 145
+    }
+  ]
+}
+```
+
+Fields:
+* `"organization_id": "us-south:54257f98-83f0-4eca-ae04-9ea35277a538"`
+
+   Can be broken into:
+   * us-south: datacenter or CF installation name. The schema is optional
+   * 54257f98-83f0-4eca-ae04-9ea35277a538: GUID of the consumer's `shop` organization
+
+* `"space_id": "d98b5916-3c77-44b9-ac12-04456df23eae"`
+
+   GUID of the consumer's `cart` space (under `shop` organization)
+
+* `"consumer_id": "app:d98b5916-3c77-44b9-ac12-045678edabae"`
+
+   GUID of the consumer's `emporiumify` application (under `shop/cart`)
+
+* `"resource_id": "emporiumify"`
+
+   Our `emporiumify` application ID, as Abacus resource provider
+
+* `"plan_id": "shared"`
+
+   `emporiumify` plan id. Used to identify which plan to use
+
+* `"resource_instance_id": "customer:d98b5916-3c77-44b9-ac12-04d61c7a4eae"`
+
+   ID of the `emporiumify` app customer. 
 
 # Multi-tenant Service provider
 **Description:** Multi-tenant application, that is also exposed as a service.
