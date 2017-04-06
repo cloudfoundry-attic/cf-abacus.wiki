@@ -8,7 +8,7 @@ See https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/api.md#m
 
 If Abacus is secured you'll need to obtain an OAuth token with the correct scope first.
 
-#  Document
+#  Document structure
 
 ## Payload
 The body of the insert/POST request looks like this:
