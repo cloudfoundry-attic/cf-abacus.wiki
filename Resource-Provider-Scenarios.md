@@ -6,6 +6,7 @@ I am a service provider and like to meter usage of my service. The service is a 
 
 ## Agents
 **Resource provider** runs in organization `services` and space `mongodb`. Provides mongodb databases as CF service instances.
+
 **Consumer** runs as the `emporiumify` application in organization `shop`, space `cart`. It stores items added in the cart in different mongodb collections, all in the same database.
 
 ## Usage document
@@ -46,15 +47,15 @@ Fields:
 
 * `"resource_id": "mongodb"`
 
-   mongodb Resource Provider ID
+   MongoDB Resource Provider ID
 
 * `"plan_id": "basic"`
 
-   Resource Provider (mongodb) plan ID
+   Resource Provider (MongoDB) plan ID
 
 * `"resource_instance_id": "d98b5916-3c77-44b9-ac12-04d61c7a4eae"`
 
-   ID of the resource used. We are using MongoDB database, so this can be the ID of the database (or service instance) created for us.
+   ID of the MongoDB database (or service instance) created for us.
 
 # Multi-tenant application 
 **Description:** I like to meter data of my multi-tenant application. Application is called by a consumer tenant who does not necessarily has an org/space. Consumer calls app with a tenant-specific URL, API key or OAuth scope to identify itself.
