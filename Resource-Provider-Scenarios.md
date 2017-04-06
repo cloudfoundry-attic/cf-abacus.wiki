@@ -1,4 +1,7 @@
-This page lists Resource Provider scenarios and the proposed [usage documents](./Resource-usage-document) to use.
+This page lists Resource Provider scenarios and the recommended [usage documents](./Resource-usage-document) to use:
+* **[Resource/Service provider](#resourceservice-provider)** - CF Broker
+* **[Multi-tenant application](#multi-tenant-application)** - Application with users
+* **[Multi-tenant Service Provider](#multi-tenant-service-provider)** - Application with users acting as Broker
 
 # Resource/Service provider
 
@@ -118,7 +121,7 @@ Fields:
 
    ID of the `emporiumify` app customer. 
 
-# Multi-tenant Service provider
+# Multi-tenant Service Provider
 
 Multi-tenant application, that is also exposed as a service.
 
