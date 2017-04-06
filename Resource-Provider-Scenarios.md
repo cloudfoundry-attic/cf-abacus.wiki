@@ -108,7 +108,7 @@ Fields:
 
 * `"resource_id": "emporiumify"`
 
-   Our `emporiumify` application ID, as Abacus resource provider
+   Our `emporiumify` Abacus resource provider ID
 
 * `"plan_id": "shared"`
 
@@ -119,6 +119,67 @@ Fields:
    ID of the `emporiumify` app customer. 
 
 # Multi-tenant Service provider
-**Description:** Multi-tenant application, that is also exposed as a service.
 
-**Usage document:**
+Multi-tenant application, that is also exposed as a service.
+
+## Agents
+**Resource provider** runs as the `emporiumify` application in organization `shop`, space `cart`. It provides:
+* marketplace services to end-users
+* service instances (and REST API) to applications in CF via Service Broker API
+
+**Consumers**:
+* access the `emporiumify` application to add items to the marketplace so end-users can add them to cart and buy them
+* creates service instance in organization `extensions`, space `thirdparty` and binds it to app `amazon`. Then it uses the REST API of `emporiumify`
+
+## Usage document
+
+The `emporiumify` Resource Provider must submit **two kinds of documents** based on the user:
+
+### Consumers
+Same as [Multi-tenant app](#usage-document-1).
+
+### Service instance
+Similar to [Resource provider](#usage-document):
+```
+{
+  "start": 1396421450000,
+  "end": 1396421451000,
+  "organization_id": "3612bfbe-a521-4a95-84e0-18a04cc42c5e",
+  "space_id": "8140eda1-bdc6-40ff-8dce-91248614dca8",
+  "consumer_id": "app:8343d7b6-a3f7-433b-8461-28512d333282",
+  "resource_id": "emporiumify",
+  "plan_id": "broker",
+  "resource_instance_id": "app:8343d7b6-a3f7-433b-8461-28512d333282",
+  "measured_usage": [
+    {
+      "measure": "storage",
+      "quantity": 145
+    }
+  ]
+}
+```
+Fields:
+* `"organization_id": "3612bfbe-a521-4a95-84e0-18a04cc42c5e"`
+
+   GUID of the `extensions` organization.
+
+* `"space_id": "8140eda1-bdc6-40ff-8dce-91248614dca8"`
+
+   GUID of the `thirdparty` space (under `extensions` organization)
+
+* `"consumer_id": "app:8343d7b6-a3f7-433b-8461-28512d333282"`
+
+   GUID of the consumer's `amazon` application (under `extensions/thirdparty`)
+
+* `"resource_id": "emporiumify"`
+
+   Our `emporiumify` Abacus resource provider ID
+
+* `"plan_id": "shared"`
+
+   `broker` plan id. Used to identify a new plan that takes into account the broker use case
+
+* `"resource_instance_id": "app:8343d7b6-a3f7-433b-8461-28512d333282"`
+
+   ID of the `amazon` app that uses our `emporiumify` service. 
+
