@@ -8,9 +8,9 @@ See https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/api.md#m
 
 If Abacus is secured you'll need to obtain an OAuth token with the correct scope first.
 
-#  Document payload
+#  Document
 
-## Body
+## Payload
 The body of the insert/POST request looks like this:
 
 ```json
@@ -39,28 +39,43 @@ The body of the insert/POST request looks like this:
 ## Used fields
 
 ### Temporal
-* start
- Start timestamp of the usage. Milliseconds
-* end
- End timestamp of the usage. Milliseconds 
+* **start**
+
+   Start timestamp of the usage. Milliseconds
+
+* **end**
+
+   End timestamp of the usage. Milliseconds 
 
 ### Resource hierarchy
-* organization_id
- Organization GUID of the consuming application
-* space_id
- Space GUID of the consuming application
-* consumer_id
- GUID of the application or entity (VM, DB, API) that consumes the resources.
-* resource_id
- ID of the resource ("object-storage" or "7971aac1-8e39-46e4-91de-41cda206f782"), that is consumed
-* plan_id
- Resource Provider can support multiple plans, like "free", "prepaid"
-* resource_instance_id
- Resources can have instances (DB tables/schemes, CPU core, etc.). Can be used to sub-structuring the usage data
+* **organization_id**
+
+   Organization GUID of the consuming application
+
+* **space_id**
+
+   Space GUID of the consuming application
+
+* **consumer_id**
+
+   GUID of the application or entity (VM, DB, API) that consumes the resources.
+
+* **resource_id**
+
+   ID of the resource ("object-storage" or "7971aac1-8e39-46e4-91de-41cda206f782"), that is consumed
+
+* **plan_id**
+
+   Resource Provider can support multiple plans, like "free", "prepaid"
+
+* **resource_instance_id**
+
+   Resources can have instances (DB tables/schemes, CPU core, etc.). Can be used to sub-structuring the usage data
 
 ### Measures
-* measured_usage
- Array of `measure` and `quantity` pairs
+* **measured_usage**
+
+   Array of `measure` and `quantity` pairs
 
 Usually all measures are mandatory since we consider the metrics to be built by all of the measures.
 
