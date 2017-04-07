@@ -42,13 +42,17 @@ Fields:
    * us-south: datacenter or CF installation name. The schema is optional
    * 54257f98-83f0-4eca-ae04-9ea35277a538: GUID of the consumer's `shop` organization
 
+   If the service provider knows the tenant of the applications using this service (tenant-aware) he can use appropriate schema instead `tenant:54257f98-83f0-4eca-ae04-9ea35277a538`.
+
 * `"space_id": "d98b5916-3c77-44b9-ac12-04456df23eae"`
 
    GUID of the consumer's `cart` space (under `shop` organization)
 
 * `"consumer_id": "app:d98b5916-3c77-44b9-ac12-045678edabae"`
 
-   GUID of the consumer's `emporiumify` application
+   Can be either:
+   * consumer's `emporiumify` application GUID
+   * service binding GUID if no application data is available (in case service key is used)
 
 * `"resource_id": "mongodb"`
 
