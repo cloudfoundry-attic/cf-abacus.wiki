@@ -1,7 +1,6 @@
 This page lists Resource Provider scenarios and the recommended [usage documents](./Resource-usage-document) to use:
 * **[Service provider](#service-provider)** - CF Broker
 * **[Multi-tenant application](#multi-tenant-application)** - Application with users
-* **[Multi-tenant Service Provider](#multi-tenant-service-provider)** - Application with users acting as Broker
 
 # Service provider
 
