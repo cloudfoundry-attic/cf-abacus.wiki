@@ -7,7 +7,7 @@ This page lists Resource Provider scenarios and the recommended [usage documents
 
 I am a service provider and like to meter usage of my service. The service is a CF service which is consumed via Service Broker API.
 
-![Service provider](images/service-provider.png)
+[[/images/service-provider.png|Service Provider]]
 
 ## Agents
 **Resource provider** runs in organization `services` and space `mongodb`. Provides mongodb databases as CF service instances.
