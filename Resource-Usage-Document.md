@@ -56,11 +56,11 @@ The body of the insert/POST request looks like this:
 
 * **space_id**
 
-   Space GUID of the consuming application
+   Space GUID of the consuming application. Own GUID available in `VCAP_APPLICATION`
 
 * **consumer_id**
 
-   GUID of the application or entity (VM, DB, API) that consumes the resources.
+   GUID of the application or entity (VM, DB, API) that consumes the resources. Own GUID available in `VCAP_APPLICATION`
 
 * **resource_id**
 
