@@ -66,9 +66,11 @@ Fields:
 
    KiB of storage used in the database
 
-# Multi-tenant application 
+# Multi-tenant Application 
 
 I like to meter data of my multi-tenant application. Application is called by a consumer tenant who does not necessarily has an org/space. Consumer calls app with a tenant-specific URL, API key or OAuth scope to identify itself.
+
+[[/images/multi-tenant-app.png|Multi-tenant Application]]
 
 ## Agents
 **Resource provider** runs as the `emporiumify` application in organization `shop`, space `cart`. It provides marketplace services to end-users.
@@ -126,6 +128,8 @@ Fields:
 # Multi-tenant Service Provider
 
 Multi-tenant application, that is also exposed as a service.
+
+[[/images/multi-tenant-service-provider.png|Multi-tenant Service Provider]]
 
 ## Agents
 **Resource provider** runs as the `emporiumify` application in organization `shop`, space `cart`. It provides:
