@@ -50,7 +50,9 @@ The body of the insert/POST request looks like this:
 ### Resource hierarchy
 * **organization_id**
 
-   Usually organization GUID of the consuming application. Since organization GUID can be uniquely identified by using the space GUID this field can be used to identify consumers not part of CF hierarchy instead.
+   Usually organization GUID of the consuming application. 
+
+   Since organization GUID can be uniquely identified by using the space GUID this field can be used to identify consumers not part of CF hierarchy instead.
 
 * **space_id**
 
