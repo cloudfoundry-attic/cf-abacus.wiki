@@ -10,7 +10,7 @@ Measures are the raw data you submit to Abacus. Each measure consists of multipl
 
 You can see the Abacus project [object store example](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/metering/basic-object-storage.js) whereseveral measures can be found. You can submit to Abacus a measure that has up to 10 storage units (bytes) and 5 light API calls.
 
-````
+```js
 {
   name: 'storage',
   unit: 'BYTE'
@@ -19,7 +19,7 @@ You can see the Abacus project [object store example](https://github.com/cloudfo
   name: 'light_api_calls',
   unit: 'CALL'
 }
-````
+```
 
 # Metric
 
@@ -29,7 +29,7 @@ As mentioned above, the raw data is submitted to Abacus so that it can meter and
 
 You can find several metrics in the [object store example](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/metering/basic-object-storage.js):
 
-````
+```js
 {
   name: 'storage',
   unit: 'GIGABYTE',
@@ -40,7 +40,7 @@ You can find several metrics in the [object store example](https://github.com/cl
   unit: 'THOUSAND_CALLS',
   ...
 }
-````
+```
 
 The metrics above first convert the measures to gigabytes and thousands of calls, and then combine them in order to derive a quantifiable value.
 
