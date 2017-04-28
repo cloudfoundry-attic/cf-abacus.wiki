@@ -46,6 +46,8 @@ The metrics above first convert the measures to gigabytes and thousands of calls
 
 The metrics can produce simple numbers or compound data structures if they need to keep state, or to perform some complex processing.
 
+# References
+
 [1] Michell, J. (1999). Measurement in psychology: a critical history of a methodological concept. New York: Cambridge University Press.
 
 [2] http://www.dictionary.com/browse/measure
