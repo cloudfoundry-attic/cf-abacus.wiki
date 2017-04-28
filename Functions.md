@@ -24,5 +24,5 @@ _Meter_ is a "map" function, responsible for transforming a raw measure into the
 In this example, we want to meter thousands of API calls so our meter function will map the measure `x` to `x / 1000`:
 
 ```xml
-(m) => new BigNumber(m.storage).div(1073741824).toNumber()).toString()
+    (m) => new BigNumber(m.storage).div(1073741824).toNumber()).toString()
 ```
