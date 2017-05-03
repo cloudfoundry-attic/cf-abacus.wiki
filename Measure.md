@@ -1,5 +1,3 @@
-# Measure
-
 Measure can be defined as "the determination or estimation of ratios of quantities" [1] or "the extent, dimensions, quantity, etc., of something, ascertained especially by comparison with a standard" [2]
 
 Measures are the raw data you submit to Abacus. Each measure consists of multiple entries, each one of them associated with a name and a unit.
