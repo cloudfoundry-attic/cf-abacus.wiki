@@ -1,5 +1,3 @@
-# Metric
-
 While the measures represent the raw data, the metrics combine and derive something out of the data.
 
 As mentioned above, the raw data is submitted to Abacus so that it can meter and aggregate the measures into metrics.
