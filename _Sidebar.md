@@ -2,6 +2,6 @@
 [Roles](https://github.com/SAP/cf-abacus/wiki/Roles)  
 [Pipeline Concepts](https://github.com/SAP/cf-abacus/wiki/Pipeline-Concepts)  
 * [Functions](https://github.com/SAP/cf-abacus/wiki/Functions) 
-* [Measure](https://github.com/SAP/cf-abacus/wiki/Measure)  
-* [Metric](https://github.com/SAP/cf-abacus/wiki/Metric)  
+* [Measures](https://github.com/SAP/cf-abacus/wiki/Measures)  
+* [Metrics](https://github.com/SAP/cf-abacus/wiki/Metrics)  
 * [Plans](https://github.com/SAP/cf-abacus/wiki/Plans)  
