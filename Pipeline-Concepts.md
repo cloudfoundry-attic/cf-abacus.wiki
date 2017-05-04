@@ -10,7 +10,7 @@ Resource providers are responsible for generating the usage events (documents) a
 * The **Aggregator** aggregates by organization, space, service, etc.
 * The **Reporting micro-service** provides usage reports and summaries.
 
-# Relates Links
+## Related Links
 
 [Functions](https://github.com/SAP/cf-abacus/wiki/Functions)  
 [Measures](https://github.com/SAP/cf-abacus/wiki/Measures)  
