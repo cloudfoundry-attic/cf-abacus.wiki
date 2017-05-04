@@ -18,7 +18,7 @@ The Cloud Foundry operator is responsible for the day-to-day operation of Cloud 
   * Infrastructure services (Diego, ELK)
   * Marketplace services
 
-The operator's responsibilities are often shared between several teams, organizations and even companies. For example you might have:
+The operator's responsibilities are often shared between several teams, organizations, and companies. For example you might have:
 
 * CloudOps (Amazon, Google Cloud, Azure, OpenStack operation)
 * Cloud Foundry operators (CF operation)
@@ -33,7 +33,7 @@ The user is the customer who uses software (SaaS), applications (PaaS), or resou
 The main responsibility of the Abacus integrator is the correct functioning of the Abacus components. In addition, the integrator is in charge of the following:
 
 * Managing the integration and functioning of the Abacus pipeline with Cloud Foundry.
-* Requesting (from the CF operators), monitoring, and provisioning the needed memory, network and database resources for Abacus. 
+* Requesting (from the CF operators), monitoring, and provisioning the required memory, network and database resources for Abacus. 
 * Handling any integrations with services you can deploy along with Abacus, such as monitoring, logging, auditing, BPEM processes, billing system, and usage analytics.
 
 # <a name="resource-provider"></a>Resource Provider
