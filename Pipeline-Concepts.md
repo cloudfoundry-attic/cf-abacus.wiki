@@ -4,10 +4,10 @@ Resource providers are responsible for generating the usage events (documents) a
 
 ![Abacus_Pipeline](https://github.com/dimaili/new_repo/blob/master/Pipeline.jpg)
 
-* The **Usage Event Collector** receives and stores usage events.
-* The **Meter** applies metering formulas.
-* The **Accumulator** accumulates daily and monthly usage.
-* The **Aggregator** aggregates by organization, space, service, etc.
+* **Usage Event Collector** receives and stores usage events.
+* **Meter** applies metering formulas.
+* **Accumulator** accumulates daily and monthly usage.
+* **Aggregator** aggregates by organization, space, service, etc.
 * The **Reporting micro-service** provides usage reports and summaries.
 
 ## Related Links
