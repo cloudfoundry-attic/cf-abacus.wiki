@@ -4,6 +4,7 @@ Resource providers are responsible for generating the usage events (documents) a
 
 ![Abacus_Pipeline](https://github.com/dimaili/new_repo/blob/master/Pipeline.jpg)
 
+[Functions](https://github.com/SAP/cf-abacus/wiki/Functions)
 [Measures](https://github.com/SAP/cf-abacus/wiki/Measures)  
 [Metrics](https://github.com/SAP/cf-abacus/wiki/Metrics)  
 [Plans](https://github.com/SAP/cf-abacus/wiki/Plans)  
