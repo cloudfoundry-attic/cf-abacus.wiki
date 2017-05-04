@@ -2,7 +2,7 @@ Abacus provides usage metering and aggregation for Cloud Foundry (CF) services. 
 
 Abacus provides a REST API allowing cloud service providers to submit usage data, and a REST API allowing usage dashboards and billing systems to retrieve usage reports.
 
-# Related Links
+## Related Links
 
 [Roles](https://github.com/SAP/cf-abacus/wiki/Roles)  
 [Pipeline Concepts](https://github.com/SAP/cf-abacus/wiki/Pipeline-Concepts)
