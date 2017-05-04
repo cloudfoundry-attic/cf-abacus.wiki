@@ -1,6 +1,6 @@
-Measures and metrics are grouped into a single entity - the plan. Plans provide recourse providers with a way to express the relationship between the measures and metrics. For example, if you need two measures in order to be able to calculate the value of a metric, you can group the two measures and the metric into a metering plan.
+Measures and metrics are grouped into a single entity - the plan. Plans provide resource providers with a way to express the relationship between the measures and metrics. For example, if you need two measures in order to be able to calculate the value of a metric, you can group the two measures and the metric into a metering plan.
 
-Based on what the plan does, there are 3 plan categories: metering, rating or pricing.
+Based on what the plan does, there are three plan categories: _metering_, _rating_, and _pricing_.
 
 # Metering Plan
 
