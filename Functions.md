@@ -17,11 +17,12 @@ The six functions are as follows:
 
 # <a name="meter"></a>meter
 
-_Meter_ is a "map" function, responsible for transforming a raw measure into the unit used for metering. In addition, the function often performs rounding or similar operations.
+_Meter_ is a "map" function, responsible for transforming raw measures into the units used for metering. In addition, the function often performs rounding or similar operations.
 
 * input arguments:
   * `m`: submitted measure
-* return value: metered measure
+
+The return value consists of the metered measure.
 
 In this example, we want to meter thousands of API calls so the _meter_ function will map the measure `x` to `x / 1000`:
 
