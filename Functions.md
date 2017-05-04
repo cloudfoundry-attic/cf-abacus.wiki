@@ -39,11 +39,11 @@ The input arguments are as follows:
 * `qty`: current measure
 * `start`: start time of the resource usage
 * `end`: end time of the resource usage
-* `from`: the last time at which the resource instance usage was accumulated. undefined if there is no previous accumulated usage for the resource instance by a specific consumer
+* `from`: the last time when the resource instance usage was accumulated. It remains undefined if there is no previous accumulated usage for the resource instance by a specific consumer
 * `to`: the time to which the resource instance usage must be accumulated
 * `twCell`: time-window cell
 
-The return value consists of the new accumulated result, and a typical use case is the sum of all metered usage for given a resource instance over time.
+The return value consists of the new accumulated result, and a typical use case is the sum of all metered usage for a given resource instance over time.
 
 The function is often implemented as a maximum value over a given period of time. For example, the object store finds the maximum memory used by the storage, as shown below:
 
@@ -64,9 +64,9 @@ _Aggregate_ is a "reduce" function responsible for aggregating usage in Cloud Fo
 
 The input arguments are as follows:
 
-* `a`: aggregateed result so far. undefined if no usage
+* `a`: aggregateed result so far. It is undefined if here is no usage
 * `prev`: previous aggregateed result
-* `curr`: current measure. undefined if usage was rejected by accumulate
+* `curr`: current measure. It is undefined if the usage was rejected by _accumulate_
 * `aggTwCell`: aggregation time-window cell
 * `accuTwCell`: accumulation time-window cell
 
@@ -108,8 +108,8 @@ _Summarize_ is a "reduce" function, responsible for summarizing the different ty
 It uses the following input arguments:
 
 * `t`: summary so far
-* `qty`: undefined if no usage
-* `from`: the last time at which the resource instance usage was summarized. undefined if there is no previous summary for the resource instance by a specific consumer
+* `qty`: undefined if there is no usage
+* `from`: the last time when the resource instance usage was summarized. It is undefined if there is no previous summary for the resource instance by a specific consumer
 * `to`: the time to which the resource instance usage must be summarized
 
 The return value shows the summarized usage.
@@ -122,11 +122,12 @@ Its input arguments are as follows:
 
 * `t`: charges so far
 * `cost`: cost (from the rate function)
-* `from`: the last time at which the resource instance usage was charged. undefined if there is no previous charge for the resource instance by a specific consumer
+* `from`: the last time when the resource instance usage was charged. It is undefined if there is no previous charge for the resource instance by a specific consumer
 * `to`: the time to which the resource instance usage must be charged
+
 The return value is the charge.
 
-The [rating plan](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/rating/object-rating-plan.js)rating plan uses the cost as charge (does nothing):
+The [rating plan](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/rating/object-rating-plan.js )rating plan uses the cost as charge:
 
 ```js
 ((t, cost, from, to) => cost ? cost : 0).toString()
