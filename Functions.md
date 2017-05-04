@@ -43,7 +43,7 @@ The input arguments are as follows:
 * `to`: the time to which the resource instance usage must be accumulated
 * `twCell`: time-window cell
 
-The return value consists of the new accumulated result and a typical use case is the sum of all metered usage for given a resource instance over time.
+The return value consists of the new accumulated result, and a typical use case is the sum of all metered usage for given a resource instance over time.
 
 The function is often implemented as a maximum value over a given period of time. For example, the object store finds the maximum memory used by the storage, as shown below:
 
