@@ -6,6 +6,8 @@ The Abacus processing pipeline is a simple composition that can be expressed as 
 
 The functions work with [Math global object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math) and [BigNumber.js](https://github.com/MikeMcl/bignumber.js) to allow higher precision of the result.
 
+The six functions are as follows:
+
 * [meter](#meter)
 * [accumulate](#accumulate)
 * [aggregate](#aggregate)
