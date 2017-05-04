@@ -84,7 +84,7 @@ Most commonly, the function is used to sum up the measures, as shown in our obje
 
 # <a name="rate"></a>rate
 
-_Rate_ is a simple "map" function, responsible for converting an aggregated usage into cost. This can be done at various levels: service instance, plan, app, space, org, etc.
+_Rate_ is a simple "map" function, responsible for converting aggregated usage into cost. This can be done at various levels: service instance, plan, app, space, org, etc.
 
 The input argument are as follows:
 
