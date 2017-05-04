@@ -27,7 +27,7 @@ The return value consists of the metered measure.
 In this example, we want to meter thousands of API calls so the _meter_ function will map the measure `x` to `x / 1000`:
 
 ```js
-(m) => new BigNumber(m.storage).div(1073741824).toNumber()).toString(
+(m) => new BigNumber(m.storage).div(1073741824).toNumber()).toString()
 ```
 
 # <a name="accumulate"></a>accumulate
