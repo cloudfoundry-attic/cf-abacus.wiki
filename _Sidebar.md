@@ -4,5 +4,5 @@
 * [Measures](https://github.com/SAP/cf-abacus/wiki/Measures)  
 * [Metrics](https://github.com/SAP/cf-abacus/wiki/Metrics) 
 * [Plans](https://github.com/SAP/cf-abacus/wiki/Plans)   
-* [_Functions_](https://github.com/SAP/cf-abacus/wiki/Functions) 
-* [_Sample Plans_](https://github.com/SAP/cf-abacus/wiki/Sample-Plans)  
+   * [Functions](https://github.com/SAP/cf-abacus/wiki/Functions) 
+   * [Sample Plans](https://github.com/SAP/cf-abacus/wiki/Sample-Plans)  
