@@ -18,4 +18,5 @@ You can see the Abacus project [object store example](https://github.com/cloudfo
 # References
 
 [1] Michell, J. (1999). Measurement in psychology: a critical history of a methodological concept. New York: Cambridge University Press.
+
 [2] http://www.dictionary.com/browse/measure
