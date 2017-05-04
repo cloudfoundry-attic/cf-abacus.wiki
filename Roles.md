@@ -10,8 +10,8 @@
 
 The Cloud Foundry operator is responsible for the day-to-day operation of Cloud Foundry. The responsibilities of the operator include, but are not limited to:
 
-* Creating and modifying resources (organizations, spaces, quotas, services) needed for Abacus or the Resource providers
-* Scaling Cloud Foundry installation to fit usage requirements
+* Creating and modifying resources (organizations, spaces, quotas, services) needed for Abacus or the Resource providers.
+* Scaling Cloud Foundry installation to fit usage requirements.
 * Updating parts of the Cloud Foundry landscape:
   * Buildpacks (new runtimes)
   * Stemcells (OS or security fixes)
@@ -30,7 +30,7 @@ The user is the customer who uses software (SaaS), applications (PaaS), or resou
 
 # <a name="abacus-integrator"></a>Abacus Integrator
 
-The main responsibility of the Abacus integrator is the correct functioning of the Abacus components. In addition, the integration is in charge of the following:
+The main responsibility of the Abacus integrator is the correct functioning of the Abacus components. In addition, the integrator is in charge of the following:
 
 * Managing the integration and functioning of the Abacus pipeline with Cloud Foundry.
 * Requesting (from the CF operators), monitoring, and provisioning the needed memory, network and database resources for Abacus. 
