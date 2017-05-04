@@ -43,3 +43,8 @@ The resource provider is in charge of providing resources to the users. In order
 # <a name="report-consumer"></a>Report Consumer
 
 The report consumer requests a usage report from Abacus. This report can be presented directly to the user or used to feed external systems like monitoring or billing.
+
+## Related Links
+
+[Overview](https://github.com/SAP/cf-abacus/wiki/Overview)  
+[Pipeline Concepts](https://github.com/SAP/cf-abacus/wiki/Pipeline-Concepts)
