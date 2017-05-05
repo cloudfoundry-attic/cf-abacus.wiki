@@ -127,7 +127,7 @@ Its input arguments are as follows:
 
 The return value is the charge.
 
-The [rating plan](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/rating/object-rating-plan.js )rating plan uses the cost as charge:
+The [rating plan](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/rating/object-rating-plan.js ) uses the cost as charge:
 
 ```js
 ((t, cost, from, to) => cost ? cost : 0).toString()
