@@ -30,7 +30,7 @@ In this example, we want to meter thousands of API calls so the _meter_ function
 (m) => new BigNumber(m.storage).div(1073741824).toNumber()).toString()
 ```
 
-# <a name="accumulate"></a>accumulate
+# accumulate
 
 _Accumulate_ is a "reduce" function, responsible for accumulating metered usage over time.
 
@@ -58,7 +58,7 @@ An "average" function can be realized with the help of a compound object as foll
 ```
 Note that not use all input arguments are used in the examples above.
 
-# <a name="aggregate"></a>aggregate
+# aggregate
 
 _Aggregate_ is a "reduce" function responsible for aggregating usage in Cloud Foundry entities (spaces and organizations).
 
@@ -83,7 +83,7 @@ Most commonly, the function is used to sum up the measures, as shown in our obje
 ((a, prev, curr, aggTwCell, accTwCell) => new BigNumber(a || 0).add(curr).sub(prev).toNumber()).toString()
 ```
 
-# <a name="rate"></a>rate
+# rate
 
 _Rate_ is a simple "map" function, responsible for converting aggregated usage into cost. This can be done at various levels: service instance, plan, app, space, org, etc.
 
@@ -101,7 +101,7 @@ The [object store rating plan](https://github.com/cloudfoundry-incubator/cf-abac
 ```js
 ((price, qty) => new BigNumber(qty).mul(price || 0).toNumber()).toString()
 ```
-# <a name="summarize"></a>summarize
+# summarize
 
 _Summarize_ is a "reduce" function, responsible for summarizing the different types of usage.
 
@@ -114,7 +114,7 @@ It uses the following input arguments:
 
 The return value shows the summarized usage.
 
-# <a name="charge"></a>charge
+# charge
 
 _Charge_ is a "reduce" function, responsible for charging at various levels: service instance, plan, app, space, org, etc.
 
