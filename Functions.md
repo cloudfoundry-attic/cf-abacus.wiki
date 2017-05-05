@@ -15,7 +15,7 @@ The six functions are as follows:
 * [summarize](#summarize)
 * [charge](#charge)
 
-# <a name="meter"></a>meter
+# meter
 
 _Meter_ is a "map" function, responsible for transforming raw measures into the units used for metering. In addition, the function often performs rounding or similar operations.
 
