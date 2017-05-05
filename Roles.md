@@ -1,12 +1,12 @@
 # Table of Contents
 
-* [Cloud Foundry Operator](#cloud-foundry-operator)
+* [Cloud Foundry Operator](#Cloud Foundry Operator)
 * [User](#user)
 * [Abacus Integrator](#abacus-integrator)
 * [Resource Provider](#resource-provider)
 * [Report Consumer](#report-consumer)
 
-# <a name="cloud-foundry-operator"></a>Cloud Foundry Operator
+# Cloud Foundry Operator
 
 The Cloud Foundry operator is responsible for the day-to-day operation of Cloud Foundry. The responsibilities of the operator include, but are not limited to:
 
