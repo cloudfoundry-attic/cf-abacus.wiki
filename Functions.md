@@ -64,8 +64,8 @@ _Aggregate_ is a "reduce" function responsible for aggregating usage in Cloud Fo
 
 The input arguments are as follows:
 
-* `a`: aggregateed result so far. It is undefined if here is no usage
-* `prev`: previous aggregateed result
+* `a`: aggregated result so far. It is undefined if here is no usage
+* `prev`: previous aggregated result
 * `curr`: current measure. It is undefined if the usage was rejected by _accumulate_
 * `aggTwCell`: aggregation time-window cell
 * `accuTwCell`: accumulation time-window cell
