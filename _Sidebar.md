@@ -8,5 +8,5 @@
    * [Functions](https://github.com/SAP/cf-abacus/wiki/Functions) 
    * [Sample Plans](https://github.com/SAP/cf-abacus/wiki/Sample-Plans)  
 * [Time Windows](https://github.com/SAP/cf-abacus/wiki/Time-Windows)
-* [Slack Windiw](https://github.com/SAP/cf-abacus/wiki/Slack-Window)
+* [Slack Windiw](https://github.com/SAP/cf-abacus/wiki/Slack-Window)  
 [Submitting Usage](https://github.com/SAP/cf-abacus/wiki/Submitting-Usage)
