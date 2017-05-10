@@ -24,11 +24,11 @@ The operator's responsibilities are often shared between several teams, organiza
 * Cloud Foundry operators (CF operation)
 * DevOps teams (operating infra and user-facing services)
 
-# <a name="user"></a>User
+# User
 
 The user is the customer who uses software (SaaS), applications (PaaS), or resources (IaaS) from the Cloud Foundry system. The user is charged for the consumed resources.
 
-# <a name="abacus-integrator"></a>Abacus Integrator
+# Abacus Integrator
 
 The main responsibility of the Abacus integrator is the correct functioning of the Abacus components. In addition, the integrator is in charge of the following:
 
@@ -36,11 +36,11 @@ The main responsibility of the Abacus integrator is the correct functioning of t
 * Requesting (from the CF operators), monitoring, and provisioning the required memory, network and database resources for Abacus. 
 * Handling any integrations with services you can deploy along with Abacus, such as monitoring, logging, auditing, BPEM processes, billing system, and usage analytics.
 
-# <a name="resource-provider"></a>Resource Provider
+# Resource Provider
 
 The resource provider is in charge of providing resources to the users. Resource providers  meter the resource usage by generating the usage events (documents) and submitting them to Abacus.
 
-# <a name="report-consumer"></a>Report Consumer
+# Report Consumer
 
 The report consumer requests usage reports from Abacus. Such reports can be presented directly to the user or used to feed external systems like monitoring or billing.
 
