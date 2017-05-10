@@ -3,6 +3,7 @@
 [Pipeline Concepts](https://github.com/SAP/cf-abacus/wiki/Pipeline-Concepts)  
 * [Measures](https://github.com/SAP/cf-abacus/wiki/Measures)  
 * [Metrics](https://github.com/SAP/cf-abacus/wiki/Metrics) 
+   * [Metric Types](https://github.com/SAP/cf-abacus/wiki/Metric-Types)
 * [Plans](https://github.com/SAP/cf-abacus/wiki/Plans)   
    * [Functions](https://github.com/SAP/cf-abacus/wiki/Functions) 
    * [Sample Plans](https://github.com/SAP/cf-abacus/wiki/Sample-Plans)  
