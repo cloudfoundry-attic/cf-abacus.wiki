@@ -108,6 +108,6 @@ That's exactly the amount the instance has consumed in the window: `20 / 60 = 0.
 
 The time-based usage metrics are carried over into each new monthly database partition by the [cf-renewer](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/cf/renewer) app. It transfers the active resource consumption from the previous month into the current one.
 
-**Warning:**
+**_Warning:_**
 
 The cf-renewer app supports only plans with "pure" time-based metrics. This means that any usage documents with a metering plan that has both discrete and time-based metrics will be ignored !
