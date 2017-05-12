@@ -4,7 +4,7 @@ There are two metric types in Abacus:
 
 Below you can find the characteristics of the two metric types in Abacus:
 
-#Discrete
+# Discrete
 
 These metrics are _stateless_. They resemble message logs, since you simply submit them to Abacus. When you request an aggregated result from Abacus, it goes through the history of events and performs calculations, based on the defined formulas.
 
