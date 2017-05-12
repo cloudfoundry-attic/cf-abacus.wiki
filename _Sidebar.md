@@ -11,3 +11,5 @@
 * [Slack Windiw](https://github.com/SAP/cf-abacus/wiki/Slack-Window)  
 
 [Submitting Usage](https://github.com/SAP/cf-abacus/wiki/Submitting-Usage)
+[Usage Reports](https://github.com/SAP/cf-abacus/wiki/Usage-Reports)
+[Dealing with Network Issues](https://github.com/SAP/cf-abacus/wiki/Dealing-with-Network-Issues)
