@@ -1,4 +1,4 @@
-In order to submit a usage document use the [insert method](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/api.md#method-insert), described in the API doc with the URL of the Abacus usage collector.
+In order to submit a usage document, use the [insert method](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/api.md#method-insert), described in the API doc with the URL of the Abacus usage collector.
 
 The collector is usually accessed via `https://abacus-usage-collector.<cf-domain>`. Contact your Abacus Integrator to obtain the exact URL.
 
@@ -6,9 +6,9 @@ The collector is usually accessed via `https://abacus-usage-collector.<cf-domain
 
 Abacus can work in secured and non-secured modes. Please contact your Abacus integrator to check if Abacus is secured.
 
-Secured Abacus would require [resource token](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/security.md#resource-tokens) for the submission of every usage document. We can obtain the token from [token issuer](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/security.md#token-issuer).
+A Secured Abacus would require [resource token](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/security.md#resource-tokens) for the submission of every usage document. We can obtain the token from [token issuer](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/security.md#token-issuer).
 
-*Note:* Abacus provides the [oauth module](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/utils/oauth) to help you obtain the needed token. For more information about how to use it, see the [Demo client](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/client/src/test/test.js) example.
+**_Note:_** Abacus provides the [oauth module](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/utils/oauth) to help you obtain the needed token. For more information about how to use it, see the [Demo client](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/client/src/test/test.js) example.
 
 ## Examples
 
@@ -22,7 +22,7 @@ Abacus provides several examples on how to submit usage:
 
    Simulates a Service Provider and Report Consumer. Submits usage and verifies the submission by retrieving a usage report. Works with secured Abacus.
 
-We can run Post example with:
+We can run a _Post_ example with:
 
 ```bash
 cd ~/workspace/cf-abacus
@@ -46,11 +46,11 @@ To create a resource provider you need to define the following Abacus entities:
 * [metrics](https://github.com/SAP/cf-abacus/wiki/Metrics)
 * [plans](https://github.com/SAP/cf-abacus/wiki/Plans)
 
-We should start with the measures, then define the metrics and finally decide on what type of plans to use. Once all of the above is defined we can create plans. 
+You should start with the measures, then define the metrics and finally decide on what type of plans to use. Once all of the above has been defined, we can create plans. 
 
-Abacus provides an example implementations of the [provisioning](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/plugins/provisioning) and [account](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/plugins/account) plugins for demo and test purposes. Abacus Integrators must replace this implementations with custom code to satisfy the requirements, processes and product standards in your organization. 
+Abacus provides example implementations of the [provisioning](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/plugins/provisioning) and [account](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/plugins/account) plugins for demo and test purposes. Abacus Integrators must replace these implementations with custom code to satisfy the requirements, processes and product standards in your organization. 
 
-Check with your [Abacus Integrator](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/resource-provider-guide.md#abacus-integrator) on how to create a plan. 
+Check with your [Abacus Integrator](https://github.com/SAP/cf-abacus/wiki/Roles#abacus-integrator) on plans creation. 
 
 If you want to experiment with the example provisioning and account plugins for local development follow these steps: 
 
