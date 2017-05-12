@@ -11,7 +11,9 @@ Secured Abacus would require [resource token](https://github.com/cloudfoundry-in
 *Note:* Abacus provides the [oauth module](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/utils/oauth) to help you obtain the needed token. For more information about how to use it, see the [Demo client](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/client/src/test/test.js) example.
 
 ## Examples
+
 Abacus provides several examples on how to submit usage:
+
 * [Post usage](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/client/src/test/post.js)
 
    Submits usage to non-secured Abacus.
@@ -40,9 +42,9 @@ npm run demo
 
 To create a resource provider you need to define the following Abacus entities:
 
-* [measures](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/resource-provider-guide.md#measure)
-* [metrics](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/resource-provider-guide.md#metric)
-* [plans](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/resource-provider-guide.md#plan)
+* [measures](https://github.com/SAP/cf-abacus/wiki/Measures)
+* [metrics](https://github.com/SAP/cf-abacus/wiki/Metrics)
+* [plans](https://github.com/SAP/cf-abacus/wiki/Plans)
 
 We should start with the measures, then define the metrics and finally decide on what type of plans to use. Once all of the above is defined we can create plans. 
 
@@ -83,4 +85,4 @@ The example provisioning plugin will return `404` with `"x-app-name":"abacus-pro
 }
 ```
 
-Please check the [network issues](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/resource-provider-guide.md#dealing-with-network-issues) section for hints on how to implement the network connectivity to Abacus.
+Please check the [network issues](https://github.com/SAP/cf-abacus/wiki/Dealing-with-Network-Issues) section for hints on how to implement the network connectivity to Abacus.
