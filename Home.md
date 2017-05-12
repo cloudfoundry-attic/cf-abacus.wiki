@@ -6,5 +6,5 @@ Abacus provides a REST API allowing cloud service providers to submit usage data
 
 Related Links
 ---
-[Roles](https://github.com/SAP/cf-abacus/wiki/Roles)
+[Roles](https://github.com/SAP/cf-abacus/wiki/Roles)  
 [Pipeline Concepts](https://github.com/SAP/cf-abacus/wiki/Pipeline-Concepts)
