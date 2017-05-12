@@ -2,11 +2,11 @@ Submitting usage documents or getting usage reports involves network operations.
 
 In this section you can find several ways to deal with an unreliable network (circuit breaker, retry) and bandwidth, and latency problems (batching, throttling).
 
-[Retrying requests](#retrying-requests)
-[Circuit breakers](#circuit-breakers)
-[Batching requests](#batching-requests)
-[Throttling requests](#throttling-requests)
-[Chaining modules](#chaining-modules)
+* [Retrying requests](#retrying-requests)  
+* [Circuit breakers](#circuit-breakers)  
+* [Batching requests](#batching-requests)  
+* [Throttling requests](#throttling-requests)  
+* [Chaining modules](#chaining-modules)  
 
 # Retrying requests
 
