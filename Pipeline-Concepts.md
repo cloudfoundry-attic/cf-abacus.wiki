@@ -16,3 +16,5 @@ Resource providers are responsible for generating the usage events (documents) a
 [Measures](https://github.com/SAP/cf-abacus/wiki/Measures)  
 [Metrics](https://github.com/SAP/cf-abacus/wiki/Metrics)  
 [Plans](https://github.com/SAP/cf-abacus/wiki/Plans) 
+[Time Windows](https://github.com/SAP/cf-abacus/wiki/Time-Windows)  
+[Slack Window](https://github.com/SAP/cf-abacus/wiki/Slack-Window)
