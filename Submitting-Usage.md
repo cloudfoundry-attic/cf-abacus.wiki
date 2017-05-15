@@ -46,13 +46,13 @@ To create a resource provider you need to define the following Abacus entities:
 * [metrics](https://github.com/SAP/cf-abacus/wiki/Metrics)
 * [plans](https://github.com/SAP/cf-abacus/wiki/Plans)
 
-You should start with the measures, then define the metrics and finally decide on what type of plans to use. Once all of the above has been defined, we can create plans. 
+You should start with the measures, then define the metrics and finally decide on what type of plans to use. Once all of the above has been defined, you can proceed with creating plans. 
 
 Abacus provides example implementations of the [provisioning](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/plugins/provisioning) and [account](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/plugins/account) plugins for demo and test purposes. Abacus Integrators must replace these implementations with custom code to satisfy the requirements, processes and product standards in your organization. 
 
 Check with your [Abacus Integrator](https://github.com/SAP/cf-abacus/wiki/Roles#abacus-integrator) on plans creation. 
 
-If you want to experiment with the example provisioning and account plugins for local development follow these steps: 
+If you want to experiment with the example provisioning and account plugins for local development follow the steps below: 
 
 * add the metering, rating and pricing plan files under [plans directory](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/plugins/provisioning/src/plans)
 * change the [plan mappings](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/config/mappings/src/plans) for the three plans
