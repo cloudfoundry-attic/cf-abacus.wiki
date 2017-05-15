@@ -44,6 +44,10 @@ The resource provider is in charge of providing resources to the users. Resource
 
 The report consumer requests usage reports from Abacus. Such reports can be presented directly to the user or used to feed external systems like monitoring or billing.
 
+The diagram below shows the Resource Provider and Resource Consumer roles:
+
+![ResourceProvider_ResourceConsumer](https://github.com/dimaili/new_repo/blob/master/ResourceProvider_ReportConsumer4.png)
+
 ## Related Links
 
 [Overview](https://github.com/SAP/cf-abacus/wiki/Overview)  
