@@ -16,12 +16,12 @@ It is mandatory for Resource Providers to implement retry since reporting usage 
 
 Retrying a report puts some requirements on the Resource Providers. They need to persistently store the usage that was not successfully reported to guarantee that it is not lost.
 
-However, not all of requests can be retried. For example, response _409/Conflict_ in most cases means:
+However, not all the requests can be retried. For example, response _409/Conflict_ most commonly means:
 
 * you have already submitted that usage
 * you are trying to submit usage outside of the slack window
 
-Another example, where we cannot simply retry, is the 404 error code. It usually means that Abacus does not know about a certain entity and retrying won't help to resolve the issue.
+Another example, where you cannot simply retry, is the _404_ error code. It usually means that Abacus does not know about a certain entity and retrying won't help in resolving the issue.
 
 Abacus has the [retry module](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/utils/retry) that can help us with the retry task.
 
@@ -29,7 +29,7 @@ Abacus has the [retry module](https://github.com/cloudfoundry-incubator/cf-abacu
 
 Making a Resource Provider resilient requires you to isolate parts of your Resource Provider, to isolate from failing Abacus installation or to simply avoid failure cascades in a graph of function calls.
 
-You can do that with the help of the [breaker module](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/utils/breaker). Java-based Resource providers can use the [Hystrix library](https://github.com/Netflix/Hystrix)
+You can do that with the help of the [breaker module](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/utils/breaker). Java-based Resource providers can use the [Hystrix library](https://github.com/Netflix/Hystrix).
 
 Abacus itself provides hystrix compatible streams for all its micro-services built with the help of [perf](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/utils/perf) and [hystrix](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/utils/hystrix) modules.
 
@@ -47,7 +47,7 @@ You can use connection pools, a dedicated client (that basically does the poolin
 
 # Chaining modules
 
-Abacus modules can be chained. For example to get a request that is throttled, retries, has breaker and batches, simply use:
+Abacus modules can be chained. For example, in order to get a request that is throttled, retries, has breaker and batches, simply use:
 
 ```javascript
 const batch = require('abacus-batch');
