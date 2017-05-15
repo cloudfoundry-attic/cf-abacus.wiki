@@ -1,6 +1,6 @@
 Submitting usage documents or getting usage reports involves network operations. As with every network, failure is inevitable and the Resource Provider needs to take care of all network issues.
 
-In this section you can find several ways to deal with an unreliable network (circuit breaker, retry) and bandwidth, and latency problems (batching, throttling).
+In this section, you can find several ways to deal with an unreliable network (circuit breaker, retry) and bandwidth, and latency problems (batching, throttling).
 
 * [Retrying requests](#retrying-requests)  
 * [Circuit breakers](#circuit-breakers)  
@@ -16,11 +16,12 @@ It is mandatory for Resource Providers to implement retry since reporting usage 
 
 Retrying a report puts some requirements on the Resource Providers. They need to persistently store the usage that was not successfully reported to guarantee that it is not lost.
 
-Of course not all of the requests can be retried. For example, response 409/Conflict in most cases means:
-* we already submitted that usage
-* we are trying to submit usage outside of the slack window
+However, not all of requests can be retried. For example, response _409/Conflict_ in most cases means:
 
-Another example, where we cannot simply retry, is the 404 error code. It usually means that Abacus does not know about certain entity and retrying won't help to resolve the issue.
+* you have already submitted that usage
+* you are trying to submit usage outside of the slack window
+
+Another example, where we cannot simply retry, is the 404 error code. It usually means that Abacus does not know about a certain entity and retrying won't help to resolve the issue.
 
 Abacus has the [retry module](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/utils/retry) that can help us with the retry task.
 
