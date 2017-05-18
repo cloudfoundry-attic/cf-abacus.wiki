@@ -9,7 +9,7 @@ Abacus is a Cloud Foundry service broker, which provisions resource consumption 
 * [PATCH /v2/service_instances/:id]
 * [PUT /v2/service_instances/:instance_id/service_bindings/:binding_id]
 * [DELETE /v2/service_instances/:instance_id/service_bindings/:binding_id]
-* [DELETE /v2/service_instances/:instance_id]
+* [DELETE /v2/service_instances/:instance_id](delete-/v2/service_instances/:instance_id)
 
 ## GET /v2/catalog
 ## PUT /v2/service_instances/:instance_id
