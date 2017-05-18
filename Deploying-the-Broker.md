@@ -49,3 +49,7 @@ cf enable-service-access metering
 ```
 
 where `$BROKER_USER` and `$BROKER_PASSWORD` are defined in the [manifest.yml](https://github.com/cloudfoundry-incubator/cf-abacus-broker/blob/mappings/lib/cf/broker/manifest.yml) and `<domain>` is the landscape apps domain.
+
+# Next Step
+
+[Using the Broker](https://github.com/SAP/cf-abacus/wiki/Using-the-Broker)
