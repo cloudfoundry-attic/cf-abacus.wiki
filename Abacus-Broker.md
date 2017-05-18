@@ -56,3 +56,9 @@ The user/application will send its usage to the `collector_url`, using the UAA c
 ## DELETE /v2/service_instances/:instance_id
 
 `DELETE /v2/service_instances/:instance_id` deletes a resource consumption service instance.
+
+# Next Steps:
+
+[Deploying the Broker](https://github.com/SAP/cf-abacus/wiki/Deploying-the-Broker)  
+[Using the Broker](https://github.com/SAP/cf-abacus/wiki/Using-the-Broker)
+
