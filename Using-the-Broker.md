@@ -15,6 +15,6 @@ This enables your app to access the service instance.
 * `cf unbind-service <myapp> <myservice>`   
 Removes the credentials created for your application from the _VCAP_SERVICES_ environment variable.
 
-* `cf delete-service metering standard <myservice>`
+* `cf delete-service metering standard <myservice>`  
 Unbinds the service instance from all apps and deletes it.
 
