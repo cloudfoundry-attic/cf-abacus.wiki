@@ -14,8 +14,3 @@
 [Usage Reports](https://github.com/SAP/cf-abacus/wiki/Usage-Reports)  
 [Dealing with Network Issues](https://github.com/SAP/cf-abacus/wiki/Dealing-with-Network-Issues)  
 
----
-
-[Abacus Broker: Overview and Endpoints](https://github.com/SAP/cf-abacus/wiki/Abacus-Broker)
-  * [Deploying the Broker](https://github.com/SAP/cf-abacus/wiki/Deploying-the-Broker)
-  * [Using the Broker](https://github.com/SAP/cf-abacus/wiki/Using-the-Broker)
