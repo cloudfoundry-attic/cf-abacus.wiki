@@ -33,7 +33,7 @@ The user is the customer who uses software (SaaS), applications (PaaS), or resou
 The main responsibility of the Abacus integrator is the correct functioning of the Abacus components. In addition, the integrator is in charge of the following:
 
 * Managing the integration and functioning of the Abacus pipeline with Cloud Foundry.
-* Requesting (from the CF operators), monitoring, and provisioning the required memory, network and database resources for Abacus. 
+* Requesting (from the CF operators), monitoring, and provisioning the required memory, network and database resources for Abacus.
 * Handling any integrations with services you can deploy along with Abacus, such as monitoring, logging, auditing, BPEM processes, billing system, and usage analytics.
 
 # Resource Provider
@@ -46,7 +46,7 @@ The report consumer requests usage reports from Abacus. Such reports can be pres
 
 The diagram below shows the Resource Provider and Resource Consumer roles:
 
-![ResourceProvider_ResourceConsumer](https://github.com/dimaili/new_repo/blob/master/ResourceProvider_ReportConsumer4.png)
+[[/images/resourceProvider_reportConsumer.png|Resource Provider and Resource Consumer roles]]
 
 ## Related Links
 
