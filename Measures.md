@@ -1,8 +1,8 @@
 _Measure_ can be defined as "the determination or estimation of ratios of quantities" [1] or "the extent, dimensions, quantity, etc., of something, ascertained especially by comparison with a standard" [2]
 
-Measures are the raw data you submit to Abacus. Each measure consists of multiple entries, each one of them associated with a name and a unit.
+Measures are the raw data that Resource Providers submit to Abacus. Each measure consists of multiple entries, each of them associated with a name and unit.
 
-You can see the Abacus project [object store example](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/metering/basic-object-storage.js) where several measures can be found.
+You can consider the Abacus [object store example](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/metering/basic-object-storage.js)metering plan where several measures can be found.
 
 ```js
 {
@@ -11,6 +11,10 @@ You can see the Abacus project [object store example](https://github.com/cloudfo
 },
 {
   name: 'light_api_calls',
+  unit: 'CALL'
+},
+{
+  name: 'heavy_api_calls',
   unit: 'CALL'
 }
 ```
