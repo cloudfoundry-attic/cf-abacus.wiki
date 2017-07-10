@@ -1,4 +1,4 @@
-[Abacus Overview](https://github.com/cloudfoundry-incubator/cf-abacus/Home)  
+[Abacus Overview](Abacus-Overview)  
 [Roles](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Roles)  
 [Pipeline Concepts](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Pipeline-Concepts)  
 * [Measures](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Measures)  
