@@ -1,8 +1,10 @@
-In order to combine the measures into metrics, a resource provider can define six JavaScript functions: `meter`, `accumulate`, `aggregate`, `rate`, `summarize`, and `charge`.
+A **function** is used by a Resource provide to combine measures into metrics. A Resource provider should define six JavaScript functions: `meter`, `accumulate`, `aggregate`, `rate`, `summarize`, and `charge`.
 
-The Abacus processing pipeline is a simple composition that can be expressed as follows:
+Considering these six functions, the Abacus processing pipeline is a simple composition that can be expressed as follows:
 
-`charge(…, summarize(…, rate(aggregate(..., accumulate(..., meter(usage)))))))`
+```js
+charge(…, summarize(…, rate(aggregate(..., accumulate(..., meter(usage)))))))`
+```
 
 The functions work with [Math global object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math) and [BigNumber.js](https://github.com/MikeMcl/bignumber.js) to allow higher precision of the result.
 
@@ -24,18 +26,18 @@ _Meter_ is a "map" function, responsible for transforming raw measures into the 
 
 The return value consists of the metered measure.
 
-In this example, we want to meter thousands of API calls so the _meter_ function will map the measure `x` to `x / 1000`:
+In Abacus example [object store](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/metering/basic-object-storage.js) metering plan, a thousands of light API calls are metered, so the meter function will map the measure `x` to `x / 1000`:
 
 ```js
-(m) => new BigNumber(m.storage).div(1073741824).toNumber()).toString()
+((m) => new BigNumber(m.light_api_calls).div(1000).toNumber()).toString()
 ```
 
 # accumulate
 
-_Accumulate_ is a "reduce" function, responsible for accumulating metered usage over time.
+The _accumulate_ function is responsible for accumulating metered usage over time.
 
 The input arguments are as follows:
-* `a`: accumulated result so far
+* `a`: current accumulated result 
 * `qty`: current measure
 * `start`: start time of the resource usage
 * `end`: end time of the resource usage
@@ -43,7 +45,7 @@ The input arguments are as follows:
 * `to`: the time to which the resource instance usage must be accumulated
 * `twCell`: time-window cell
 
-The return value consists of the new accumulated result, and a typical use case is the sum of all metered usage for a given resource instance over time.
+The return value consists of the new accumulated result. A typical use-case of the function is a sum of all metered usage for a resource instance over time.
 
 The function is often implemented as a maximum value over a given period of time. For example, the object store finds the maximum memory used by the storage, as shown below:
 
@@ -51,33 +53,33 @@ The function is often implemented as a maximum value over a given period of time
 ((a, qty, start, end, from, to, twCell) => end < from || end >= to ? null : Math.max(a, qty)).toString()
 ```
 
-An "average" function can be realized with the help of a compound object as follows:
+Another example could be an "average" function with the help of a compound object:
 
 ```js
-(a, c) => a ? { sum: a.sum + c, count: a.count + 1,avg: (a.sum + c) / (a.count + 1) } : { sum: c, count: 1, avg: c } }
+(a, c) => a ? { sum: a.sum + c, count: a.count + 1, avg: (a.sum + c) / (a.count + 1) } : { sum: c, count: 1, avg: c } }
 ```
-Note that not use all input arguments are used in the examples above.
+Note that not all of the input arguments are used in the examples above.
 
 # aggregate
 
-_Aggregate_ is a "reduce" function responsible for aggregating usage in Cloud Foundry entities (spaces and organizations).
+The _aggregate_ function is responsible for aggregating usage in Cloud Foundry entities (spaces and organizations).
 
 The input arguments are as follows:
 
-* `a`: aggregated result so far. It is undefined if here is no usage
+* `a`: current aggregated result. It is undefined if here is no usage
 * `prev`: previous aggregated result
 * `curr`: current measure. It is undefined if the usage was rejected by _accumulate_
 * `aggTwCell`: aggregation time-window cell
-* `accuTwCell`: accumulation time-window cell
+* `accTwCell`: accumulation time-window cell
 
 The return value is the new aggregated result.
 
-Usually, the function is used to add up usage from:
+The function is usually used to add up usage from:
 
 * different service instances under a service
 * all the service instances under a space/app/org, etc.
 
-Most commonly, the function is used to sum up the measures, as shown in our object store example below:
+In most of the cases, the function is used to sum up the measures as shown in the example [object store](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/metering/basic-object-storage.js) metering plan:
 
 ```js
 ((a, prev, curr, aggTwCell, accTwCell) => new BigNumber(a || 0).add(curr).sub(prev).toNumber()).toString()
@@ -85,7 +87,7 @@ Most commonly, the function is used to sum up the measures, as shown in our obje
 
 # rate
 
-_Rate_ is a simple "map" function, responsible for converting aggregated usage into cost. This can be done at various levels: service instance, plan, app, space, org, etc.
+_Rate_ is a simple "map" function, responsible for converting aggregated usage into cost. This can be done at various levels: service instance, plan, application, space, org, etc.
 
 The input argument are as follows:
 
@@ -94,9 +96,9 @@ The input argument are as follows:
 
 The return value represents the cost.
 
-A typical _rate_ function will multiply the metered usage by a given price in order to get the cost, but you can also use more sophisticated rate functions for clip levels, pro-rating, etc.
+A typical _rate_ function will multiply the metered usage by a given price in order to get the cost. In some cases the rate function could be more complex, for example: clip levels, pro-rating etc.
 
-The [object store rating plan](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/rating/object-rating-plan.js) uses simple multiplication to get the cost:
+The example [object store](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/rating/object-rating-plan.js) rating plan uses simple multiplication to get the cost:
 
 ```js
 ((price, qty) => new BigNumber(qty).mul(price || 0).toNumber()).toString()
@@ -107,7 +109,7 @@ _Summarize_ is a "reduce" function, responsible for summarizing the different ty
 
 It uses the following input arguments:
 
-* `t`: summary so far
+* `t`: current summary
 * `qty`: undefined if there is no usage
 * `from`: the last time when the resource instance usage was summarized. It is undefined if there is no previous summary for the resource instance by a specific consumer
 * `to`: the time to which the resource instance usage must be summarized
@@ -116,18 +118,18 @@ The return value shows the summarized usage.
 
 # charge
 
-_Charge_ is a "reduce" function, responsible for charging at various levels: service instance, plan, app, space, org, etc.
+_Charge_ is a "reduce" function, responsible for charging at various levels: service instance, plan, application, space, org, etc.
 
 Its input arguments are as follows:
 
-* `t`: charges so far
+* `t`: current charges
 * `cost`: cost (from the rate function)
 * `from`: the last time when the resource instance usage was charged. It is undefined if there is no previous charge for the resource instance by a specific consumer
 * `to`: the time to which the resource instance usage must be charged
 
 The return value is the charge.
 
-The [rating plan](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/rating/object-rating-plan.js ) uses the cost as charge:
+The example [object store](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/rating/object-rating-plan.js) rating plan uses the cost as charge and does nothing.
 
 ```js
 ((t, cost, from, to) => cost ? cost : 0).toString()

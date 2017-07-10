@@ -22,9 +22,9 @@ It is important to note that time-based metrics often use compound data structur
 
 ## Sample
 
-The [example time-based plan](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/metering/basic-linux-container.js) measures memory consumption over time.
+The example [basic linux container](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/metering/basic-linux-container.js) metering plan is a time-based plan. It measures memory consumption over time.
 
-To start application A with an instance of 1 GB we can submit these measures:
+To start application A with an instance of 1 GB a Resource Provider submits these measures:
 ```
 current_running_instances: 1,
 current_instance_memory: 1073741824,
@@ -32,7 +32,7 @@ previous_running_instances: 0,
 previous_instance_memory: 0
 ```
 
-To update A with 1 instance of 1 GB to 2 instances of 2 GB we submit measures:
+To update application A with 1 instance of 1 GB to 2 instances of 2 GB a Resource Provider submits measures:
 ```
 current_running_instances: 2,
 current_instance_memory: 2147483648,
@@ -40,7 +40,7 @@ previous_running_instances: 1,
 previous_instance_memory: 1073741824
 ```
 
-To stop A:
+To stop application A, a Resource Provider submits the following measures:
 ```
 current_running_instances: 0,
 current_instance_memory: 0,
@@ -49,8 +49,8 @@ previous_instance_memory: 2147483648
 ```
 
 The algorithm works like this:
-* When the app had consumed memory in the past before it was stopped (or will consume in the future after it is started), it would add negative consumption
-* When the app had not consumed memory in the past before it was started (or will not consume in the future after it is stopped), it would add positive consumption
+* When the application had consumed memory in the past before it was stopped (or will consume in the future after it is started), it would add negative consumption
+* When the application had not consumed memory in the past before it was started (or will not consume in the future after it is stopped), it would add positive consumption
 
 The plan works with out-of-order data submission and guarantees correctness, given there is no missing usage submission. This basically means that the previous usage has to be submitted together with the current one.
 
@@ -67,17 +67,17 @@ Internally, the metrics use a compound data structure consisting of:
 Let's go through the formula with a simple example:
 
 1. If the time period is from the 1st to the 30th of a given month, we have `start=1` and `end=30`
-2. An app starts consuming 1 GB on the 20th of the given month.
+2. An application starts consuming 1 GB on the 20th of the given month.
 3. `consumed` will be the amount that the app is not consuming (from the start of the month till 20th).
 4. From the 20th till the end of the month the app will consume `= 20 - 10 * direction(+1) = 10`
 
-Let's grab a report on the 30th. Then `consumed` will be `the amount that the app has been consuming (start of the month till the 30th) + the amount that the app would be idle * direction(-1) / 2 = (10 - 30 + 0) * -1 / 2 = 10.`
+If a Report Consumer requests a report on the 30th, then `consumed` will be `the amount that the app has been consuming (start of the month till the 30th) + the amount that the app would be idle * direction(-1) / 2 = (10 - 30 + 0) * -1 / 2 = 10.`
 
 *Example 2:*
 
 If there is a stop event on the 25th: `consuming = 0`, then `consumed` will be: `the previous consumed - the amount that the app has been consuming (start -> 25th) + the amount that the app would be idle (25th -> end) = 10 - 25 + 5 = -10 * direction(-1) = 10`
 
-If we grab a report on the 30th, since `consuming` is 0, we will calculate `consumed` as (10) / 2 = 5.
+If a Report Consumer requests a report on the 30th, since `consuming` is 0, we will calculate `consumed` as (10) / 2 = 5.
 
 *Example 3:*
 
@@ -86,8 +86,8 @@ Let's use a real example of a submission:
 1. An hour window `from: 1467280800000 (Thu Jun 30 2016 03:00:00 GMT-0700 (PDT))` and `to: 1467284400000 (Thu Jun 30 2016 04:00:00 GMT-0700 (PDT))`
 2. `event time: 1467283200000 (Thu Jun 30 2016 03:40:00 GMT-0700 (PDT))`
 3. `consuming = 1 GB`
-4. We grab the report at the end of the time window (to)
-5. The app has been consuming 1 GB for 20 minutes: `1 GB * 20 minutes / 1 hour = 0.33333 GB/h`
+4. A Report Consumer requests a report at the end of the time window (to)
+5. The application has been consuming 1 GB for 20 minutes: `1 GB * 20 minutes / 1 hour = 0.33333 GB/h`
 
 The result of this submission in the pipeline would be:
 
@@ -95,9 +95,9 @@ The result of this submission in the pipeline would be:
 2. `consumed = 1 * ((1467280800000 - 1467283200000) + (1467284400000 - 1467283200000)) = -1200000`
 3. `since: 1467283200000` (used to keep track of the most up-to-date consuming)
 
-The `consumed` would be negative because this is relative to the `from` and `to` window. If the event time is > 1/2 of the window, it will results in a negative number.This is fine, because when on report generation, the `summarize` function would make sense of the number.
+The `consumed` would be negative because this is relative to the `from` and `to` window. If the event time is > 1/2 of the window, it will results in a negative number. This is fine, because when on report generation, the `summarize` function would make sense of the number.
 
-If we get a summary at the end of the window `to: 1467284400000 (Thu Jun 30 2016 04:00:00 GMT-0700 (PDT))`, we will get:
+If a Report Consumer requests a summary at the end of the window `to: 1467284400000 (Thu Jun 30 2016 04:00:00 GMT-0700 (PDT))`, we will get:
 
 1. `consumed = current consuming * -1 * ((1467280800000 - 1467284400000) + (1467284400000 - 1467284400000)) = 3600000`
 2. `summary = (current consumed + consumed) / 2 / 3600000 = (-1200000 + 3600000) / 2 / 3600000 = 0.33 GB/h`
@@ -106,8 +106,8 @@ That's exactly the amount the instance has consumed in the window: `20 / 60 = 0.
 
 #### Carry-over
 
-The time-based usage metrics are carried over into each new monthly database partition by the [cf-renewer](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/cf/renewer) app. It transfers the active resource consumption from the previous month into the current one.
+The time-based usage metrics are carried over into each new monthly database partition by the [cf-renewer](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/cf/renewer) application. It transfers the active resource consumption from the previous month into the current one.
 
 **_Warning:_**
 
-The cf-renewer app supports only plans with "pure" time-based metrics. This means that any usage documents with a metering plan that has both discrete and time-based metrics will be ignored !
+The cf-renewer application supports only plans with "pure" time-based metrics. This means that any usage documents with a metering plan that has both discrete and time-based metrics will be ignored!

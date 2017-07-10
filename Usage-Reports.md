@@ -1,8 +1,8 @@
-By using `get` methods we can obtain the following:
+By using `get` methods a Report Consumer can obtain the following:
 
 * [summary usage report](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/api.md#usage-summary-report)
 * [resource instance report](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/api.md#resource-instance-usage-summary-report)
-* [aggregated usage](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/api.md#graphql-usage-query)
+* [aggregated usage report](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/api.md#graphql-usage-query)
 
 All reports are requested from the _Abacus Usage Reporting_ micro-service, with a URL in the following format `https://abacus-usage-reporting.<cf domain>`. Contact your Abacus Integrator for the exact URL.
 
@@ -20,35 +20,34 @@ Abacus provides several examples on how to submit usage:
 
    Obtains _summary usage report_ for an organization.
 
+   Run the report example with:
+
+   ```bash
+   cd ~/workspace/cf-abacus
+   npm restart
+   cd node_modules/abacus-demo-client && node src/test/report.js
+   ```
+
 * [GraphQL](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/client/src/test/post.js)
 
    Submits usage to a non-secured Abacus.
+
+   Run the GraphQL example with:
+
+   ```bash
+   cd ~/workspace/cf-abacus
+   npm restart
+   cd node_modules/abacus-demo-client && node src/test/graphql.js
+   ```
 
 * [Demo client](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/client/src/test/test.js)
 
    Simulates a Service Provider and a Report Consumer. Submits usage and verifies the submission by retrieving a usage report. Works with a secured Abacus.
 
-Run the report example with:
+   To run the demo client:
 
-```bash
-cd ~/workspace/cf-abacus
-npm restart
-cd node_modules/abacus-demo-client && node src/test/report.js
-```
-
-
-We can run _GraphQL_ example with:
-
-```bash
-cd ~/workspace/cf-abacus
-npm restart
-cd node_modules/abacus-demo-client && node src/test/graphql.js
-```
-
-To run the demo client:
-
-```bash
-cd ~/workspace/cf-abacus
-npm restart
-npm run demo
-```
+   ```bash
+   cd ~/workspace/cf-abacus
+   npm restart
+   npm run demo
+   ```

@@ -6,7 +6,7 @@ The windows structure is an array of arrays. The outer array is always five elem
 
 The inner array of each of these dimensions is in the format of
 
-```
+```json
 [
   current time in the dimension unit,
   current time in the dimension unit - 1 dimension unit,
@@ -15,7 +15,7 @@ The inner array of each of these dimensions is in the format of
 ]
 ```
 
-If the windows was pulled from January 31st we have an object that looks like this:
+If the windows was pulled from January 31st, then the object will look like the one below:
 
 ```json
 [
@@ -51,7 +51,7 @@ A conceptual representation as a JSON of the above object may look like:
 
 In the _month_ dimension, we have a quantity of 31 for the whole month of January. In the day usage, we have a quantity of 1 for the day of January 31st, 30th, 29th, 28th, and 27th. A null means that there is no quantity in that particular time.
 
-The purpose of keeping track of the previous days is to allow a submission of usage up to several days late. When usage is retrieved, it has a processed time in milliseconds. Those previous indices are saying "I know of all this usage at the processed time". If Abacus allows submission up to 5 days late, the date when you can get the most up-to-date data for the whole month of January is February 4th.
+The purpose of keeping track of the previous days is to allow a submission of usage up to several days late. When usage is retrieved, it has a processed time in milliseconds. Those previous indices are saying "I know of all this usage at the processed time". If Abacus allows submission up to 5 days late, the date when a Report Consumer can get the most up-to-date data for the whole month of January is February 4th.
 
 
 **Example:** Charting usage

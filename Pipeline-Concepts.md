@@ -12,9 +12,9 @@ Resource providers are responsible for generating the usage events (documents) a
 
 ## Related Links
 
-[Functions](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Functions)  
-[Measures](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Measures)  
-[Metrics](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Metrics)  
-[Plans](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Plans)
-[Time Windows](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Time-Windows)  
-[Slack Window](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Slack-Window)
+[Functions](Functions)  
+[Measures](Measures)  
+[Metrics](Metrics)  
+[Plans](Plans)
+[Time Windows](Time-Windows)  
+[Slack Window](Slack-Window)

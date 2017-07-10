@@ -50,5 +50,5 @@ The diagram below shows the Resource Provider and Resource Consumer roles:
 
 ## Related Links
 
-[Overview](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Overview)  
-[Pipeline Concepts](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Pipeline-Concepts)
+[Overview](Overview)  
+[Pipeline Concepts](Pipeline-Concepts)
