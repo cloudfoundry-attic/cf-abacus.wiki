@@ -8,7 +8,7 @@ We distinguish the following two scenarios:
 
 I am a service provider and like to meter usage of my service. The service is a CF service which is consumed via Service Broker API.
 
-[[/03_Cloud-Foundry/03_Metering/images/service-provider.png|Service Provider]]
+[[images/service-provider.png|Service Provider]]
 
 Example: I provide the MongoDB service and like to meter the actual stored data volume per service instance.  
 
@@ -77,7 +77,7 @@ Fields:
 
 I like to meter data of my multi-tenant application. Application is called by a consumer tenant who does not necessarily has an org/space (i.e. consumer might be a plain SaaS customer who has no own org/space). Consumer calls app with a tenant-specific URL, API key or OAuth scope to identify itself.
 
-[[/03_Cloud-Foundry/03_Metering/images/multi-tenant-app.png|Multi-tenant Application]]
+[[images/multi-tenant-app.png|Multi-tenant Application]]
 
 ## Agents
 **Resource provider** runs as part of the `emporiumify` application (guid d98b5916-3c77-44b9-ac12-045678edabae) in organization `shop`, space `cart` (guid d98b5916-3c77-44b9-ac12-04456df23eae). It provides marketplace services to end-users.
