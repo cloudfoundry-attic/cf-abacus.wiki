@@ -1,12 +1,12 @@
 # Submitting a document
 
 ## Who can submit?
-[Resource providers](https://github.infra.hana.ondemand.com/cloudfoundry/cf-docs/wiki/Resource-provider-guide)
+[Resource providers](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Roles#resource-provider)
 
 ## How to submit it?
 See https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/api.md#method-insert
 
-As Abacus is secured you'll need to obtain an OAuth token with the correct scope first.
+If Abacus is secured you'll need to obtain an OAuth token with the correct scope first.
 
 #  Document structure
 

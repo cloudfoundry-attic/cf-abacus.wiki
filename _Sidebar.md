@@ -10,7 +10,8 @@
 * [Time Windows](Time-Windows)
 * [Slack Window](Slack-Window)   
 
-[Submitting Usage](Submitting-Usage)  
+[Submitting Usage](Submitting-Usage)   
+[Creating a Resource Provider](Creating-a-Resource-Provider)   
 [Usage Reports](Usage-Reports)  
 [Dealing with Network Issues](Dealing-with-Network-Issues)  
 
