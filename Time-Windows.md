@@ -6,7 +6,7 @@ The windows structure is an array of arrays. The outer array is always five elem
 
 The inner array of each of these dimensions is in the format of
 
-```json
+```
 [
   current time in the dimension unit,
   current time in the dimension unit - 1 dimension unit,
