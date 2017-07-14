@@ -4,7 +4,7 @@ A list of (potential) features for Abacus v2:
 * Enable bloom filter
 * Direct container-to-container communication
 * Use start/end dates instead of submission date to reduce DB and simplify logic. Can help get rid of `SLACK` and enable arbitrary interval reports.
-* Reporting should handle > 300,000 consumers
+* Reporting should handle > 300,000 consumers (data items in report)
    * event loop not blocked by reporting
       * CF healthcheck should work fine
       * no OOM due to lots of objects created
