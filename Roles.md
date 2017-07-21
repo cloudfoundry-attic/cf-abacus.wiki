@@ -4,7 +4,7 @@
 * [User](#user)
 * [Abacus Integrator](#abacus-integrator)
 * [Resource Provider](#resource-provider)
-* [Report Consumer](#report-consumer)
+* [Usage Consumer](#usage-consumer)
 
 # Cloud Foundry Operator
 
