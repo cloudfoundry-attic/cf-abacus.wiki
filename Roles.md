@@ -38,7 +38,9 @@ The main responsibility of the Abacus integrator is the correct functioning of t
 
 # Resource Provider
 
-The resource provider is in charge of providing resources to the users. Resource providers  meter the resource usage by generating the usage events (documents) and submitting them to Abacus.
+The resource provider is in charge of providing resources to the users. Resource providers  meter the resource usage by generating the usage events (documents) and submitting them to Abacus. 
+
+Resource providers can define the structure of the data specific to a cloud resource with three different plans: [Metering, Rating, and Pricing Plan](Plans). The “measured usage” data which is sent in the usage document will, conforms to the measures and metrics defined in the plans.
 
 # Usage Consumer
 
