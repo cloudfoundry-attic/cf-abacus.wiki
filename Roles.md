@@ -40,11 +40,11 @@ The main responsibility of the Abacus integrator is the correct functioning of t
 
 The resource provider is in charge of providing resources to the users. Resource providers  meter the resource usage by generating the usage events (documents) and submitting them to Abacus.
 
-# Report Consumer
+# Usage Consumer
 
 The report consumer requests usage reports from Abacus. Such reports can be presented directly to the user or used to feed external systems like monitoring or billing.
 
-The diagram below shows the Resource Provider and Resource Consumer roles:
+The diagram below shows the Resource Provider and Usage Consumer roles:
 
 [[/images/resourceProvider_reportConsumer.png|Resource Provider and Resource Consumer roles]]
 
