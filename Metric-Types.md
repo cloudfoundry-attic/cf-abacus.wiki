@@ -24,11 +24,36 @@ In this example, the storage value is converted from Bytes to Gigabyte by divisi
 
 # Time-Based
 
-Time-based metrics are _stateful_. You store the state of the resource instance and use it to calculate the result on request.
+Time-based metrics are _stateful_. Abacus stores the state of the resource instance and uses it to calculate the result on request.
 
 The linux-container plan contains the gigabytes **per hour**. The usage is ongoing and grows over time.
 
 It is important to note that time-based metrics often use compound data structures to keep track of the usage. For example, you submit the previous and the current measures of the container resource to calculate the GB/h usage.
+
+In this example below Abacus internally defines data structures _consumed_ and _consuming_ to determine the amount of the resource that has already been consumed and the amount of resource that is currently being consumed respectively. This works by applying negative consumption to the data when there was previously a resource which was consumed, before being stopped. In addition, it adds a positive consumption value to the data when there was no consumption, before it was started.
+
+This methodology guarantees correctness if there are no missing usage records. This means that previous consumption needs to be submitted along with the current usage.
+
+```
+accumulate: ((a, qty, start, end, from, to, twCell) =>
+                {
+                    // Do not accumulate usage out of boundary
+                    if (end < from || end >= to)
+                        return null;   
+                    const past = from - start;
+                    const future = to - start;
+                    const td = past + future;
+ 
+                    return {
+                                // Keep the consuming & since to the latest value
+                                consuming: a && a.since > start ? a.consuming : qty.consuming,
+                                consumed: new BigNumber(qty.consuming).mul(td).add(new BigNumber(qty.previous_consuming).mul(td)).add(a ? a.consumed : 0).toNumber(),
+                                since: a && a.since > start ? a.since : start
+                            };
+                 }).toString(),
+```
+
+In this example, the accumulate function is applied when a usage document is received by Abacus. It checks whether the end timestamp sent with the usage document is within the _from_ and _to_ timestamps. Since Abacus currently only supports monthly reports, the _from_ and _to_ timestamps are usually the start and end of the month respectively. The constants defined here will help in performing the necessary calculations. The values being returned by the accumulate function will be passed to the aggregate function and then finally to the summarize function. Thus, the data returned by the summarize function will contain the information which a service might want to see in a report.
 
 ## Sample
 
