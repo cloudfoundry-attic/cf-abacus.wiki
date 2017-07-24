@@ -36,6 +36,17 @@ npm restart
 npm run demo
 ```
 
+## Possible Response Codes When Submitting Usage:
+
+| Code       | Description | 
+| ------------- |:-------------:| 
+|201 |          Successful submission of the usage document with no response body|
+|409 |          The submitted usage document has a timestamp older than the slack window or the submitted usage is duplicate (where all the IDs are the same, and metric may or may not be the same) with that of an already accepted document|
+|400 |        A field in the usage document is missing, i.e the organization field is missing. The response body will have a `JSON` object mentioning the missing field |
+|404 |         A value in one of the ID fields is invalid or is missing|
+|403  |         Insufficient scope error, encountered when the `resource_id` value is invalid|
+|500  |         Server Error |
+
 ## Related Links
  
 [Creating a Resource Provider](Creating-a-Resource-Provider)
