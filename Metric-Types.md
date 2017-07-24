@@ -6,11 +6,21 @@ Below you can find the characteristics of the two metric types in Abacus:
 
 # Discrete
 
-These metrics are _stateless_. They resemble message logs, since you simply submit them to Abacus. When you request an aggregated result from Abacus, it goes through the history of events and performs calculations, based on the defined formulas.
+These metrics are _stateless_. The usage records are submitted in a log-like manner to Abacus. When you request an aggregated result from Abacus, it goes through the history of events and performs calculations, based on the defined formulas. Discrete metrics are usually quite simple and deal with simple numbers in both measures and metrics.
 
-The object store plan is the typical use-case for discrete metrics. You submit the amount of storage used in the store in a log-like historical manner. Abacus then calculates the total amount spent.
+An example of discrete metric is shown below:
 
-The discrete metrics are usually quite simple and deal with simple numbers in both measures and metrics.
+```
+{
+        name: 'storage',
+        unit: 'GIGABYTE',
+        type: 'discrete',
+        meter: ((m) => new BigNumber(m.storage).div(1073741824).toNumber()).toString(),
+        aggregate: ((a, prev, curr, aggTwCell, accTwCell) => new BigNumber(a || 0).add(curr).toNumber()).toString()
+}
+```
+
+In this example, the storage value is converted from Bytes to Gigabyte by division. Then, when the end time of the current measure is between the “from” and “to” timestamps, the accumulate function returns the maximum amount of memory that has been used so far. In this case, “to” is the time until which the resource usage must be accumulated. Currently Abacus predefines the “from” and “to” times to refer to the start and end of a month. Although the dimension of the measures is predefined to contain “name” and “unit” only, they are sufficient to meter any kind of resource usage. In addition, the _accumulate_ and _aggregate_ functions can be used to perform different kinds of calculations. 
 
 # Time-Based
 
