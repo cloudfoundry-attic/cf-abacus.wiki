@@ -51,3 +51,12 @@ Abacus provides several examples on how to submit usage:
    npm restart
    npm run demo
    ```
+
+## Possible error codes when retrieving reports:
+
+| Code       | Description | 
+| ------------- |:-------------:| 
+|200  |         Report has been successfully obtained. The response body will contain a `JSON` object containing details of the report as mentioned in the Abacus documentation |
+404      |       Usage is not found |
+403     |        Insufficient scope error encountered when the `resource_id` value is invalid |
+500     |        Internal server error |
