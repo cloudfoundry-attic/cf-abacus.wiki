@@ -213,3 +213,8 @@ Both of these micro-services can scale via different applications. We need to pr
 * `abacus-usage-collector` for all usage-collecotr-<number> apps
 
 In this way the providers and reporting consumers have to keep track of just one URL. The Cloud Foundry router handles the load-balancing between the 2 sets of applications.
+
+# Related Links:
+
+[Submitting Usage](Submitting-Usage)  
+[Creating a Resource Provider](Creating-a-Resource-Provider)
