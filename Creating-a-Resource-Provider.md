@@ -48,3 +48,4 @@ Please check the [network issues](Dealing-with-Network-Issues) section for hints
 ## Related Links
 
 [Submitting Usage](Submitting-Usage)  
+[Security](Security)
