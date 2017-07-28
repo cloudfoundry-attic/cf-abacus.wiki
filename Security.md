@@ -7,10 +7,10 @@
 
 # Usage
 
-With regards to the processing of usage records, the following rules apply:
+With regards to the processing of submitted usage, the following rules apply:
 
-* Only Resource Providers can submit usage records. Resource Providers can submit usage records only for their resources.
-* In case of processing errors, only an authorized user can reprocess usage records that have not been processed yet.
+* Only Resource Providers can submit usage. Resource Providers can submit usage only for their resources.
+* In case of processing errors, only an authorized user can reprocess usage that has not been processed yet.
 * Only authorized users can view usage reports. Authorized users can view only their usage reports.
 
 # Secure Communication
