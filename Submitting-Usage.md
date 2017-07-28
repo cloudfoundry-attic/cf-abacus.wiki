@@ -50,3 +50,4 @@ npm run demo
 ## Related Links
  
 [Creating a Resource Provider](Creating-a-Resource-Provider)
+[Security](Security)
