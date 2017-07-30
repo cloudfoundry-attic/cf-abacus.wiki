@@ -19,6 +19,7 @@ The service needs to provide their _organization_id_, _space_id_, _consumer_id_,
 
 Further, the **resource_id**, **plan_id** and **resource_instance_id** provide the services with a further level of aggregation that can be incorporated. Any distinct values in these fields will allow Abacus to aggregate usage records in a hierarchical method in the following order:  
 _account -> organization -> space -> consumer -> resource -> resource_instance_  
+
 The HTTP POST call should address the end point `/v1/metering/collected/usage` on your respective landscapes.  
 
 ## Examples
