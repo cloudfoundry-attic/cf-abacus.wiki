@@ -1,5 +1,21 @@
 In order to submit a usage document, use the [insert method](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/api.md#method-insert), described in the API doc with the URL of the Abacus usage collector. You can see the structure of the data which is to be sent through a Usage Document [here](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/api.md#json-representation).
 
+The service needs to provide their _organization_id_, _space_id_, _consumer_id_, _plan_id_, _resource_id_ and _resource_instance_id_ information specific to each cloud resource.
+
+With respect to the _start_ and _end timestamp_, there are several points to note:
+
+* The _start timestamp_ should have a value numerically before the _end timestamp_.
+* [Slack Window](Slack-Window) –  specifies the amount of time by which a usage document can be submitted late.
+There is no UPDATE or DELETE API available. Data is maintained with the principles of bookkeeping.
+organization_id / space_id: Refers to the organization and space IDs under which the consumer service/app is running.
+consumer_id: This represents the ID of the app that is consuming the resource.
+resource_id: This refers to the identifier of the service.
+plan_id: This refers to the ID of the plan that Abacus is going to use.
+resource_instance_id: This refers to the tenant that is running on the resource, which is going to be metered.
+Further the resource_id, plan_id and resource_instance_id provide the services with a further level of aggregation that can be incorporated. Any distinct values in these fields will allow Abacus to aggregate usage records in a hierarchical method in the following order:
+account -> organization -> space -> consumer -> resource -> resource_instance
+The HTTP POST call should address the end point /v1/metering/collected/usage on your respective landscapes.
+
 The collector is usually accessed via `https://abacus-usage-collector.<cf-domain>`. Contact your Abacus Integrator to obtain the exact URL.
 
 ## Examples
