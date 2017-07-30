@@ -1,3 +1,8 @@
+# Overview
+
+Abacus follows the Cloud Foundry user authentication and authorization model. It uses _HTTPS_ to provide secure communication and then _OAuth_ to authorize.   
+Service providers need to generate tokens in order to send usage documents or to retrieve reports. There are two kinds of tokens: _resource token_ and a _service token_. Resource providers need to submit an _OAuth token_ with the usage data for any resource.  
+
 # Concepts
 
 * [Usage](#usage)
