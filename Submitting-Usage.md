@@ -2,14 +2,6 @@ In order to submit a usage document, use the [insert method](https://github.com/
 
 The collector is usually accessed via `https://abacus-usage-collector.<cf-domain>`. Contact your Abacus Integrator to obtain the exact URL.
 
-## Security
-
-Abacus can work in secured and non-secured modes. Please contact your Abacus integrator to check if Abacus is secured.
-
-A secured Abacus would require [resource token](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/security.md#resource-tokens) for the submission of every usage document. The token can be obtained from [token issuer](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/security.md#token-issuer).
-
-**_Note:_** Abacus provides the [oauth module](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/utils/oauth) to help with obtaining the needed token. For more information about how to use it, see the [Demo client](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/client/src/test/test.js) example.
-
 ## Examples
 
 Abacus provides several examples on how to submit usage:
