@@ -11,14 +11,14 @@ There is no _UPDATE_ or _DELETE API_ available. Data is maintained with the prin
 
 The service needs to provide their _organization_id_, _space_id_, _consumer_id_, _plan_id_, _resource_id_ and _resource_instance_id_ information specific to each cloud resource.
 
-**organization_id / space_id** refers to the organization and space IDs under which the consumer service/app is running.
-**consumer_id** represents the ID of the app that is consuming the resource.
-**resource_id** refers to the identifier of the service.
-**plan_id** refers to the ID of the plan that Abacus is going to use.
-**resource_instance_id** refers to the tenant that is running on the resource, which is going to be metered.
-Further, the **resource_id**, **plan_id** and **resource_instance_id** provide the services with a further level of aggregation that can be incorporated. Any distinct values in these fields will allow Abacus to aggregate usage records in a hierarchical method in the following order:
-_account -> organization -> space -> consumer -> resource -> resource_instance_
-The HTTP POST call should address the end point `/v1/metering/collected/usage` on your respective landscapes.
+**organization_id / space_id** refers to the organization and space IDs under which the consumer service/app is running.  
+**consumer_id** represents the ID of the app that is consuming the resource.  
+**resource_id** refers to the identifier of the service.  
+**plan_id** refers to the ID of the plan that Abacus is going to use.  
+**resource_instance_id** refers to the tenant that is running on the resource, which is going to be metered.  
+Further, the **resource_id**, **plan_id** and **resource_instance_id** provide the services with a further level of aggregation that can be incorporated. Any distinct values in these fields will allow Abacus to aggregate usage records in a hierarchical method in the following order:  
+_account -> organization -> space -> consumer -> resource -> resource_instance_  
+The HTTP POST call should address the end point `/v1/metering/collected/usage` on your respective landscapes.  
 
 ## Examples
 
