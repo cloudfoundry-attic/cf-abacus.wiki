@@ -16,9 +16,10 @@ There are [several examples](https://github.com/cloudfoundry-incubator/cf-abacus
 
 Abacus provides several examples on how to submit usage:
 
-* [Usage report](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/client/src/test/report.js)
+<details>
+<summary><b>Usage report</b></summary>
 
-   Obtains _summary usage report_ for an organization.
+   The [Usage report](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/client/src/test/report.js) obtains _summary usage report_ for an organization.
 
    Run the report example with:
 
@@ -27,10 +28,12 @@ Abacus provides several examples on how to submit usage:
    npm restart
    cd node_modules/abacus-demo-client && node src/test/report.js
    ```
+</details>
 
-* [GraphQL](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/client/src/test/post.js)
+<details>
+<summary><b>GraphQL</b></summary>
 
-   Submits usage to a non-secured Abacus.
+   The [GraphQL](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/client/src/test/post.js) submits usage to a non-secured Abacus.
 
    Run the GraphQL example with:
 
@@ -39,10 +42,12 @@ Abacus provides several examples on how to submit usage:
    npm restart
    cd node_modules/abacus-demo-client && node src/test/graphql.js
    ```
+</details>
 
-* [Demo client](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/client/src/test/test.js)
+<details>
+<summary><b>Demo client</b></summary>
 
-   Simulates a Service Provider and a Report Consumer. Submits usage and verifies the submission by retrieving a usage report. Works with a secured Abacus.
+The [Demo client](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/client/src/test/test.js) simulates a Service Provider and a Report Consumer. Submits usage and verifies the submission by retrieving a usage report. Works with a secured Abacus.
 
    To run the demo client:
 
@@ -51,6 +56,7 @@ Abacus provides several examples on how to submit usage:
    npm restart
    npm run demo
    ```
+</details>
 
 ## Possible error codes when retrieving reports:
 
