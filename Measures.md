@@ -1,4 +1,4 @@
-_Measure_ can be defined as "the determination or estimation of ratios of quantities<sup>[1](#footnote1)</sup> or "the extent, dimensions, quantity, etc., of something, ascertained especially by comparison with a standard<sup>[2](#footnote1)</sup>.
+_Measure_ can be defined as "the determination or estimation of ratios of quantities<sup>[1](#footnote1)</sup> or "the extent, dimensions, quantity, etc., of something, ascertained especially by comparison with a standard<sup>[2](#footnote2)</sup>.
 
 Measures are the raw data that Resource Providers submit to Abacus. Each measure consists of multiple entries, each of them associated with a name and unit.
 
