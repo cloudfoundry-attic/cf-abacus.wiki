@@ -54,7 +54,8 @@ In the _month_ dimension, we have a quantity of 31 for the whole month of Januar
 The purpose of keeping track of the previous days is to allow a submission of usage up to several days late. When usage is retrieved, it has a processed time in milliseconds. Those previous indices are saying "I know of all this usage at the processed time". If Abacus allows submission up to 5 days late, the date when a Report Consumer can get the most up-to-date data for the whole month of January is February 4th.
 
 
-**Example:** Charting usage
+<details>
+<summary>Example: Charting usage</summary>
 
 If our x-axis is the time dimension, we may want to consider to what granularity we want to show our data. Is it quantity over an entire month? If so, we would want to use the values from the month dimension. The same applies for any other dimensions.
 
@@ -76,3 +77,5 @@ If we assume that with each submission, the quantity for the month is incremente
 
 * the 1st point has an x-axis of value 1467331200000 and y-axis of value 1
 * the last point has an x-axis value of 1470009600000 and y-axis value of 186
+
+</details>
