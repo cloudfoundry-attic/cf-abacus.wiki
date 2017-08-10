@@ -20,7 +20,7 @@ Resource Consumption Service Terminology
 |[Plan](Plans)|Measures and metrics are grouped into a single entity called a plan. Plans provide resource providers with a way to express the relationship between the measures and metrics.|
 |Plan ID|The Abacus Plan ID, or just Plan ID, is an identifier used by Abacus to distinguish a concrete Service Plan to be billed.|
 |[Pricing Plan](Plans#pricing-plan)|The Abacus Pricing Plan specifies the amount of money that needs to be charged for a given usage, based on the Country of origin of the Resource Consumer.|
-|[Reporting micro-service](Pipeline-Concepts)|A pipeline concept. A micro-service that provides usage reports and summaries.|
+|[Reporting micro-service](Pipeline-Concepts)|A pipeline component that provides usage reports and summaries.|
 |[Rating Plan](Plans#rating-plan)|The Abacus Rating plan specifies how the final aggregated usage information should be rated.|
 |Resource Consumer|The software of the customer that is making use of a specific instance of a service provided by a Resource Provider.|
 |Resource ID|The Abacus Resource ID, or just Resource ID, is a GUID used by Abacus to distinguish the Resource Provider and concrete Service for which usage information is sent. |
@@ -36,5 +36,5 @@ Resource Consumption Service Terminology
 |[Time Windows](Time-Windows)|A range of time covering the boundaries of a specific time to a specific time dimension.|
 |[Usage Consumer](Roles#usage-consumer)|TThe usage consumer requests usage reports from Abacus.|
 |Usage Document|The artifact that is sent by Resource Providers to Abacus to report the usage produced by a given Resource Consumer.|
-|[Usage Event Collector](Pipeline-Concepts)|A pipeline concept. It receives and stores usage events.|
+|[Usage Event Collector](Pipeline-Concepts)|A pipeline component that receives and stores usage events.|
 </details>
