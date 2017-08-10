@@ -44,7 +44,7 @@ Resource providers can define the structure of the data specific to a cloud reso
 
 # Usage Consumer
 
-The report consumer requests usage reports from Abacus. Such reports can be presented directly to the user or used to feed external systems like monitoring or billing.
+The usage consumer requests usage reports from Abacus. Such reports can be presented directly to the user or used to feed external systems like monitoring or billing.
 
 The diagram below shows the Resource Provider and Usage Consumer roles:
 
