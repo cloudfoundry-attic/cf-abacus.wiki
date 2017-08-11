@@ -7,7 +7,7 @@ Resource Consumption Service Terminology
 |[Abacus Integrator](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Roles#abacus-integrator)|The responsible for the correct functioning of the Abacus components.|
 |Account|An abstraction that represents a single customer, owning multiple organizations.|
 |[Cloud Foundry Operator](Roles#cloud-foundry-operator)|The responsible for the day-to-day operation of Cloud Foundry.|
-|[Function](Functions)|A function is used by a Resource provide to combine measures into metrics. |
+|[Function](Functions)|A function is used by a Resource provider to combine measures into metrics. |
 </details>
 
 <details><summary>H-R</summary>
