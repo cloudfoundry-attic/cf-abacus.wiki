@@ -1,4 +1,4 @@
-A **function** is used by a Resource provide to combine measures into metrics. A Resource provider should define six JavaScript functions: `meter`, `accumulate`, `aggregate`, `rate`, `summarize`, and `charge`.
+A **function** is used by a Resource provider to combine measures into metrics. A Resource provider should define six JavaScript functions: `meter`, `accumulate`, `aggregate`, `rate`, `summarize`, and `charge`.
 
 Considering these six functions, the Abacus processing pipeline is a simple composition that can be expressed as follows:
 
