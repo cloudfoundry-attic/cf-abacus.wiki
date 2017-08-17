@@ -1,8 +1,8 @@
 By using `get` methods a Report Consumer can obtain the following:
 
-* [Usage Summary Report](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/api.md#usage-summary-report) - this report provides a summary of aggregated cloud resource consumption, specific to an organization at a specific time period.
+* [Usage Summary Report](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/api.md#usage-summary-report) - this report provides a summary of aggregated cloud resource consumption, specific to an organization at a specific time period. On [secured](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Security) Abacus the scope of the OAuth token determines the response. If a system token is used an aggregated report contining all consumed resources for the specified organization will be returned. When resource token is used than the report will contain only the resource that is part from the token scope.
 * [Resource Instance Report](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/api.md#resource-instance-usage-summary-report) - this report provides a summary of aggregated cloud resource usage incurred by a specific resource instance within an organization and specific plans at a particular time.
-* [Aggregated Usage Report](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/api.md#graphql-usage-query) - this report provides a summary of cloud resource usage. This information can be queried by using GraphQL query language. 
+* [Aggregated Usage Report](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/api.md#graphql-usage-query) - this report provides a summary of cloud resource usage. This information can be queried by using GraphQL query language.
 
 All reports are requested from the _Reporting_ micro-service, with a URL in the following format `https://abacus-usage-reporting.<cf domain>`. Contact your Abacus Integrator for the exact URL.
 
@@ -60,8 +60,8 @@ The [Demo client](https://github.com/cloudfoundry-incubator/cf-abacus/blob/maste
 
 ## Possible error codes when retrieving reports:
 
-| Code       | Description | 
-| ------------- |:-------------:| 
+| Code       | Description |
+| ------------- |:-------------:|
 |200  |         Report has been successfully obtained. The response body will contain a `JSON` object containing details of the report as mentioned in the Abacus documentation |
 404      |       Usage is not found |
 403     |        Insufficient scope error encountered when the `resource_id` value is invalid |
