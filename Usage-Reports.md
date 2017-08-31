@@ -19,15 +19,28 @@ Abacus provides several examples on how to submit usage:
 <details>
 <summary><b>Usage report</b></summary>
 
-   The [Usage report](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/client/src/test/report.js) obtains _summary usage report_ for an organization.
+The [Usage report script](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/scripts/abacus-get-usage.sh) obtains _summary usage report_ for an organization.
 
-   Run the report example with:
+Run the report script with:
 
    ```bash
-   cd ~/workspace/cf-abacus
-   npm restart
-   cd node_modules/abacus-demo-client && node src/test/report.js
+   export CLIENT_ID=<uaa client id> 
+   export CLIENT_SECRET=<client secret>
+   export DOMAIN=<Cloud Foundry domain>
+   export RESOURCE_ID=<usage resource id> # not required if system client is used
+   
+   cd ~/workspace/cf-abacus/demo/scripts
+   ./get-abacus-usage <organization id>
    ```
+   The **RESOURCE_ID** should be the same that was used to [submit usage](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Submitting-Usage) except if using a [system token](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Security#authentication-and-authorization).
+ 
+   The organization id can be obtained using the CF CLI:
+
+   ```bash
+   cf org <org name> --guid
+   ```
+
+   Another example (written in nodejs) can be found in the [demo application](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/client).
 </details>
 
 <details>
