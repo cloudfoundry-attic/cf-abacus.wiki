@@ -12,7 +12,7 @@ Check with your [Abacus Integrator](https://github.com/SAP/cf-abacus/wiki/Roles#
 
 If you want to experiment with the example provisioning and account plugins for local development follow the steps below: 
 
-* add the metering, rating and pricing plan files under [plans directory](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/plugins/provisioning/src/plans)
+* add the metering, rating and pricing plan files under [plans directory](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/plugins/provisioning/src/plans). If new files created, they should be added to git, otherwise they will be automatically removed during rebuild by `git clean -df`
 * change the [plan mappings](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/config/mappings/src/plans) for the three plans
 * rebuild the project with:
 
