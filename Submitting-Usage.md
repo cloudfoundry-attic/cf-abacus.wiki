@@ -50,6 +50,8 @@ npm restart
 npm run demo
 ```
 
+* You can also refer to the [broker test app](https://github.com/cloudfoundry-incubator/cf-abacus-broker/blob/master/test/broker/src/test/test-app/app.js) as an example. 
+
 ## Possible Response Codes When Submitting Usage:
 
 | Code       | Description | 
