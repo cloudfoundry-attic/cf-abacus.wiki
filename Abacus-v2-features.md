@@ -13,6 +13,4 @@ A list of (potential) features for Abacus v2:
       * new requests should be handled and processed in timely manner
    * background processing and persistence?
 
-Document with more details on the major topics can be found here:
-
-https://docs.google.com/document/d/15tst4kCnvQ-SiTG4TtM5eXm6hIEhYZ_31BanDKq3h1A/edit?usp=sharing
+Document with more details on the major topics can be found here: https://docs.google.com/document/d/15tst4kCnvQ-SiTG4TtM5eXm6hIEhYZ_31BanDKq3h1A/edit?usp=sharing
