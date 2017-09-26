@@ -10,8 +10,8 @@
  * [Sample Plans](Sample-Plans)  
 
 [Time Windows](Time-Windows)  
-[Slack Window](Slack-Window) 
-[Installing](Installation) 
+[Slack Window](Slack-Window)  
+[Installing](Installation)   
 [Submitting Usage](Submitting-Usage)    
 [Creating a Resource Provider](Creating-a-Resource-Provider)  
 [Security](Security)    
