@@ -232,5 +232,6 @@ In this way the providers and reporting consumers have to keep track of just one
 
 # Related Links:
 
-[Submitting Usage](Submitting-Usage)
+[Installing](Installation)  
+[Submitting Usage](Submitting-Usage)  
 [Creating a Resource Provider](Creating-a-Resource-Provider)
