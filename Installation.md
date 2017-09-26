@@ -101,7 +101,7 @@ THROTTLE: 100
 <details>
 <summary><b>DB</b></summary>
 
-These allow you to specify what _DB_ should be used (service or external URL), _type of database_, and finally, specify if you need app-level sharding if needed.
+These allow you to specify what _DB_ should be used (service or external URL), _type of database_, and finally, specify app-level sharding if needed.
 
 ````
 DBALIAS: db-common
