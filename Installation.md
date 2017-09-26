@@ -4,7 +4,7 @@ Abacus runs as a set of applications deployed to Cloud Foundry. Each application
 
 Before starting Abacus for the first time you need to [create your billing epoch](https://docs.cloudfoundry.org/running/managing-cf/usage-events.html#creating-your-billing-epoch).
 
-# Metering Cloud Foundry app and service usage
+# Metering app and service usage
 
 Abacus comes with a CF [app bridge](lib/cf/applications) and [services bridge](lib/cf/services) that act as resource providers for Cloud Foundry app and service runtime usage. They read Cloud Foundry [usage events](https://docs.cloudfoundry.org/running/managing-cf/usage-events.html) using Cloud Controller [API](http://apidocs.cloudfoundry.org/) and reports usage to the Abacus usage [collector](lib/metering/collector).
 
