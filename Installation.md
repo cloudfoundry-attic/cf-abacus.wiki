@@ -48,6 +48,8 @@ npm run demo -- \
 
 All application manifests should be customized to reflect the setup of the Cloud Foundry landscape you are using.
 
+### Environment variables
+
 The environment variables that should be set can be divided into the following groups:
 
 <details>
@@ -107,12 +109,52 @@ DBCLIENT: abacus-mongoclient
 ````
 </details>
 
+### Example manifests
+
 <details>
-<summary><b>Accumulators example</b></summary>
+<summary><b>Applications bridge</b></summary>
+
+````
+### CF installation ###
+API: https://api.<domain>:443
+AUTH_SERVER: https://api.<domain>:443
+JWTALGO: RS256
+JWTKEY: -----BEGIN PUBLIC KEY-----
+<  UAA public key >
+-----END PUBLIC KEY-----
+
+PRIMARY_DOMAIN: <domain>
+
+### Abacus landscape ###
+CF_CLIENT_ID: abacus-cf-bridge
+CF_CLIENT_SECRET: <secret>
+CLIENT_ID: abacus-linux-container
+CLIENT_SECRET: <secret>
+COLLECTOR: abacus-usage-collector
+EUREKA: abacus-eureka-plugin
+SECURED: true
+
+### Abacus specific ###
+EVAL_VMTYPE: vm
+DEBUG: e-abacus-*
+NODE_MODULES_CACHE: false
+NODE_OPTS: --max_old_space_size=256
+BATCH_SIZE: 50
+THROTTLE: 100
+
+### DB ###
+DBALIAS: db-common
+DBCLIENT: abacus-mongoclient
+````
+
+</details>
+
+<details>
+<summary><b>Accumulator</b></summary>
 
 The accumulators use the following set of variables:
 
-````
+```
 ACCOUNT: abacus-account-plugin
 AGGREGATOR: abacus-usage-aggregator
 API: https://api.<domain>:443
@@ -141,7 +183,7 @@ SAMPLING: 1h
 SECURED: true
 SLACK: 5D
 THROTTLE: 100
-````
+```
 
 Note that we have `SAMPLING` above, that means accumulator will create a new accumulated data document every hour. This reduces the amount of data in the DB, but also means we can lose 1h of data in case of crash, corrupted database, etc.
 
