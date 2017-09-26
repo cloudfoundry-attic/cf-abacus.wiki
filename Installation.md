@@ -1,5 +1,9 @@
 Abacus runs as a set of applications deployed to Cloud Foundry. Each application is configured to run in multiple instances for availability and performance. Service usage data is stored in CouchDB or MongoDB databases.
 
+# Billing Epoch
+
+Before starting Abacus for the first time you need to [create your billing epoch](https://docs.cloudfoundry.org/running/managing-cf/usage-events.html#creating-your-billing-epoch).
+
 # BOSH-Lite
 
 ## Deploying Abacus
