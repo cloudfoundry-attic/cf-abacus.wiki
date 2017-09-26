@@ -108,7 +108,7 @@ DBCLIENT: abacus-mongoclient
 </details>
 
 <details>
-<summary><b>Accumulators</b></summary>
+<summary><b>Accumulators example</b></summary>
 
 The accumulators use the following set of variables:
 
@@ -142,6 +142,10 @@ SECURED: true
 SLACK: 5D
 THROTTLE: 100
 ````
+
+Note that we have `SAMPLING` above, that means accumulator will create a new accumulated data document every hour. This reduces the amount of data in the DB, but also means we can lose 1h of data in case of crash, corrupted database, etc.
+
+Also we do a replay of our input DB to guarantee no data is stuck in our input DBs by supplying `REPLAY` with a value of 30 minutes. In this way we allow our applications to be down for updates for up to 30 minutes.
 </details>
 
 ## UAA Clients
