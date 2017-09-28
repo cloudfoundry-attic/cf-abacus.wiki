@@ -4,13 +4,13 @@ Abacus runs as a set of applications deployed to Cloud Foundry. Each application
 
 Before starting Abacus for the first time you need to [create your billing epoch](https://docs.cloudfoundry.org/running/managing-cf/usage-events.html#creating-your-billing-epoch).
 
-In order to do so, execute the [purge-events script](https://github.com/cloudfoundry-incubator/cf-abacus/blob/7c63535bb0ae4d28a6fdf974c99ff8de5e30557c/etc/concourse/scripts/purge-events). Make sure you have exported the right environment variables.
+In order to do that, execute the [purge-events script](https://github.com/cloudfoundry-incubator/cf-abacus/blob/7c63535bb0ae4d28a6fdf974c99ff8de5e30557c/etc/concourse/scripts/purge-events). Make sure you have exported the right environment variables.
 
 # Metering app and service usage
 
-Abacus comes with a CF [app bridge](lib/cf/applications) and [services bridge](lib/cf/services) that act as resource providers for Cloud Foundry app and service runtime usage. They read Cloud Foundry [usage events](https://docs.cloudfoundry.org/running/managing-cf/usage-events.html) using Cloud Controller [API](http://apidocs.cloudfoundry.org/) and reports usage to the Abacus usage [collector](lib/metering/collector).
+Abacus comes with a CF [app bridge](lib/cf/applications) and [services bridge](lib/cf/services) that act as resource providers for Cloud Foundry app and service runtime usage. They read Cloud Foundry [usage events](https://docs.cloudfoundry.org/running/managing-cf/usage-events.html) using Cloud Controller [API](http://apidocs.cloudfoundry.org/) and report usage to the Abacus usage [collector](lib/metering/collector).
 
-The Abacus CF bridges enables you to see runtime usage reports for the apps running on your Cloud Foundry instance. In order to start the bridge follow their README [here](lib/cf/applications/README.md) and [here](lib/cf/services/README.md).
+The Abacus CF bridge enables you to see runtime usage reports for the apps running on your Cloud Foundry instance. In order to start the bridge follow the README [here](blob/master/lib/cf/applications/README.md) and [here](lib/cf/services/README.md).
 
 # BOSH-Lite
 
