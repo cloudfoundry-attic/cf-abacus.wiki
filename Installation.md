@@ -202,13 +202,13 @@ Also we do a replay of our input DB to guarantee no data is stuck in our input D
 
 There are several UAA clients that Abacus needs to function correctly in secured mode. In case you use the application and service bridges, you need to create UAA clients to fetch usage events from Cloud Controller. All of these are created by our Concourse pipeline: https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/etc/concourse
 
-Additionally each Resource Provider needs to authenticate via token. We automate this via Abacus broker project: https://github.com/cloudfoundry-incubator/cf-abacus-broker 
+Additionally, each Resource Provider needs to authenticate via token. We automate this via the [Abacus broker project](https://github.com/cloudfoundry-incubator/cf-abacus-broker ).
 
-All UAA client IDs and secrets can be changed, but they should contain the right scopes, that Abacus uses for authentication/authorization of Resource Providers.
+All UAA client IDs and secrets can be changed, but they should contain the right scopes that Abacus uses for authentication/authorization of Resource Providers.
 
 ## Database
 
-Abacus requires CouchDB or MongoDB databases. Abacus integrator can:
+Abacus requires CouchDB or MongoDB databases. Abacus integrators can:
 * use Cloud Foundry service broker providing a database instance   
 * use user-provided services
 * specify DB URL directly with `DB` environment variable in application manifests
