@@ -8,7 +8,7 @@ In order to do that, execute the [purge-events script](https://github.com/cloudf
 
 # Metering app and service usage
 
-Abacus comes with a CF [app bridge](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/cf/applications) and [services bridge](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/cf/services) that act as resource providers for Cloud Foundry app and service runtime usage. They read Cloud Foundry [usage events](https://docs.cloudfoundry.org/running/managing-cf/usage-events.html) using Cloud Controller [API](http://apidocs.cloudfoundry.org/) and report usage to the Abacus usage [collector](lib/metering/collector).
+Abacus comes with a CF [app bridge](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/cf/applications) and [services bridge](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/cf/services) that act as resource providers for Cloud Foundry app and service runtime usage. They read Cloud Foundry [usage events](https://docs.cloudfoundry.org/running/managing-cf/usage-events.html) using Cloud Controller [API](http://apidocs.cloudfoundry.org/) and report usage to the Abacus usage [collector](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/metering/collector).
 
 The Abacus CF bridge enables you to see runtime usage reports for the apps running on your Cloud Foundry instance. In order to start the bridge follow the README documents [here](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/cf/applications/README.md) and [here](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/cf/services/README.md).
 
