@@ -4,7 +4,7 @@ Abacus runs as a set of applications deployed to Cloud Foundry. Each application
 
 Before starting Abacus for the first time you need to [create your billing epoch](https://docs.cloudfoundry.org/running/managing-cf/usage-events.html#creating-your-billing-epoch).
 
-In order to do that, execute the [purge-events script](https://github.com/cloudfoundry-incubator/cf-abacus/blob/7c63535bb0ae4d28a6fdf974c99ff8de5e30557c/etc/concourse/scripts/purge-events). Make sure you have exported the right environment variables.
+In order to do that, execute the [purge-events script](https://github.com/cloudfoundry-incubator/cf-abacus/blob/7c63535bb0ae4d28a6fdf974c99ff8de5e30557c/etc/concourse/scripts/purge-events). Make sure you have exported the right environment variables and that you have the right uaa clients created.
 
 # Metering app and service usage
 
