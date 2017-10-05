@@ -28,7 +28,7 @@ It seems that the [Password Grant](https://docs.cloudfoundry.org/api/uaa/version
 
 * In the worst case, an Abacus Operator would block their own `Username` and `Password`.
 * Should any credentials leak, those would be limited to that specific Abacus Operator. Additionally, tokens have an expiration period.
-* [The Cloud Foundry operator](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Roles#cloud-foundry-operator) have a way of controlling which Abacus Operators have access to which scopes for how long.
+* [The Cloud Foundry operator](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Roles#cloud-foundry-operator) has a way of controlling which Abacus Operators have access to which scopes for how long.
 * In case of a destructive operation, it is possible to ascertain the responsible Abacus Operator, since that information is contained in the token.
 
 ### Example
