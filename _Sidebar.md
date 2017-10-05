@@ -15,6 +15,7 @@
 [Submitting Usage](Submitting-Usage)    
 [Creating a Resource Provider](Creating-a-Resource-Provider)  
 [Security](Security)    
+ * [User Specific Token](User Specific Token)    
 [Usage Reports](Usage-Reports)    
 [Dealing with Network Issues](Dealing-with-Network-Issues)  
 [Glossary](Glossary)  
