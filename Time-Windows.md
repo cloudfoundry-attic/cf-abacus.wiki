@@ -31,9 +31,9 @@ A conceptual representation as a JSON of the above object may look like:
 
 ```json
 {
-  "Month": {
-    "0": 31
-  },
+  "Second": {},
+  "Minute": {},
+  "Hour": {},
   "Day": {
     "0": 1,
     "-1": 1,
@@ -41,9 +41,9 @@ A conceptual representation as a JSON of the above object may look like:
     "-3": 1,
     "-4": 1
   },
-  "Hour": {},
-  "Minute": {},
-  "Second": {}
+  "Month": {
+    "0": 31
+  }
 }
 ```
 
