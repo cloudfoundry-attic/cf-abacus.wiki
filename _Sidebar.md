@@ -12,8 +12,12 @@
 [Time Windows](Time-Windows)  
 [Slack Window](Slack-Window)  
 [Installing](Installation)   
-[Submitting Usage](Submitting-Usage)    
+[Submitting Usage](Submitting-Usage)   
+ * [Usage Document](Resource-Usage-Document)
+
 [Creating a Resource Provider](Creating-a-Resource-Provider)  
+ * [Scenarios](Resource-Provider-Scenarios) 
+
 [Security](Security)    
  * [User‐Specific Token](User‐Specific-Token)   
  
