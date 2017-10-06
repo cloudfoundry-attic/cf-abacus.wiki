@@ -5,22 +5,22 @@
 [Metrics](Metrics) 
  * [Metric Types](Metric-Types)  
 
-[Plans](Plans)   
+[Plans](Plans)
  * [Functions](Functions) 
- * [Sample Plans](Sample-Plans)  
+ * [Sample Plans](Sample-Plans)   
 
 [Time Windows](Time-Windows)  
 [Slack Window](Slack-Window)  
 [Installing](Installation)   
-[Submitting Usage](Submitting-Usage)   
+[Submitting Usage](Submitting-Usage)
  * [Usage Document](Resource-Usage-Document)
 
-[Creating a Resource Provider](Creating-a-Resource-Provider)  
- * [Scenarios](Resource-Provider-Scenarios) 
+[Creating a Resource Provider](Creating-a-Resource-Provider)
+ * [Scenarios](Resource-Provider-Scenarios)   
 
-[Security](Security)    
+[Security](Security)
  * [User‐Specific Token](User‐Specific-Token)   
- 
+
 [Usage Reports](Usage-Reports)    
 [Dealing with Network Issues](Dealing-with-Network-Issues)  
 [Glossary](Glossary)  
