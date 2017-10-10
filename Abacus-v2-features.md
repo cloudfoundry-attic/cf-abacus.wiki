@@ -1,11 +1,11 @@
 A list of (potential) features for Abacus v2:
 
 * Asynchronous pipeline
-** notifications on failure
+   * notifications on failure
 * Enable bloom filter
 * Direct container-to-container communication
 * Use start/end dates instead of submission date to reduce DB and simplify logic. Can help get rid of `SLACK` and enable arbitrary interval reports.
-** Use only one date in usage document
+   * Use only one date in usage document
 * Remove seconds and minutes time-windows
 * Code-base reformat from 80 to 120 columns
 * Reporting should handle > 2 000 000 consumers (data items in report)
