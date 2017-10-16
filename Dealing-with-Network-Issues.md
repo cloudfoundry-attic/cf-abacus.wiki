@@ -81,6 +81,15 @@ Example request:
 ```
 </details>
 
+The API is not transactional, meaning that some operations might succeed, others might fail and there is no rollback of the already processed data. Clients have to scan the result and decide which records to re-post.
+
+Here are the response codes and action you can take:
+* 201 with no error field in body: success; do not retry
+* 201 with error field in body: failed; do not retry - usually problem with the plan
+* 409: conflict; do not retry
+* other 4x: do not retry
+* other 5x: retry
+
 # Throttling requests
 
 Even with batching, the number of requests is not limited and it can grow beyond the capabilities of the physical machine. This, in turn, results in network failures or VM/engine errors and crashes, depending on the used stack.
