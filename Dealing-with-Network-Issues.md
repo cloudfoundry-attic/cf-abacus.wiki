@@ -42,7 +42,7 @@ This technique allows you to reduce the bandwidth and the latency, compared to u
 If you use Node.js you can combine our [`abacus-request`](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/utils/request) and [`abacus-batch`](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/utils/batch
 ) modules like this: `batch(request)`
 
-Or you can POST to the `/batch` endpoint of [collector](https://abacus-usage-collector.<domain>/batch) with an array of requests.
+Or you can POST to the `/batch` endpoint of collector (https://abacus-usage-collector.<domain>/batch) with an array of requests.
 <details>
 <summary>Batch request</summary>
 Example request:
