@@ -42,7 +42,9 @@ This technique allows you to reduce the bandwidth and the latency, compared to u
 If you use Node.js you can combine our [`abacus-request`](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/utils/request) and [`abacus-batch`](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/utils/batch
 ) modules like this: `batch(request)`
 
-Or you can POST to the `/batch` endpoint of [collector](https://abacus-usage-collector.cfapps.sap.hana.ondemand.com/batch) with an array of requests:
+Or you can POST to the `/batch` endpoint of [collector](https://abacus-usage-collector.cfapps.sap.hana.ondemand.com/batch) with an array of requests.
+<details>
+<summary>Batch request example</summary>
 ```json
 [{ 
    uri: '/v1/metering/collected/usage',
@@ -75,6 +77,7 @@ Or you can POST to the `/batch` endpoint of [collector](https://abacus-usage-col
    }
 }]
 ```
+</details>
 
 # Throttling requests
 
