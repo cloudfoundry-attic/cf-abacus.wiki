@@ -46,6 +46,7 @@ Or you can POST to the `/batch` endpoint of [collector](https://abacus-usage-col
 <details>
 <summary>Batch request</summary>
 Example request:
+
 ```json
 [{ 
    "uri": "/v1/metering/collected/usage",
