@@ -1,4 +1,7 @@
-To calculate the average sum of all measures use the following plan:
+### Calculate the average sum of all measures
+
+Abacus does not support average out of the box, but this is easily implemented keeping the sum and the count of elements in compound object. This also increases the accuracy of the result.
+
 <details><summary>Average sum plan</summary>
 
 ```javascript
@@ -21,7 +24,10 @@ To calculate the average sum of all measures use the following plan:
 ```
 </details>
 
-Sum several measures into one, while still keeping a breakdown of the individual components:
+### Sum several measures into one
+
+Here we are summing several measures into individual metrics. Then we have a global sum `transactions` that counts the number of all operations. We want to keep a breakdown of the individual components, plus the total count of operations.
+
 <details><summary>Sum of all transactions</summary>
 
 ```javascript
