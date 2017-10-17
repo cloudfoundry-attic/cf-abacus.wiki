@@ -114,6 +114,8 @@ Or you can POST to the `/batch` endpoint of collector (https://abacus-usage-coll
 
 The API is not transactional, meaning that some operations might succeed, others might fail and there is no rollback of the already processed data. Clients have to scan the result and decide which records to re-post.
 
+We recommend to use smaller batch size to improve the load distribution across the Abacus micro-services. A good starting point is to have 20 requests.
+
 Here are the response codes and action you can take:
 * 201 with no error field in body: success; do not retry
 * 201 with error field in body: failed; do not retry - usually problem with the plan
