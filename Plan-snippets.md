@@ -24,9 +24,9 @@ Abacus does not support average out of the box, but this is easily implemented k
 ```
 </details>
 
-### Sum several measures into one
+### Count of several metrics
 
-Here we are summing several measures into individual metrics. Then we have a global sum `transactions` that counts the number of all operations. We want to keep a breakdown of the individual components, plus the total count of operations.
+Here we are summing several kind of transactions (`charges`, `refunds`, `others`) into individual metrics. Then we have a global sum `transactions` that counts the number of all operations. We want to keep a breakdown of the individual components, plus the total count of operations.
 
 <details><summary>Sum of all transactions</summary>
 
@@ -57,13 +57,9 @@ Here we are summing several measures into individual metrics. Then we have a glo
       others: new BigNumber(m.others || 0).toNumber()
     }),
     accumulate: (a, c) => {
-      const currentCharges = c.charges ? c.charges : 0;
-      const currentRefunds = c.refunds ? c.refunds : 0;
-      const currentOthers = c.others ? c.others : 0;
-      
-      const charges = a ? new BigNumber(a.charges).add(currentCharges) : currentCharges;
-      const refunds = a ? new BigNumber(a.refunds).add(currentRefunds) : currentRefunds;
-      const others = a ? new BigNumber(a.others).add(currentOthers) : currentOthers;
+      const charges = a ? new BigNumber(a.charges).add(c.charges) : c.charges
+      const refunds = a ? new BigNumber(a.refunds).add(c.refunds) : c.refunds;
+      const others = a ? new BigNumber(a.others).add(c.others) : c.others;
       
       const transactions = a ?
         a.transactions.add(charges).add(refunds).add(others) :
