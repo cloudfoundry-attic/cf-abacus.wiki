@@ -7,6 +7,7 @@
 
 [Plans](Plans)
  * [Functions](Functions) 
+ * [Snippets](Plan-snippets)
  * [Sample Plans](Sample-Plans)   
 
 [Time Windows](Time-Windows)  
