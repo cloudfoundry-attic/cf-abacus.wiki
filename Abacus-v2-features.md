@@ -1,12 +1,16 @@
 A list of (potential) features for Abacus v2:
 
+* Use start/end dates instead of submission date to reduce DB and simplify logic. Can help get rid of `SLACK` and enable arbitrary interval reports.
+   * Use only one date in usage document
+* Remove seconds and minutes time-windows
+* Transactions support
+   * Redis as queue
+   * MongoDB support for revisions
+* Audit logging plugin
 * Asynchronous pipeline
    * notifications on failure
 * Enable bloom filter
 * Direct container-to-container communication
-* Use start/end dates instead of submission date to reduce DB and simplify logic. Can help get rid of `SLACK` and enable arbitrary interval reports.
-   * Use only one date in usage document
-* Remove seconds and minutes time-windows
 * Code-base reformat from 80 to 120 columns
 * Reporting should handle > 2 000 000 consumers (data items in report)
    * event loop not blocked by reporting
