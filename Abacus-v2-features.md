@@ -21,5 +21,8 @@ A list of (potential) features for Abacus v2:
 * Account level aggregation
 * Dump logs on test failure
 * Use yarn instead of npm
+* Move carryover as part of the pipeline
+   * generic ping/renew functionality 
+   * extend plan with special carryover function
 
 Details on the major topics can be found here: https://docs.google.com/document/d/15tst4kCnvQ-SiTG4TtM5eXm6hIEhYZ_31BanDKq3h1A/edit?usp=sharing
