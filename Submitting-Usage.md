@@ -50,7 +50,10 @@ npm restart
 npm run demo
 ```
 
-* You can also refer to the [broker test app](https://github.com/cloudfoundry-incubator/cf-abacus-broker/blob/master/test/broker/src/test/test-app/app.js) as an example. 
+* The [broker test app](https://github.com/cloudfoundry-incubator/cf-abacus-broker/blob/master/test/broker/src/test/test-app/app.js) is a Java applications that:
+   * uses Broker credentials
+   * can submit usage document
+   * can get report and visualize it
 
 ## Possible Response Codes When Submitting Usage:
 
