@@ -1,9 +1,9 @@
-> [Pipeline Concepts](https://github.com/SAP/cf-abacus/wiki/Pipeline-Concepts)
+> [Pipeline Concepts](Pipeline-Concepts)
 
-> [Measures](https://github.com/SAP/cf-abacus/wiki/Measures)
+> [Measures](Measures)
 
-> [Metrics](https://github.com/SAP/cf-abacus/wiki/Metrics)
+> [Metrics](Metrics)
 
-> [Time Window](https://github.com/SAP/cf-abacus/wiki/Time-Windows)
+> [Time Window](Time-Windows)
 
-> [Slack Window](https://github.com/SAP/cf-abacus/wiki/Slack-Window)
+> [Slack Window](Slack-Window)
