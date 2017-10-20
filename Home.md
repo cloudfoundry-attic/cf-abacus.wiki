@@ -4,7 +4,7 @@ Abacus provides a REST API allowing cloud service providers to submit usage data
 
 | **Learn** | **Install**     | **Onboard**           | **Operate**           |
 | :------------------------: | :---------------: | :---------------------: | :-------------------------: |
-|  |   |   |   |
+| [[/images/learnabout.png]] | [[/images/onboarding.png]] | [[/images/dev.png]] | [[/images/gears.png]] |
 |[About](About)|[Local Installation](Installation#deploying-abacus)|[Create a Resource provider](Creating-a-Resource-Provider) |[Configure](Configure)|
 |[Concepts](Concepts)| [Cloud Foundry](Installation#cloud-foundry) |[Submit Usage](Submitting-Usage) |[Troubleshoot](Troubleshoot)|
 |[Glossary](Glossary)| [Secure](Security) | [Usage Document](Resource-Usage-Document) |  |
