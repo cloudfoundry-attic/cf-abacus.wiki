@@ -28,27 +28,23 @@ Abacus provides several examples on how to submit usage:
 
 * [Post usage](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/client/src/test/post.js)
 
-   Submits usage to non-secured Abacus.
+   Submits usage to non-secured Abacus. To run it :
+
+   ```bash
+   cd ~/workspace/cf-abacus
+   npm restart
+   cd node_modules/abacus-demo-client && node src/test/report.js
+   ```
 
 * [Demo client](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/client/src/test/test.js)
 
-   Simulates a Service Provider and Report Consumer. Submits usage and verifies the submission by retrieving a usage report. Works with secured Abacus.
+   Simulates a Service Provider and Report Consumer. Submits usage and verifies the submission by retrieving a usage report. Works with secured Abacus. To run the demo:
 
-To run _Post_ example:
-
-```bash
-cd ~/workspace/cf-abacus
-npm restart
-cd node_modules/abacus-demo-client && node src/test/report.js
-```
-
-To run demo client:
-
-```bash
-cd ~/workspace/cf-abacus
-npm restart
-npm run demo
-```
+   ```bash
+   cd ~/workspace/cf-abacus
+   npm restart
+   npm run demo
+   ```
 
 * The [broker test app](https://github.com/cloudfoundry-incubator/cf-abacus-broker/blob/master/test/broker/src/test/test-app/app.js) is a Java applications that:
    * uses Broker credentials
