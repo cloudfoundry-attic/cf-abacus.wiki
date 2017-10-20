@@ -11,7 +11,7 @@ A list of (potential) features for Abacus v2:
    * notifications on failure
 * Enable bloom filter
 * Direct container-to-container communication
-* Distributed tracing
+* [Distributed tracing](https://github.com/cloudfoundry-incubator/cf-abacus/issues/329)
 * Code-base reformat from 80 to 120 columns
 * Reporting should handle > 2 000 000 consumers (data items in report)
    * event loop not blocked by reporting
