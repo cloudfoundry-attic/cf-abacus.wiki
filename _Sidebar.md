@@ -1,27 +1,36 @@
-[Abacus Overview](https://github.com/cloudfoundry-incubator/cf-abacus/wiki)  
-[Roles](Roles)  
-[Pipeline Concepts](Pipeline-Concepts)  
-[Measures](Measures)  
-[Metrics](Metrics) 
- * [Metric Types](Metric-Types)  
+[HOME](wiki) > [ABOUT](About)
+ 
+* [Roles](Roles)   
+* [Plans](Plans)   
+* [Functions](Functions)   
 
-[Plans](Plans)
- * [Functions](Functions) 
- * [Snippets](Plan-snippets)
- * [Sample Plans](Sample-Plans)   
+[HOME](wiki) > [CONCEPTS](Concepts)  
 
-[Time Windows](Time-Windows)  
-[Slack Window](Slack-Window)  
-[Installing](Installation)   
-[Submitting Usage](Submitting-Usage)
- * [Usage Document](Resource-Usage-Document)
+* [Pipeline Concepts](Pipeline-Concepts)  
+* [Measures](Measures)  
+* [Metrics](Metrics) 
+* [Time Window](Time-Windows)  
+* [Slack Window](Slack-Window) 
 
-[Creating a Resource Provider](Creating-a-Resource-Provider)
- * [Scenarios](Resource-Provider-Scenarios)   
 
-[Security](Security)
- * [User‐Specific Token](User‐Specific-Token)   
+[HOME](wiki) > [INSTALL](Installation)  
 
-[Usage Reports](Usage-Reports)    
-[Dealing with Network Issues](Dealing-with-Network-Issues)  
-[Glossary](Glossary)  
+* [Local Installation](Installation#deploying-abacus)
+* [Cloud Foundry](Installation#cloud-foundry)
+* [Secure](Security)
+
+[HOME](https://github.com/SAP/cf-abacus/wiki) > [ONBOARD]()
+
+* [Create a Resource Provider](Creating-a-Resource-Provider)
+* [Submit Usage](Submitting-Usage) 
+
+[HOME](wiki) > [CONFIGURE](Configure) 
+
+* [Secure](Security)
+* [User-specific Token](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/User%E2%80%90Specific-Token)
+
+[HOME](https://github.com/SAP/cf-abacus/wiki) > [TROUBLESHOOT](Troubleshoot) 
+
+* [Response Codes When Submitting Usage](Submitting-Usage#possible-response-codes-when-submitting-usage)
+* [Response Codes When Retrieving Reports](Usage-Reports#possible-error-codes-when-retrieving-reports)
+* [Dealing with Network Issues](Dealing-with-Network-Issues)
