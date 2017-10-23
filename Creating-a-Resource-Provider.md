@@ -64,6 +64,8 @@ A best practice is to be prepared for the case when your data is either rejected
 - a storage/buffer for metering data that has not been received
 - exponential retry logic for resending the data
 
+Refer to [Dealing with Network Issues](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Dealing-with-Network-Issues) for information on some of the possible ways to handle network instabilities.
+
 ## Plans Update
 Due to limitation in current Abacus implementation, it's best to update plans as rarely as possible. Most convenient time to do this is in the beginning of the month. The reason behind this is that the new plan will be effective immediately and you might have inconsistent monthly report
 
