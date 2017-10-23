@@ -1,16 +1,20 @@
+# First steps
+
+## Required entities
 In order to create a resource provider the following Abacus entities should be defined:
 
 * [measures](Measures)
 * [metrics](Metrics)
 * [plans](Plans)
 
-First the measures should be defined, then the metrics, and finally, decide on what type of plans to use. Once all of the above is defined, the plan can be created.  
+First the measures should be defined, then the metrics, and finally, decide on what type of plans to use. Once all of the above is defined, the plan can be created.
 
-Abacus provides example implementations of the [provisioning](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/plugins/provisioning) and [account](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/plugins/account) plugins for demo and test purposes. Abacus Integrators must replace these implementations with custom code to satisfy the requirements, processes and product standards in their organization. 
+## Example plugin implementations
+Abacus provides example implementations of the [provisioning](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/plugins/provisioning) and [account](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/plugins/account) plugins for demo and test purposes. Abacus Integrators must replace these implementations with custom code to satisfy the requirements, processes and product standards in their organization.
 
-Check with your [Abacus Integrator](https://github.com/SAP/cf-abacus/wiki/Roles#abacus-integrator) on plans creation. 
+Check with your [Abacus Integrator](https://github.com/SAP/cf-abacus/wiki/Roles#abacus-integrator) on plans creation.
 
-If you want to experiment with the example provisioning and account plugins for local development follow the steps below: 
+If you want to experiment with the example provisioning and account plugins for local development follow the steps below:
 
 * add the metering, rating and pricing plan files under [plans directory](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/plugins/provisioning/src/plans). If new files created, they should be added to git, otherwise they will be automatically removed during rebuild by `git clean -df`
 * change the [plan mappings](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/config/mappings/src/plans) for the three plans
@@ -45,7 +49,15 @@ The example provisioning plugin will return `404` with `"x-app-name":"abacus-pro
 
 Please check the [network issues](Dealing-with-Network-Issues) section for hints on how to implement the network connectivity to Abacus.
 
-## Related Links
+# Best practices
 
-[Submitting Usage](Submitting-Usage)  
+## Retry logic when sending usage data
+As metering data is quite important it's required to ensure that all send data is processed by Abacus. To do so you need to receive acknowledgement from Abacus that the data is received and processed. A best practice is to be prepared for the case when your data is either rejected, due to service overload, either not reached Abacus due to network instabilities. You can implement the following approach:
+- implement a mechanism that checks whether the metering data has been received by Abacus
+- implement a storage for metering data that has not been received
+- implement exponential retry logic for resending this data
+
+# Related Links
+
+[Submitting Usage](Submitting-Usage)
 [Security](Security)
