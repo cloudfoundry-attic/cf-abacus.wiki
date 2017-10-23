@@ -51,11 +51,20 @@ Please check the [network issues](Dealing-with-Network-Issues) section for hints
 
 # Best practices
 
+## Acknowledgement
+Ensure that you have received acknowledgement after sending your usage data. If you receive 5XX response you need to resend your usage
+
 ## Retry logic when sending usage data
 As metering data is quite important it's required to ensure that all send data is processed by Abacus. To do so you need to receive acknowledgement from Abacus that the data is received and processed. A best practice is to be prepared for the case when your data is either rejected, due to service overload, either not reached Abacus due to network instabilities. You can implement the following approach:
 - implement a mechanism that checks whether the metering data has been received by Abacus
 - implement a storage for metering data that has not been received
 - implement exponential retry logic for resending this data
+
+## Plans Update
+Due to limitation in current Abacus implementation, it's best to update plans as rarely as possible. Most convenient time to do this is in the beginning of the month. The reason behind this is that the new plan will be effective immediately and you might have inconsistent monthly report
+
+## Time-based metrics
+If you want to provide time-based metrics, you need to consider a "renewer component", that should take care for resubmitting cross-month usage data. This is required as Abacus uses different databases for each month
 
 # Related Links
 
