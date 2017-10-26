@@ -16,7 +16,9 @@ There are [several examples](https://github.com/cloudfoundry-incubator/cf-abacus
 
 Abacus provides several examples on how to submit usage:
 
-<details><summary><b>Usage report</b></summary>
+<details>
+<summary><b>Usage report</b></summary>
+
    ```bash
    npm start
    npm run demo
