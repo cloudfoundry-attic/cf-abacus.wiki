@@ -19,7 +19,17 @@ Abacus provides several examples on how to submit usage:
 <details>
 <summary><b>Usage report</b></summary>
 
-The [Usage report script](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/scripts/abacus-get-usage.sh) obtains _summary usage report_ for an organization.
+   ```bash
+   npm start
+   npm run demo
+   curl -H 'Content-Type: application/json' http://localhost:9088/v1/metering/organizations/us-south:a3d7fe4d-3cb1-4cc3-a831-ffe98e20cf27/aggregated/usage
+   ```
+</details>
+
+<details>
+<summary><b>Cloud usage report</b></summary>
+
+The [Usage report script](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/scripts/abacus-get-report.sh) obtains _summary usage report_ for an organization.
 
 Run the report script with:
 
@@ -41,6 +51,40 @@ Run the report script with:
    ```
 
    Another example (written in nodejs) can be found in the [demo application](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/client).
+</details>
+
+<details>
+<summary><b>Resource instance usage report</b></summary>
+
+1. Get org usage report
+1. Traverse the org report
+1. Gather parameters 
+   * space_id
+   * resource_id
+   * resource_instance_id
+   * consumer_id
+   * plan_id
+   * metering_plan_id
+   * rating_plan_id
+   * pricing_plan_id
+   * `t` - the time for which the usage was submitted (`end` field of the usage report). In org report this can be found under `resource_instances`:
+      ```js
+                  "resource_instances": [
+                    {
+                      "id": "0b39fa70-a65f-4183-bae8-385633ca5c87",
+                      "t": "0001509008400000",
+                      "p": 1509010714980
+                    }
+                  ],
+      ```
+   * `time` - provides Abacus with the month for which we return the report. To be sure you'll get the data for the whole of September you might specify the end of the month for time:
+      ```bash
+      node -p "new Date('Oct 2017').valueOf() - 1"
+      1506805199999
+      ```
+   
+
+1. Get instance usage report for each consumer
 </details>
 
 <details>
