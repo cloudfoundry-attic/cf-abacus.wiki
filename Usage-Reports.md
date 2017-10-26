@@ -40,7 +40,7 @@ Run the report script with:
    export RESOURCE_ID=<usage resource id> # not required if system client is used
    
    cd ~/workspace/cf-abacus/demo/scripts
-   ./get-abacus-usage <organization id>
+   ./get-abacus-report <organization id>
    ```
    The **RESOURCE_ID** should be the same that was used to [submit usage](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Submitting-Usage) except if using a [system token](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Security#authentication-and-authorization).
  
