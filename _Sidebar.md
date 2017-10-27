@@ -25,7 +25,7 @@
 
 * [Create a Resource Provider](Creating-a-Resource-Provider)
 * [Submit Usage](Submitting-Usage) 
-* [Usage reports](Usage-Reports)
+* [Usage Reports](Usage-Reports)
 
 [HOME]() > [CONFIGURE](Configure) 
 
