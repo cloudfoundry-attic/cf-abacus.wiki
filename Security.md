@@ -9,6 +9,11 @@ Service providers need to generate tokens in order to send usage documents or to
 * [Secure Communication](#secure-communication)
 * [Design Constraints](#design-constraints)
 * [Authentication and Authorization](#authentication-and-authorization)
+   * [Resource tokens](#resource-tokens)
+   * [System token](#system-token)
+   * [Token issuer](#token-issuer)
+   * [Token validation](#token-validation)
+   * [Configuration](#configuration)
 
 ## Usage
 
