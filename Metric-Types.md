@@ -114,7 +114,7 @@ If a Report Consumer requests a summary at the end of the window `to: 1467284400
 
 That's exactly the amount the instance has consumed in the window: `20 / 60 = 0.33333 GB/h`
 
-#### Carry-over
+### Carry-over
 
 The time-based usage metrics are carried over into each new monthly database partition by the [cf-renewer](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/cf/renewer) application. It transfers the active resource consumption from the previous month into the current one.
 
