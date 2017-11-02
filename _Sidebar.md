@@ -11,6 +11,7 @@
 * [Pipeline Concepts](Pipeline-Concepts)  
 * [Measures](Measures)  
 * [Metrics](Metrics) 
+   * [Metric types](Metric-Types)
 * [Time Window](Time-Windows)  
 * [Slack Window](Slack-Window) 
 
