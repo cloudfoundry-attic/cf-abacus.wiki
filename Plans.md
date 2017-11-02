@@ -13,3 +13,9 @@ The rating plan defines the rating calculations. The `charge` and `rate` functio
 # Pricing Plan
 
 The pricing plan defines the pricing on per-measure basis. For example, check the [object storage](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/pricing/object-pricing-standard.js) pricing plan.
+
+
+# Related Links
+
+[Measures](Measures)   
+[Metrics](Metrics)
