@@ -105,7 +105,7 @@ The result of this submission in the pipeline would be:
 2. `consumed = 1 * ((1467280800000 - 1467283200000) + (1467284400000 - 1467283200000)) = -1200000`
 3. `since: 1467283200000` (used to keep track of the most up-to-date consuming)
 
-The `consumed` would be negative because this is relative to the `from` and `to` window. If the event time is > 1/2 of the window, it will results in a negative number. This is fine, because when on report generation, the `summarize` function would make sense of the number.
+The `consumed` would be negative because this is relative to the `from` and `to` window. If the event time is > 1/2 of the window, it will results in a negative number. This is fine, because when generating report, the  `summarize` function of the plan, would make sense of the number.
 
 If a Report Consumer requests a summary at the end of the window `to: 1467284400000 (Thu Jun 30 2016 04:00:00 GMT-0700 (PDT))`, we will get:
 
