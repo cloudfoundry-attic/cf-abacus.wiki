@@ -25,3 +25,9 @@ You can find several metrics in the Abacus example [object store](https://github
 The metrics above first convert the measures to gigabytes and thousands of calls, and then combine them in order to derive a quantifiable value.
 
 The metrics can produce simple numbers or compound data structures if they need to keep state, or to perform some complex processing.
+
+# Related Links
+
+[Measures](Measures)   
+[Metrics](Metrics)
+[Metric types](Metric-Types)
