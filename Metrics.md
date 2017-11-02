@@ -29,5 +29,5 @@ The metrics can produce simple numbers or compound data structures if they need 
 # Related Links
 
 [Measures](Measures)   
-[Metrics](Metrics)
-[Metric types](Metric-Types)
+[Metrics](Metrics)   
+[Metric types](Metric-Types)   
