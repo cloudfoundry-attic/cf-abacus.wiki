@@ -31,6 +31,7 @@
 [HOME](Home) > [CONFIGURE](Configure) 
 
 * [Secure](Security)
+* [Authentication and Authorization](Authentication-and-Authorization)
 * [User-specific Token](User%E2%80%90Specific-Token)
 
 [HOME](Home) > [TROUBLESHOOT](Troubleshoot) 
