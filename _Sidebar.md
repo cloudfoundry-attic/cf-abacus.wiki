@@ -25,6 +25,7 @@
 [HOME](Home) > [ONBOARD](Onboard)
 
 * [Create a Resource Provider](Creating-a-Resource-Provider)
+* [Plan snippets](Plan-snippets)
 * [Submit Usage](Submitting-Usage) 
 * [Usage Reports](Usage-Reports)
 
