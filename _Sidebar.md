@@ -25,6 +25,7 @@
 [HOME](Home) > [ONBOARD](Onboard)
 
 * [Create a Resource Provider](Creating-a-Resource-Provider)
+    * [Best Practices](Best-Practices)
 * [Examples](Examples)
 * [Submit Usage](Submitting-Usage) 
 * [Usage Reports](Usage-Reports)
