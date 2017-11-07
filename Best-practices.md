@@ -19,6 +19,6 @@ If you want to provide time-based metrics, you need to consider a "renewer compo
 
 # Related Links
 
-[Create a Resource provider](Creating-a-Resource-Provider)
+[Create a Resource provider](Creating-a-Resource-Provider)  
 [Submitting Usage](Submitting-Usage)   
 [Security](Security)
