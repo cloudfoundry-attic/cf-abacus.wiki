@@ -68,6 +68,6 @@ Abacus provides several examples on how to submit usage:
 
 ## Related Links
 
-[Resource Usage Document](Resource-Usage-Document) 
+[Resource Usage Document](Resource-Usage-Document)   
 [Creating a Resource Provider](Creating-a-Resource-Provider)  
 [Security](Security)
