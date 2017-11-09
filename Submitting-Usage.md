@@ -22,6 +22,10 @@ _account -> organization -> space -> consumer -> resource -> resource_instance_
 
 The HTTP POST call should address the end point `/v1/metering/collected/usage` on your respective landscapes.  
 
+## Usage payload
+
+The payload of the POST call described above is documented [here](Resource-Usage-Document).
+
 ## Examples
 
 Abacus provides several examples on how to submit usage:
@@ -63,6 +67,7 @@ Abacus provides several examples on how to submit usage:
 |500  |         Server Error |
 
 ## Related Links
- 
+
+[Resource Usage Document](Resource-Usage-Document) 
 [Creating a Resource Provider](Creating-a-Resource-Provider)  
 [Security](Security)
