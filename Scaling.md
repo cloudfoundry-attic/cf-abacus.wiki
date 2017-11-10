@@ -1,5 +1,7 @@
 # Scaling Abacus
 
+We recommend 2 of each Abacus application as a minimum for high availability if instances crash or if you need to restart them individually.
+
 ## Profiles
 Abacus supports several profiles defined in https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/etc/apps.rc. You can use these profiles when starting, stopping or deploying Abacus to Cloud Foundry.
 
@@ -24,3 +26,33 @@ The [Reporting settings](https://github.com/cloudfoundry-incubator/cf-abacus/blo
 
 You can modify the profiles or add additional ones to comply with the needs of your own installation.
 
+## Applications
+
+### Collector service
+Stateless, receives batches of submitted usage over HTTP, does 1 db write per batch, 1 db write per usage doc.
+
+Scale to provide better response time to resource providers as they submit usage.
+
+### Metering service
+Stateless, receives individual submitted usage docs from collector, does 2 db writes per usage doc.
+
+Size it the same or a bit more than the collector app as it's processing more (individual) docs than the submitted batches.
+
+### Accumulator service
+Stateful as it accumulates usage per resource instance, does 2 db writes per usage doc, 1 read per approx 100 usage docs.
+
+Serializes updates to the accumulated usage per resource instance, so increase if your individual resource instances are getting a lot of usage:
+* resource instances are distributed to db partitions, one partition per instance, and that instance is the only reader/writer from/to that partition
+* the performance of the accumulator scales linearly from 1 to 16 instances, recommend to test its performance in your environment
+
+### Aggregator service
+Stateful as it aggregates usage per organization, does 2 db writes per usage doc, 1 read per approx 100 usage docs
+
+Same performance characteristics and observations as for the accumulator, except that the write serialization is on an organization basis.
+
+### Reporting
+Stateless, one db read per report per org.
+
+Scales like a regular Web app, gated by the query performance on your db:
+* 2 instances minimum for availability then increase as your reporting load increases
+* delegates org lookups to your account info service so include the performance of that service in your analysis as well
