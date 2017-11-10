@@ -43,6 +43,8 @@ When Abacus needs to serialize the update of documents it uses stateful applicat
 
 To achieve this we use indexed applications instead of instances. The micro-service instances are named `meter-0`, `meter-1`, etc. Each of these applications can be accessed and is responsible to process a partition of the data.
 
+Since the applications are stateful they need to be known upfront from the previous stages of the pipeline. For example collector needs to know the number of meter instances. This is part of profile as well: https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/metering/collector/.apprc#L26 It can be changed in `.apprc` or in application's `manifest.yml` file.
+
 ### Scaling different services
 Abacus has both stateful and stateless micro-services. Stateless ones can be scaled with instances and stateful ones need to be scaled using indexed applications.
 
