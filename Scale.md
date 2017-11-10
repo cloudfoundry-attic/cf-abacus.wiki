@@ -1,7 +1,7 @@
 We recommend 2 of each Abacus application as a minimum for high availability if instances crash or if you need to restart them individually.
 
 # Profiles
-We scale Abacus via profiles. The profile contain info about how many applications/instances and db partitions to use for a certain application.
+We scale Abacus via profiles. The profile contains info about how many applications/instances and db partitions to use for a certain application.
 
 Abacus supports several profiles defined in https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/etc/apps.rc. You can use these profiles when starting, stopping or deploying Abacus to Cloud Foundry.
 
