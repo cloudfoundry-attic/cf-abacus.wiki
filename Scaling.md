@@ -56,3 +56,19 @@ Stateless, one db read per report per org.
 Scales like a regular Web app, gated by the query performance on your db:
 * 2 instances minimum for availability then increase as your reporting load increases
 * delegates org lookups to your account info service so include the performance of that service in your analysis as well
+
+## DB
+
+Abacus applications have work with two DBs:
+* input: works with time-based keys
+* output: uses key-based keys
+
+### Time-based
+One per month, as most db writes and reads target the current month, and sometimes the previous month.
+
+With that, monthly dbs can be archived once they're not needed anymore.
+
+### Key based
+Depends how many resource instances and organizations you have and the performance of your database as its volume increases.
+
+For the accumulator and aggregator services, you need one db partition per app instance, reserved to that instance.
