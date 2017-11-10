@@ -59,7 +59,7 @@ Scales like a regular Web app, gated by the query performance on your db:
 
 ## DB
 
-Abacus applications have work with two DBs:
+Abacus applications work with two DBs:
 * input: works with time-based keys
 * output: uses key-based keys
 
