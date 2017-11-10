@@ -59,16 +59,22 @@ Scales like a regular Web app, gated by the query performance on your db:
 
 ## DB
 
+### DB Types
 Abacus applications work with two DBs:
 * input: works with time-based keys
 * output: uses key-based keys
 
-### Time-based
+#### Time-based
 One per month, as most db writes and reads target the current month, and sometimes the previous month.
 
 With that, monthly dbs can be archived once they're not needed anymore.
 
-### Key based
+#### Key-based
 Depends how many resource instances and organizations you have and the performance of your database as its volume increases.
 
 For the accumulator and aggregator services, you need one db partition per app instance, reserved to that instance.
+
+### Deleting DBs
+Abacus Broker project provides [Housekeeper application](https://github.com/cloudfoundry-incubator/cf-abacus-broker/tree/master/lib/extensions/housekeeper) that deletes DBs older than certain months. By default it is configured to 3 months.
+
+You should consider the legal requirements for data retention when configuring the Housekeeper.
