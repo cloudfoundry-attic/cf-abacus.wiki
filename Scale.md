@@ -92,6 +92,15 @@ The number of partitions depends how many resource instances and organizations y
 
 For the accumulator and aggregator services, you need one db partition per app instance, reserved to that instance. This DB can be further partitioned depending on the number of documents flowing into Abacus.
 
+### App-level sharing
+The MongoDB support includes app-level sharding. Abacus can be configured to use more than one DB and do round-robin for partitions. 
+
+If your DB is getting full you can create a new service instance and bind it to applications (most often this is neede by aggregator). Abacus will start creating new partitions in the new DB. 
+
+This however means that:
+* the new DB will be used for next month data (and starting next month)
+* you need alerting when your DB is getting full (70%)
+
 ### Deleting DBs
 Abacus Broker project provides [Housekeeper application](https://github.com/cloudfoundry-incubator/cf-abacus-broker/tree/master/lib/extensions/housekeeper) that deletes DBs older than certain months. By default it is configured to 3 months.
 
