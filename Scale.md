@@ -1,9 +1,9 @@
-We recommend 2 of each Abacus application as a minimum for high availability if instances crash or if you need to restart them individually.
+We recommend 2 of each Abacus applications as a minimum for high availability if instances crash or if you need to restart them individually.
 
 # Profiles
 We scale Abacus via profiles. The profile contains info about how many applications/instances and db partitions to use for a certain application.
 
-Abacus supports several profiles defined in https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/etc/apps.rc. You can use these profiles when starting, stopping or deploying Abacus to Cloud Foundry.
+Abacus supports several profiles defined in https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/etc/apps.rc. You can use these profiles when starting, stopping, or deploying Abacus to Cloud Foundry.
 
 For example you can push Abacus pipeline meant to handle more load by pushing it with profile `large`:
 ```
@@ -12,7 +12,7 @@ npm run cfpush -- large
 
 The profiles inherit from the `default` profile. This allows the profiles to specify only the settings that are specific for this profile. All Abacus applications have an `.apprc` file. This file details the application settings for each profile.
 
-The settings overridden in the profiles most often include the number of instances, applications and db partitions for the application. For example the [Accumulator settings](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/aggregation/accumulator/.apprc) defines the following profiles:
+The settings overridden in the profiles most often include the number of instances, applications and db partitions for the application. For example, the [Accumulator settings](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/aggregation/accumulator/.apprc) defines the following profiles:
 * `default` with 1 application / 1 instance
 * `small` with 2 apps / 1 instance
 * `medium` with 4 apps / 1 instance
@@ -39,7 +39,7 @@ This is the typical/normal way to scale a stateless application in Cloud Foundry
 ### Applications
 When Abacus needs to serialize the update of documents it uses stateful applications. Abacus has to partition the data to a specific service instance to preserve the state.
 
-To achieve this we use indexed applications instead of instances. The micro-service instances are named `meter-0`, `meter-1`, etc. Each of these applications can be accessed and is responsible to process a partition of the data.
+To achieve this, we use indexed applications instead of instances. The micro-service instances are named `meter-0`, `meter-1`, etc. Each of these applications can be accessed and is responsible to process a partition of the data.
 
 Since the applications are stateful they need to be known upfront from the previous stages of the pipeline. For example collector needs to know the number of meter instances. This is part of the [profile](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/metering/collector/.apprc#L26). It can be changed in `.apprc` or in application's `manifest.yml` file.
 
@@ -88,7 +88,7 @@ Usually this can be configured to one per month, as most db writes and reads tar
 If you expect a huge load on Abacus, you can increase the number of partitions to speed up the DB processing.
 
 ### Key-based
-The number of partitions depends how many resource instances and organizations you have and the performance of your database as its volume increases.
+The number of partitions depends on how many resource instances and organizations you have and the performance of your database as its volume increases.
 
 For the accumulator and aggregator services, you need one db partition per app instance, reserved to that instance. This DB can be further partitioned depending on the number of documents flowing into Abacus.
 
