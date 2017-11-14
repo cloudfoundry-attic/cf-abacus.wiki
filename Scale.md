@@ -92,6 +92,9 @@ The number of partitions depends on how many resource instances and organization
 
 For the accumulator and aggregator services, you need one db partition per app instance, reserved to that instance. This DB can be further partitioned depending on the number of documents flowing into Abacus.
 
+## Scaling down
+If you reduce the number of partitions (from 6 to 4 for instance) this will lead to inability to access some of the data, since Abacus will no longer know about the data in the last 2 partitions.
+
 ## App-level sharing
 The MongoDB support includes app-level sharding. Abacus can be configured to use more than one DB and do round-robin for partitions. 
 
