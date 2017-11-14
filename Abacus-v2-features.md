@@ -22,11 +22,14 @@ A list of (potential) features for Abacus v2:
    * change `get` to `post`
 
 ## Pipeline
-* Transactions support
-   * Redis as queue
-   * MongoDB support for revisions
 * Asynchronous pipeline
    * notifications on failure
+* Work unit: metric
+   * accumulate & aggregate on metric
+   * this allows us to parallelize & get rid of locks
+* Transactions support?
+   * Redis as queue
+   * MongoDB support for revisions
 * Enable bloom filter
 * Move carryover as part of the pipeline
    * generic ping/renew functionality 
