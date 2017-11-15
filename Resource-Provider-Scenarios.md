@@ -73,6 +73,22 @@ Fields:
 
    (example) KiB of storage used in the database
 
+When Cloud Foundry creates service instance, it provides most of the entities above. The [create instance call]( https://github.com/openservicebrokerapi/servicebroker/blob/v2.12/spec.md#body-1) contains:
+* organization_guid
+* space_guid
+
+The [bind call](https://github.com/openservicebrokerapi/servicebroker/blob/v2.12/spec.md#body-5) adds:
+* app_guid
+
+So you can fill:
+* organization_id: `idz:<idz corresponding to organization_guid from create_instance>`
+* space_id: <space_guid from create_instance>
+* consumer_id: <app_guid from create_instance>
+
+In case you are using service key, you should be able to identify the customer that uses the key via JWT token in your API or by custom configuration during key creation. 
+
+
+
 # Multi-tenant Application 
 
 I like to meter data of my multi-tenant application. Application is called by a consumer tenant who does not necessarily has an org/space (i.e. consumer might be a plain SaaS customer who has no own org/space). Consumer calls app with a tenant-specific URL, API key or OAuth scope to identify itself.
