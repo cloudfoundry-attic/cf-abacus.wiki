@@ -90,7 +90,7 @@ Run the report script with:
 <details>
 <summary><b>GraphQL</b></summary>
 
-   The [GraphQL](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/client/src/test/post.js) submits usage to a non-secured Abacus.
+   Using [GraphQL](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/client/src/test/post.js) to get usage from a non-secured Abacus.
 
    Run the GraphQL example with:
 
