@@ -90,6 +90,8 @@ CLIENT_ID: abacus-linux-container
 CLIENT_SECRET: <secret>
 COLLECTOR: abacus-usage-collector
 EUREKA: abacus-eureka-plugin
+EUREKA_USER: abacus-hystrix
+EUREKA_PASSWORD: <secret>
 SECURED: true
 ````
 </details>
@@ -143,6 +145,8 @@ CLIENT_ID: abacus-linux-container
 CLIENT_SECRET: <secret>
 COLLECTOR: abacus-usage-collector
 EUREKA: abacus-eureka-plugin
+EUREKA_USER: abacus-hystrix
+EUREKA_PASSWORD: <secret>
 SECURED: true
 
 ### Abacus specific ###
@@ -178,6 +182,8 @@ DBALIAS: db-common
 DBCLIENT: abacus-mongoclient
 DEBUG: e-abacus-*
 EUREKA: abacus-eureka-plugin
+EUREKA_USER: abacus-hystrix
+EUREKA_PASSWORD: <secret>
 EVAL_TIMEOUT: 800
 EVAL_VMTYPE: vm
 JWTALGO: RS256
