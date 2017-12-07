@@ -17,6 +17,20 @@ Due to limitation in current Abacus implementation, it's best to update plans as
 # Time-based metrics
 If you want to provide time-based metrics, you need to consider a "renewer component", that should take care for resubmitting cross-month usage data. This is required as Abacus uses different databases for each month.
 
+# Handling responses
+
+Abacus can return:
+* 409 Conflict, when:
+   * Resource Provider (RP) sends data twice or the data is overlapping for a certain time period
+   * Abacus retried the usage internally due to network failures, app crashes, overload (429) or other reasons
+* 429 Too Many Requests:
+   * when we cannot handle more requests in some of our processing stages
+   * Not bound to a specific RP, but global for all RPs (no quota yet)
+
+The strategies to handle these responses:
+* 409: ignore if start & end are the same, or if usage is guaranteed to be unique; correct usage otherwise
+* 429: retry (preferably with exponential back-off)
+
 # Related Links
 
 [Create a Resource provider](Creating-a-Resource-Provider)  
