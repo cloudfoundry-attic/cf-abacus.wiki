@@ -53,6 +53,6 @@ Please check the [network issues](Dealing-with-Network-Issues) section for hints
 
 # Related Links
 
-[Best Practices](Best-Practices)
+[Best Practices](Best-Practices)   
 [Submitting Usage](Submitting-Usage)   
 [Security](Security)
