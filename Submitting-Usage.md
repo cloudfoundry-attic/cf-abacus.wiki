@@ -55,7 +55,7 @@ Abacus provides several examples on how to submit usage:
    * can submit usage document
    * can get report and visualize it
 
-## Possible Response Codes When Submitting Usage:
+## Response Codes
 
 | Code       | Description | 
 | ------------- |:-------------:| 
