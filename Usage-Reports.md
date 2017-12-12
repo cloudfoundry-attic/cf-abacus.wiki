@@ -115,7 +115,7 @@ The [Demo client](https://github.com/cloudfoundry-incubator/cf-abacus/blob/maste
    ```
 </details>
 
-## Possible error codes when retrieving reports:
+## Response codes
 
 | Code       | Description |
 | ------------- |:-------------:|
