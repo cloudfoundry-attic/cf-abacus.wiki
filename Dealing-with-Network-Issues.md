@@ -44,9 +44,6 @@ If you use Node.js you can combine our [`abacus-request`](https://github.com/clo
 
 Or you can POST to the `/batch` endpoint of collector (https://abacus-usage-collector.<domain>/batch) with an array of requests.
 
-<details>
-<summary>Sample batch request</summary>
-
 ```json
 [{ 
    "uri": "/v1/metering/collected/usage",
@@ -109,8 +106,6 @@ Or you can POST to the `/batch` endpoint of collector (https://abacus-usage-coll
    }
 }]
 ```
-</details>
-
 
 The API is not transactional, meaning that some operations might succeed, others might fail and there is no rollback of the already processed data. Clients have to scan the result and decide which records to re-post.
 
