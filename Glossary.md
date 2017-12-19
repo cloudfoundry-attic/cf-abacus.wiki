@@ -36,7 +36,7 @@ Resource Consumption Service Terminology
 |Submitted Usage| The raw data sent to Abacus.Also called Usage Records and Usage Documents|
 |[System Token](Security#authentication-and-authorization)| A type of access token used by Abacus to authenticate and authorize the pipeline steps.|
 |[Time Windows](Time-Windows)|A range of time covering the boundaries of a specific time to a specific time dimension.|
-|[Usage Consumer](Roles#usage-consumer)|TThe usage consumer requests usage reports from Abacus.|
+|[Usage Consumer](Roles#usage-consumer)|The usage consumer requests usage reports from Abacus.|
 |Usage Document|The artifact that is sent by Resource Providers to Abacus to report the usage produced by a given Resource Consumer.|
 |[Usage Event Collector](Pipeline-Concepts)|A pipeline component that receives and stores usage events.|
 </details>
