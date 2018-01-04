@@ -30,11 +30,7 @@ There are a few predefined plans available in Abacus. You can find the examples 
 
 You can use [Plan Tester](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/config/plan-tester) to check your metering plan. It will show input and output of your plan functions.
 
-> Note: Plan tester supports only metering plans.
-  
 #### 3. Rebuild and restart Abacus on your local machine
-
-> Note: Abacus requires Node.js >= 6.10.0 and Npm >= 3.10.10
 
 Execute:
 
