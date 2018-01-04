@@ -48,6 +48,4 @@ In order to submit a usage document, you need to use a POST method, which record
 
 #### 5. Get reports
 
-In order to retrieve a previously submitted resource usage document, you need to use a GET method.
-
-You can refer to the following [sample script](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/scripts/abacus-get-report.sh).
+In order to retrieve a previously submitted resource usage document, you need to use a GET method as done in this [sample script](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/scripts/abacus-get-report.sh).
