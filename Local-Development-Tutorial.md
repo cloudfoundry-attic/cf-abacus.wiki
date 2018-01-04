@@ -25,8 +25,14 @@ There are a few predefined plans available in Abacus. You can find the examples 
 - [Object storage](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/pricing/object-pricing-basic.js)  - a basic pricing plan for **storage space** and **number of API calls**.
 - [Linux container](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/pricing/linux-pricing-basic.js)  - a basic pricing plan for **memory usage**.  
 </details> 
+
+#### 2. Test your plan
+
+You can use [Plan Tester](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/config/plan-tester) to check your metering plan. It will show input and output of your plan functions.
+
+> Note: Plan tester supports only metering plans.
   
-#### 2. Rebuild and restart Abacus on your local machine
+#### 3. Rebuild and restart Abacus on your local machine
 
 > Note: Abacus requires Node.js >= 6.10.0 and Npm >= 3.10.10
 
@@ -37,15 +43,15 @@ cd cf-abacus
 
 # Bootstrap the build environment
 # install the Node.js module dependencies and run the tests
-npm run build
+npm run rebuild
 ```
 
-#### 3. Submit your usage
+#### 4. Submit your usage
 
 In order to submit a usage document, you need to use a POST method, which records the resource usage document and processes the Cloud resource usage data it contains.
 
-#### 4. Get reports
+#### 5. Get reports
 
 In order to retrieve a previously submitted resource usage document, you need to use a GET method.
 
-You can refer to the following [sample script](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/scripts/abacus-get-usage.sh).
+You can refer to the following [sample script](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/scripts/abacus-get-report.sh).
