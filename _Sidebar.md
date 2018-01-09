@@ -9,10 +9,11 @@
 [HOME](https://github.com/SAP/cf-abacus/wiki) > [RESOURCE PROVIDER](Resource-Provider-Tutorial)
 
 * [Quick Start](Quick-Start) 
-* [Demo: Under the Hood](Under-the-Hood)  
-* [Create a Plan](Create-a-Plan) 
-* [Create a Resource Provider](Create-a-Resource-Provider)  
-* [Submit Usage](Submit-Usage) 
+* [Demo: Under the Hood](Under-the-Hood) 
+* [Create a Resource Provider](Create-a-Resource-Provider)   
+  * [Create a Plan](Create-a-Plan) 
+  * [Submit Usage](Submit-Usage) 
+  * [Usage Reports](Usage-Reports)
 * [Deal With Network Issues](Deal-With-Network-Issues)
 * [Best Practices](Best-Practices)
 
