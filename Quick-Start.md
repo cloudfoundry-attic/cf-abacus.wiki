@@ -1,7 +1,6 @@
 ## Prerequisites:   
 - Your Cloud Foundry Platform has Abacus and [Abacus Broker](https://github.com/cloudfoundry-incubator/cf-abacus-broker) installed
 - You have downloaded and installed [Cloud Foundry Command Line Interface](https://docs.cloudfoundry.org/cf-cli/install-go-cli.html)
-- You have downloaded and installed [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 - You have logged on to the Cloud Foundry instance using the [Command Line Interface](https://docs.cloudfoundry.org/cf-cli/getting-started.html#login)
 
 ## Procedure:
@@ -11,11 +10,13 @@
 cf create-service metering standard abacus
 ```
 
-### 2. Deploy demo application
+### 2. Deploy and bind the demo application
 ```bash
 git clone https://github.com/cloudfoundry-incubator/cf-abacus-broker.git
 cd cf-abacus-broker/test/broker/src/test/app-utils/test-app
-cf push
+cf push --no-start --random-route
+cf bind-service abacus-broker-test-app abacus
+cf start abacus-broker-test-app
 ```
 
 ### 3. Find Abacus Dashboard URL
