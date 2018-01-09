@@ -1,12 +1,12 @@
 ![Logo](https://github.com/dimaili/test/blob/master/Logo_Abacus.png)
 
-[HOME](https://github.com/SAP/cf-abacus/wiki) > [ABOUT](https://github.com/SAP/cf-abacus/wiki/Learn-About)
+[HOME](https://github.com/cloudfoundry-incubator/cf-abacus/wiki) > [ABOUT](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Learn-About)
  
 * [Roles](Roles)   
 * [Functions](Functions)  
 * [Glossary](Glossary) 
 
-[HOME](https://github.com/SAP/cf-abacus/wiki) > [RESOURCE PROVIDER](Resource-Provider-Tutorial)
+[HOME](https://github.com/cloudfoundry-incubator/cf-abacus/wiki) > [RESOURCE PROVIDER](Resource-Provider-Tutorial)
 
 * [Quick Start](Quick-Start) 
 * [Demo: Under the Hood](Under-the-Hood) 
@@ -18,7 +18,7 @@
 * [Best Practices](Best-Practices)
 
 
-[HOME](https://github.com/SAP/cf-abacus/wiki) > [ABACUS INTEGRATOR](Abacus-Integrator-Tutorial)
+[HOME](https://github.com/cloudfoundry-incubator/cf-abacus/wiki) > [ABACUS INTEGRATOR](Abacus-Integrator-Tutorial)
 
 * [Install Abacus](Install-Abacus)
 * [Set up Concourse](Set-up-Concourse)
