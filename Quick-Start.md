@@ -36,7 +36,7 @@ dashboard:       https://abacus-service-dashboard.<domain>/manage/instances/6d79
 ```
 
 ### 4. Submit usage document
-Open the Dashboard in a Web browser, login, and select "Submit usage document" from the Action column. Submit the document.
+Open the Dashboard URL (found in step #3) in a Web browser, login, and select "Submit usage document" from the Action column. Submit the document.
 
 ### 5. Find application URL
 ```sh
