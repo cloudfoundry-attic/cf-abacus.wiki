@@ -38,7 +38,7 @@ To update the aggregated values Abacus uses formulas defined in a "plan". We ref
 
 We need to develop and upload the plan to Abacus, so let's start by creating our first plan ...
 
-| [<< Quick Start](Quick-Start) | [Create a Plan >>](Create-a-Plan)|
+| [<< Quick Start](Quick-Start) | [Create a Resource Provider>>](Create-a-Resource-Provider)|
  :--------------| ----------------: 
 
 ### Related Links:
