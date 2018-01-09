@@ -13,7 +13,7 @@
 * [Create a Resource Provider](Create-a-Resource-Provider)   
   * [Create a Plan](Create-a-Plan) 
   * [Submit Usage](Submit-Usage) 
-  * [Usage Reports](Usage-Reports)
+  * [Generate Usage Reports](Usage-Reports)
 * [Deal With Network Issues](Deal-With-Network-Issues)
 * [Best Practices](Best-Practices)
 
