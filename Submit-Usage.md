@@ -72,7 +72,7 @@ npm run demo
 | 500 | Server Error |
 
 
-| [<< Create a Resource Provider](Create-a-Resource-Provider) | [Deal With Network Issues >>](Deal-With-Network-Issues)|
+| [<< Create a Plan](Create-a-Plan) | [Generate Usage Reports >>](Usage-Reports)|
  :--------------| ----------------: 
 
 ## Related Links:
