@@ -137,7 +137,7 @@ Here we are summing several kinds of transactions (`charges`, `refunds`, `others
   }]
 }
 ```
-| [<< Under the Hood](Under-the-Hood) | [Create a Resource Provider >>](Create-a-Resource-Provider)|
+| [<< Create a Resource Provider](Create-a-Resource-Provider) | [Submit Usage >>](Submit-Usage)|
  :--------------| ----------------: 
 
 ## Related Links:
