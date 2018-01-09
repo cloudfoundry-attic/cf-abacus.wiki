@@ -48,7 +48,7 @@ The example provisioning plugin will return `404` with `"x-app-name":"abacus-pro
 
 Please check the [network issues](Deal-With-Network-Issues) section for hints on how to implement the network connectivity to Abacus.
 
-| [<< [Under the Hood](Under-the-Hood) | [Create a Plan >>](Create-a-Plan)|
+| << [Under the Hood](Under-the-Hood) | [Create a Plan >>](Create-a-Plan)|
  :--------------| ----------------: 
 
 ## Related Links:
