@@ -1,6 +1,6 @@
 # Scenarios
 
-We distinguish the following two scenarios:
+We distinguish the following scenarios:
 * **[Service provider](#service-provider)** - CF Broker
 * **[Multi-tenant application](#multi-tenant-application)** - Application with users
 
@@ -8,7 +8,7 @@ We distinguish the following two scenarios:
 
 I am a service provider and like to meter usage of my service. The service is a CF service which is consumed via Service Broker API.
 
-[[images/service-provider.png|Service Provider]]
+[[/images/service-provider.png|Service Provider]]
 
 Example: I provide the MongoDB service and like to meter the actual stored data volume per service instance.  
 
@@ -87,13 +87,11 @@ So you can fill:
 
 In case you are using service key, you should be able to identify the customer that uses the key via JWT token in your API or by custom configuration during key creation. 
 
-
-
 # Multi-tenant Application 
 
 I like to meter data of my multi-tenant application. Application is called by a consumer tenant who does not necessarily has an org/space (i.e. consumer might be a plain SaaS customer who has no own org/space). Consumer calls app with a tenant-specific URL, API key or OAuth scope to identify itself.
 
-[[images/multi-tenant-app.png|Multi-tenant Application]]
+[[/images/service-provider.png|Multi-tenant Application]]
 
 ## Agents
 **Resource provider** runs as part of the `emporiumify` application (guid d98b5916-3c77-44b9-ac12-045678edabae) in organization `shop`, space `cart` (guid d98b5916-3c77-44b9-ac12-04456df23eae). It provides marketplace services to end-users.
@@ -142,8 +140,8 @@ Fields:
 
 * `"plan_id": "standard"`
 
-   Use hard-coded value `standard`. This is **not** a service instance plan, but a metering plan.
+  Use hard-coded value `standard`. This is **not** a service instance plan, but a metering plan.
 
 * `"resource_instance_id": "na"`
 
-   Hard-coded value "na". 
+   Hardcoded value "na". 

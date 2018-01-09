@@ -4,7 +4,7 @@ Abacus uses time windows in its report data to provide the clients with info abo
 
 The windows structure is an array of arrays. The outer array is always five elements that stand for the dimensions for which the usage would be accumulated.
 
-The inner array of each of these dimensions is in the format of
+The inner array of each of these dimensions is in the format of:
 
 ```
 [

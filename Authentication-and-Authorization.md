@@ -180,6 +180,9 @@ Both of these micro-services can scale via different applications. We need to pr
 
 In this way the providers and reporting consumers have to keep track of just one URL. The Cloud Foundry router handles the load-balancing between the 2 sets of applications.
 
+| [<< Previous](Security) | [Next >>](User-Specific-Token)|
+ :--------------| ----------------: 
+
 # Related Links:
 
 [Security](Security)

@@ -4,11 +4,11 @@ There are two metric types in Abacus:
 
 Below you can find the characteristics of the two metric types in Abacus:
 
-# Discrete
+## Discrete
 
 These metrics are _stateless_. The usage records are submitted in a log-like manner to Abacus. When you request an aggregated result from Abacus, it goes through the history of events and performs calculations, based on the defined formulas. Discrete metrics are usually quite simple and deal with simple numbers in both measures and metrics.
 
-## Sample Discrete Metric
+### Sample Discrete Metric
 
 ```
 {
@@ -22,7 +22,8 @@ These metrics are _stateless_. The usage records are submitted in a log-like man
 
 In this example, the storage value is converted from Bytes to Gigabyte by division. Then, when the end time of the current measure is between the “from” and “to” timestamps, the accumulate function returns the maximum amount of memory that has been used so far. In this case, “to” is the time until which the resource usage must be accumulated. Currently Abacus predefines the “from” and “to” times to refer to the start and end of a month. Although the dimension of the measures is predefined to contain “name” and “unit” only, they are sufficient to meter any kind of resource usage. In addition, the _accumulate_ and _aggregate_ functions can be used to perform different kinds of calculations. 
 
-# Time-Based
+
+## Time-Based
 
 Time-based metrics are _stateful_. Abacus stores the state of the resource instance and uses it to calculate the result on request.
 
@@ -30,11 +31,11 @@ The linux-container plan contains the gigabytes **per hour**. The usage is ongoi
 
 It is important to note that time-based metrics often use compound data structures to keep track of the usage. For example, you submit the previous and the current measures of the container resource to calculate the GB/h usage.
 
-## Sample Time-Based Metric
+### Sample Time-Based Metric
 
 The example [basic linux container](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/metering/basic-linux-container.js) metering plan is a time-based plan. It measures memory consumption over time.
 
-To start application A with an instance of 1 GB a Resource Provider submits these measures:
+To start application A with an instance of 1 GB, a Resource Provider submits these measures:
 ```
 current_running_instances: 1,
 current_instance_memory: 1073741824,
@@ -42,7 +43,7 @@ previous_running_instances: 0,
 previous_instance_memory: 0
 ```
 
-To update application A with 1 instance of 1 GB to 2 instances of 2 GB a Resource Provider submits measures:
+To update application A with 1 instance of 1 GB to 2 instances of 2 GB, a Resource Provider submits measures:
 ```
 current_running_instances: 2,
 current_instance_memory: 2147483648,
@@ -96,7 +97,7 @@ Let's use a real example of a submission:
 1. An hour window `from: 1467280800000 (Thu Jun 30 2016 03:00:00 GMT-0700 (PDT))` and `to: 1467284400000 (Thu Jun 30 2016 04:00:00 GMT-0700 (PDT))`
 2. `event time: 1467283200000 (Thu Jun 30 2016 03:40:00 GMT-0700 (PDT))`
 3. `consuming = 1 GB`
-4. A Report Consumer requests a report at the end of the time window (to)
+4. A Report Consumer requests a report at the end of the time window (`to`)
 5. The application has been consuming 1 GB for 20 minutes: `1 GB * 20 minutes / 1 hour = 0.33333 GB/h`
 
 The result of this submission in the pipeline would be:
@@ -105,7 +106,7 @@ The result of this submission in the pipeline would be:
 2. `consumed = 1 * ((1467280800000 - 1467283200000) + (1467284400000 - 1467283200000)) = -1200000`
 3. `since: 1467283200000` (used to keep track of the most up-to-date consuming)
 
-The `consumed` would be negative because this is relative to the `from` and `to` window. If the event time is > 1/2 of the window, it will results in a negative number. This is fine, because when generating report, the  `summarize` function of the plan, would make sense of the number.
+The `consumed` would be negative because this is relative to the `from` and `to` window. If the event time is > 1/2 of the window, it will results in a negative number. This is fine, because when on report generation, the `summarize` function would make sense of the number.
 
 If a Report Consumer requests a summary at the end of the window `to: 1467284400000 (Thu Jun 30 2016 04:00:00 GMT-0700 (PDT))`, we will get:
 

@@ -26,8 +26,8 @@ The metrics above first convert the measures to gigabytes and thousands of calls
 
 The metrics can produce simple numbers or compound data structures if they need to keep state, or to perform some complex processing.
 
-# Related Links
+## Related Links
 
-[Measures](Measures)   
-[Metrics](Metrics)   
-[Metric types](Metric-Types)   
+* [Measures](Measures)   
+* [Metrics](Metrics)   
+* [Metric Types](Metric-Types)   

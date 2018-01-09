@@ -7,14 +7,14 @@ Resource providers are responsible for generating the usage events (documents) a
 * **Usage Event Collector** receives and stores usage events.
 * **Meter** applies metering formulas.
 * **Accumulator** accumulates daily and monthly usage.
-* **Aggregator** aggregates by organization, space, service, etc.
+* **Aggregator** aggregates by organization, space, service, and so on.
 * The **Reporting micro-service** provides usage reports and summaries.
 
 ## Related Links
 
-[Functions](Functions)  
-[Measures](Measures)  
-[Metrics](Metrics)  
-[Plans](Plans)
-[Time Windows](Time-Windows)  
-[Slack Window](Slack-Window)
+* [Functions](Functions)  
+* [Measures](Measures)  
+* [Metrics](Metrics)  
+* [Plans](Plans)
+* [Time Windows](Time-Windows)  
+* [Slack Window](Slack-Window)

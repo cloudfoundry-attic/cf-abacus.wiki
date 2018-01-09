@@ -1,6 +1,6 @@
-A **function** is used by a Resource provider to combine measures into metrics. A Resource provider should define six JavaScript functions: `meter`, `accumulate`, `aggregate`, `rate`, `summarize`, and `charge`.
+A **function** is used by a Resource provider to combine [measures](Measures) into [metrics](Metrics). A [Resource provider](Roles#resource-provider) should define six JavaScript functions: `meter`, `accumulate`, `aggregate`, `rate`, `summarize`, and `charge`.
 
-Considering these six functions, the Abacus processing pipeline is a simple composition that can be expressed as follows:
+Considering these six functions, the [Abacus processing pipeline](Pipeline-Concepts) is a simple composition that can be expressed as follows:
 
 ```js
 charge(…, summarize(…, rate(aggregate(..., accumulate(..., meter(usage)))))))`
@@ -17,7 +17,7 @@ The six functions are as follows:
 * [summarize](#summarize)
 * [charge](#charge)
 
-# meter
+## meter
 
 _Meter_ is a "map" function, responsible for transforming raw measures into the units used for metering. In addition, the function often performs rounding or similar operations.
 
@@ -32,7 +32,7 @@ In Abacus example [object store](https://github.com/cloudfoundry-incubator/cf-ab
 ((m) => new BigNumber(m.light_api_calls).div(1000).toNumber()).toString()
 ```
 
-# accumulate
+## accumulate
 
 The _accumulate_ function is responsible for accumulating metered usage over time.
 
@@ -60,13 +60,13 @@ Another example could be an "average" function with the help of a compound objec
 ```
 Note that not all of the input arguments are used in the examples above.
 
-# aggregate
+## aggregate
 
 The _aggregate_ function is responsible for aggregating usage in Cloud Foundry entities (spaces and organizations).
 
 The input arguments are as follows:
 
-* `a`: current aggregated result. It is undefined if here is no usage
+* `a`: current aggregated result. It is undefined if there is no usage
 * `prev`: previous aggregated result
 * `curr`: current measure. It is undefined if the usage was rejected by _accumulate_
 * `aggTwCell`: aggregation time-window cell
@@ -77,7 +77,7 @@ The return value is the new aggregated result.
 The function is usually used to add up usage from:
 
 * different service instances under a service
-* all the service instances under a space/app/org, etc.
+* all the service instances under a space/app/org, and so on
 
 In most of the cases, the function is used to sum up the measures as shown in the example [object store](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/metering/basic-object-storage.js) metering plan:
 
@@ -85,25 +85,25 @@ In most of the cases, the function is used to sum up the measures as shown in th
 ((a, prev, curr, aggTwCell, accTwCell) => new BigNumber(a || 0).add(curr).sub(prev).toNumber()).toString()
 ```
 
-# rate
+## rate
 
-_Rate_ is a simple "map" function, responsible for converting aggregated usage into cost. This can be done at various levels: service instance, plan, application, space, org, etc.
+_Rate_ is a simple "map" function, responsible for converting aggregated usage into cost. This can be done at various levels: service instance, plan, application, space, org, and so on.
 
-The input argument are as follows:
+The input arguments are as follows:
 
 * `price`: price of the usage
 * `qty`: aggregated usage quantity
 
 The return value represents the cost.
 
-A typical _rate_ function will multiply the metered usage by a given price in order to get the cost. In some cases the rate function could be more complex, for example: clip levels, pro-rating etc.
+A typical _rate_ function will multiply the metered usage by a given price in order to get the cost. In some cases the rate function could be more complex, for example: clip levels, pro-rating, and so forth.
 
 The example [object store](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/rating/object-rating-plan.js) rating plan uses simple multiplication to get the cost:
 
 ```js
 ((price, qty) => new BigNumber(qty).mul(price || 0).toNumber()).toString()
 ```
-# summarize
+## summarize
 
 _Summarize_ is a "reduce" function, responsible for summarizing the different types of usage.
 
@@ -114,11 +114,11 @@ It uses the following input arguments:
 * `from`: the last time when the resource instance usage was summarized. It is undefined if there is no previous summary for the resource instance by a specific consumer
 * `to`: the time to which the resource instance usage must be summarized
 
-The return value shows the summarized usage.
+The return value represents the summarized usage.
 
-# charge
+## charge
 
-_Charge_ is a "reduce" function, responsible for charging at various levels: service instance, plan, application, space, org, etc.
+_Charge_ is a "reduce" function, responsible for charging at various levels: service instance, plan, application, space, org, and so on.
 
 Its input arguments are as follows:
 
@@ -134,4 +134,11 @@ The example [object store](https://github.com/cloudfoundry-incubator/cf-abacus/b
 ```js
 ((t, cost, from, to) => cost ? cost : 0).toString()
 ```
+
+## Related Links:
+
+* [Measures](Measures)
+* [Metrics](Metrics)
+* [Time Windows](Time-Windows)
+* [Pipeline Concepts](Pipeline-Concepts)
 

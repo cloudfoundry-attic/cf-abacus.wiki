@@ -1,43 +1,29 @@
-[[/images/logo.png]] 
+![Logo](https://github.com/dimaili/test/blob/master/Logo_Abacus.png)
 
-[HOME](Home) > [ABOUT](About)
+[HOME](https://github.com/SAP/cf-abacus/wiki) > [ABOUT](https://github.com/SAP/cf-abacus/wiki/Learn-About)
  
 * [Roles](Roles)   
-* [Plans](Plans)   
-* [Functions](Functions)   
+* [Functions](Functions)  
+* [Glossary](Glossary) 
 
-[HOME](Home) > [CONCEPTS](Concepts)  
+[HOME](https://github.com/SAP/cf-abacus/wiki) > [RESOURCE PROVIDER](Resource-Provider-Tutorial)
 
-* [Pipeline Concepts](Pipeline-Concepts)  
-* [Measures](Measures)  
-* [Metrics](Metrics) 
-   * [Metric types](Metric-Types)
-* [Time Window](Time-Windows)  
-* [Slack Window](Slack-Window) 
+* [Quick Start](Quick-Start) 
+* [Demo: Under the Hood](Under-the-Hood)  
+* [Create a Plan](Create-a-Plan) 
+* [Create a Resource Provider](Create-a-Resource-Provider)  
+* [Submit Usage](Submit-Usage) 
+* [Deal With Network Issues](Deal-With-Network-Issues)
+* [Best Practices](Best-Practices)
 
 
-[HOME](Home) > [INSTALL](Installation)  
+[HOME](https://github.com/SAP/cf-abacus/wiki) > [ABACUS INTEGRATOR](Abacus-Integrator-Tutorial)
 
-* [Local Installation](Installation#deploying-abacus)
-* [Cloud Foundry](Installation#cloud-foundry)
-* [Secure](Security)
+* [Install Abacus](Install-Abacus)
+* [Set up Concourse](Set-up-Concourse)
+* [Deploy Abacus Broker](Deploy-Abacus-Broker)
+* [Use Abacus Broker](Use-Abacus-Broker)
+* [Scale Abacus](Scale-Abacus)
+* [Secure Abacus](Secure-Abacus)
+* [User-Specific Token](User-Specific-Token)
 
-[HOME](Home) > [ONBOARD](Onboard)
-
-* [Create a Resource Provider](Creating-a-Resource-Provider)
-    * [Best Practices](Best-Practices)
-* [Examples](Examples)
-* [Submit Usage](Submitting-Usage) 
-* [Usage Reports](Usage-Reports)
-
-[HOME](Home) > [CONFIGURE](Configure) 
-
-* [Secure](Security)
-* [Authentication and Authorization](Authentication-and-Authorization)
-* [User-specific Token](User%E2%80%90Specific-Token)
-
-[HOME](Home) > [TROUBLESHOOT](Troubleshoot) 
-
-* [Response Codes When Submitting Usage](Submitting-Usage#possible-response-codes-when-submitting-usage)
-* [Response Codes When Retrieving Reports](Usage-Reports#possible-error-codes-when-retrieving-reports)
-* [Dealing with Network Issues](Dealing-with-Network-Issues)

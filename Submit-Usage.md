@@ -1,6 +1,8 @@
 In order to submit a usage document, use the [insert method](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/api.md#method-insert), described in the API doc with the URL of the Usage Event Collector. You can see the structure of the data which is to be sent through a Usage Document [here](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/api.md#json-representation).
 
-The collector is usually accessed via `https://abacus-usage-collector.<cf-domain>`. Contact your Abacus Integrator to obtain the exact URL.
+The collector is usually accessed via `https://abacus-usage-collector.<cf-domain>`. Contact your [Abacus Integrator](Roles#abacus-integrator) to obtain the exact URL.
+
+You can also submit your usage by selecting the **_Create and send usage document to Abacus_** tile in the service dashboard. 
 
 With respect to the _start_ and _end timestamp_, there are several points to note:
 
@@ -9,7 +11,7 @@ With respect to the _start_ and _end timestamp_, there are several points to not
 
 There is no _UPDATE_ or _DELETE API_ available. Data is maintained with the principles of bookkeeping.
 
-The service needs to provide their _organization_id_, _space_id_, _consumer_id_, _plan_id_, _resource_id_ and _resource_instance_id_ information specific to each cloud resource.
+The service needs to provide their _organization_id_, _space_id_, _consumer_id_, _plan_id_, _resource_id_ and _resource_instance_id_ information, specific to each cloud resource.
 
 - **organization_id / space_id** refers to the organization and space IDs under which the consumer service/app is running.  
 - **consumer_id** represents the ID of the app that is consuming the resource.  
@@ -17,7 +19,7 @@ The service needs to provide their _organization_id_, _space_id_, _consumer_id_,
 - **plan_id** refers to the ID of the plan that Abacus is going to use.  
 - **resource_instance_id** refers to the tenant that is running on the resource, which is going to be metered.  
 
-Further, the **resource_id**, **plan_id** and **resource_instance_id** provide the services with a further level of aggregation that can be incorporated. Any distinct values in these fields will allow Abacus to aggregate usage records in a hierarchical method in the following order:  
+Further, the **resource_id**, **plan_id**, and **resource_instance_id** provide the services with a further level of aggregation that can be incorporated. Any distinct values in these fields will allow Abacus to aggregate usage records in a hierarchical method in the following order:  
 _account -> organization -> space -> consumer -> resource -> resource_instance_  
 
 The HTTP POST call should address the end point `/v1/metering/collected/usage` on your respective landscapes.  
@@ -32,7 +34,7 @@ Abacus provides several examples on how to submit usage:
 
 * [Post usage](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/client/src/test/post.js)
 
-   Submits usage to non-secured Abacus. To run it :
+  Submits usage to non-secured Abacus. To run it, execute:
 
    ```bash
    cd ~/workspace/cf-abacus
@@ -42,33 +44,40 @@ Abacus provides several examples on how to submit usage:
 
 * [Demo client](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/client/src/test/test.js)
 
-   Simulates a Service Provider and Report Consumer. Submits usage and verifies the submission by retrieving a usage report. Works with secured Abacus. To run the demo:
+   Simulates a Service Provider and Usage Consumer. Submits usage and verifies the submission by retrieving a [usage report](Usage-Reports). Works with secured Abacus.
 
-   ```bash
-   cd ~/workspace/cf-abacus
-   npm restart
-   npm run demo
-   ```
+To run demo client:
+
+```bash
+cd ~/workspace/cf-abacus
+npm restart
+npm run demo
+```
 
 * The [broker test app](https://github.com/cloudfoundry-incubator/cf-abacus-broker/blob/master/test/broker/src/test/test-app/app.js) is a Java applications that:
    * uses Broker credentials
    * can submit usage document
    * can get report and visualize it
 
-## Response Codes
+## Possible Response Codes When Submitting Usage:
 
 | Code       | Description | 
-| ------------- |:-------------:| 
+| :------------- |:-------------| 
 | 201 | Successful submission of the usage document with no response body |
 | 400 | A field in the usage document is missing, i.e the organization field is missing. The response body will have a `JSON` object mentioning the missing field |
-| 404 | A value in one of the ID fields is invalid or is missing |
 | 403 | Insufficient scope error, encountered when the `resource_id` value is invalid |
+| 404 | A value in one of the ID fields is invalid or is missing |
 | 409 | The submitted usage document has a timestamp older than the slack window or the submitted usage is duplicate (where all the IDs are the same, and metric may or may not be the same) with that of an already accepted document |
 | 429 | Too many requests. Try again later |
 | 500 | Server Error |
 
-## Related Links
 
-[Resource Usage Document](Resource-Usage-Document)   
-[Creating a Resource Provider](Creating-a-Resource-Provider)  
-[Security](Security)
+| [<< Create a Resource Provider](Create-a-Resource-Provider) | [Deal With Network Issues >>](Deal-With-Network-Issues)|
+ :--------------| ----------------: 
+
+## Related Links:
+ 
+* [Roles](Roles)
+* [Secure Abacus](Secure-Abacus)
+* [Create a Resource Provider](Create-a-Resource-Provider)
+* [Resource Usage Document](Resource-Usage-Document)

@@ -1,4 +1,4 @@
-> [Local Development Tutorial](Local-Development-Tutorial)
+> [Local Development Tutorial](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Local-Development-Tutorial)
 
 > [Development Tutorial](https://github.com/cloudfoundry-incubator/cf-abacus-broker/wiki/Development-Tutorial)
 

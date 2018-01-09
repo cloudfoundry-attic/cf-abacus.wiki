@@ -8,18 +8,18 @@ In order to do that, execute the [purge-events script](https://github.com/cloudf
 
 # Metering app and service usage
 
-Abacus comes with a CF [app bridge](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/cf/applications) and [services bridge](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/cf/services) that act as resource providers for Cloud Foundry app and service runtime usage. They read Cloud Foundry [usage events](https://docs.cloudfoundry.org/running/managing-cf/usage-events.html) using Cloud Controller [API](http://apidocs.cloudfoundry.org/) and report usage to the Abacus usage [collector](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/metering/collector).
+Abacus comes with a CF [app bridge](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/cf/applications) and [services bridge](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/cf/services) that act as Resource providers for Cloud Foundry app and service runtime usage. They read Cloud Foundry [usage events](https://docs.cloudfoundry.org/running/managing-cf/usage-events.html) using Cloud Controller [API](http://apidocs.cloudfoundry.org/) and report usage to the Abacus usage [collector](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/metering/collector).
 
 The Abacus CF bridges enables you to see runtime usage reports for the apps and services, running on your Cloud Foundry instance. To start the bridges, use the `cf` profile in the following way:
 ```bash
 npm start -- cf
 ```
 
-# BOSH-Lite
+# Local Development
 
 ## Deploying Abacus
 
-The following steps assume a local Cloud Foundry deployment created using Bosh-lite, running on the default local IP assigned by the Bosh-lite CF installation script. 
+The following steps assume a local Cloud Foundry deployment created using Bosh-Lite, running on the default local IP assigned by the Bosh-Lite CF installation script. 
 
 ```sh
 cd cf-abacus
@@ -39,7 +39,7 @@ cf app
 
 The Abacus demo runs a simple test program that simulates the submission of usage by a Cloud service provider, then gets a daily report for the usage aggregated within a Cloud Foundry organization.
 
-The demo data is stored in a small in-memory [PouchDB](http://pouchdb.com) test database so the demo is self-contained and you don't need to set up a real CouchDB database just to run it.
+The demo data is stored in a small in-memory [PouchDB](https://pouchdb.com/) test database so the demo is self-contained and you don't need to set up a real CouchDB database in order to run it.
 
 Once the Abacus apps are running on your Cloud Foundry deployment, proceed as follows:
 ```sh
@@ -99,7 +99,7 @@ SECURED: true
 <details>
 <summary><b>Abacus-specific</b></summary>
 
-These include variables related to _scaling_, _debugging_, _plan handling_.
+These include variables related to _scaling_, _debugging_, and _plan handling_.
 
 ````
 EVAL_VMTYPE: vm
@@ -202,28 +202,33 @@ SLACK: 5D
 THROTTLE: 100
 ```
 
-Note that we have `SAMPLING` above, that means accumulator will create a new accumulated data document every hour. This reduces the amount of data in the DB, but also means we can lose 1h of data in case of crash, corrupted database, etc.
+Note that we have `SAMPLING` above, that means accumulator will create a new accumulated data document every hour. This reduces the amount of data in the DB, but also means we can lose 1h of data in case of crash, corrupted database, and so forth.
 
 Also we do a replay of our input DB to guarantee no data is stuck in our input DBs by supplying `REPLAY` with a value of 30 minutes. In this way we allow our applications to be down for updates for up to 30 minutes.
 </details>
 
 ## UAA Clients
 
-There are several UAA clients that Abacus needs to function correctly in secured mode. In case you use the application and service bridges, you need to create UAA clients to fetch usage events from Cloud Controller. All of these are created by our Concourse pipeline: https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/etc/concourse
+There are several UAA clients that Abacus needs to function correctly in secured mode. In case you use the application and service bridges, you need to create UAA clients to fetch usage events from Cloud Controller. All of these are created by our [Concourse pipeline](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/etc/concourse).
 
-Additionally, each Resource Provider needs to authenticate via token. We automate this via the [Abacus broker project](https://github.com/cloudfoundry-incubator/cf-abacus-broker ).
+Additionally each [Resource Provider](Roles#resource-provider) needs to authenticate via token. We automate this via [Abacus broker project](https://github.com/cloudfoundry-incubator/cf-abacus-broker).
 
 All UAA client IDs and secrets can be changed, but they should contain the right scopes that Abacus uses for authentication/authorization of Resource Providers.
 
 ## Database
 
-Abacus requires CouchDB or MongoDB databases. Abacus integrators can:
+Abacus requires CouchDB or MongoDB databases. [Abacus Integrators](Roles#abacus-integrator) can:
 * use Cloud Foundry service broker providing a database instance   
 * use user-provided services
 * specify DB URL directly with `DB` environment variable in application manifests
 
 To use the last two approaches you should set `create-db-service: false` in our Concourse pipeline, as you don't need a DB service instance to be created in this case.
 
-# Related Links
+| [<< Abacus Integrator Tutorial](Abacus-Integrator-Tutorial) | [Set up Concourse >>](Set-up-Concourse)|
+ :--------------| ----------------: 
 
-[Security](Security) 
+# Related Links:
+
+* [Roles](Roles)
+* [Secure Abacus](Secure-Abacus) 
+* [Scale Abacus](Scale-Abacus)

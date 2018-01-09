@@ -19,7 +19,7 @@ Initially, what Abacus Operators would do is use the same `Client ID` and `Clien
 
 * In case the `Client ID` is blocked due to misuse, the Abacus software will cease to work.
 * Should the `Client ID` and `Client Secret` credentials leak, a full redeployment of Abacus is required in order to change them.
-* There is no way for [The Cloud Foundry operator](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Roles#cloud-foundry-operator) to control the duration during which Abacus Operators may invoke Abacus endpoints. Once an Abacus Operator learns the credentials, they can be used until they are changed.
+* There is no way for [the Cloud Foundry operator](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Roles#cloud-foundry-operator) to control the time span during which Abacus Operators may invoke Abacus endpoints. Once an Abacus Operator learns the credentials, they can be used until they are changed.
 * In the case of a destructive operation, there is no way to distinguish whether the call was performed by an Abacus micro-service or an Abacus Operator.
 
 ## Solution
@@ -76,7 +76,7 @@ uaac member add 'abacus.usage.write' <my_user_name>
 uaac member add 'abacus.usage.read' <my_user_name>
 ```
 
-Then, the Abacus Operator can request a token with the following command.
+Then, the Abacus Operator can request a token with the following command:
 
 ```bash
 uaac token owner get
@@ -88,7 +88,7 @@ uaac token owner get
   # Successfully fetched token via owner password grant.
 ```
 
-Next the Abacus Operator can use the following command to look up the token.
+Next the Abacus Operator can use the following command to look up the token:
 
 ```bash
 uaac context <my_user_name>
@@ -100,7 +100,7 @@ As an alternative, the token can be found in the `~/.uaac.yaml` file. This is wh
 cat ~/.uaac.yml | grep <my_user_name> -A 10
 ```
 
-Once the [Cloud Foundry operator](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Roles#cloud-foundry-operator) decides that he/she does not want the given Abacus Operator to have access anymore to Abacus, they can execute the following command to revoke it.
+Once the [Cloud Foundry operator](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Roles#cloud-foundry-operator) decides that he/she does not want the given Abacus Operator to have access to Abacus anymore, they can execute the following command to revoke it:
 
 ```bash
 uaac member delete 'abacus.usage.write' <my_user_name>
@@ -188,8 +188,12 @@ An alternative is to concat both, which might be more complete.
 const caller = token.client_id + ':' + (token.user_name || 'non-user');
 ```
 
-## References
+| [<<Secure Abacus](Secure-Abacus) | [Home>>](https://github.com/SAP/cf-abacus/wiki)|
+ :--------------| ----------------: 
 
-You can look at the following documentation for OAuth flows in UAA.
+## Related Links:
 
-* https://docs.cloudfoundry.org/api/uaa/version/4.6.0/index.html#token
+* [Roles](Roles)
+* [Secure Abacus](Secure-Abacus)
+* For information about OAuth flows in UAA, see: https://docs.cloudfoundry.org/api/uaa/version/4.6.0/index.html#token
+
