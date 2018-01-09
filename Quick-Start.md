@@ -52,7 +52,7 @@ routes:            abacus-broker-test-app.<domain>
 ```
 
 ### 6. Get report
-In your browser open the app route followed by "/summary/idz:sampleIdentityZoneId". 
+In your browser open the app route followed by `/summary/idz:sampleIdentityZoneId`. 
 
 This should look like: `https://abacus-broker-test-app.<domain>/summary/idz:sampleIdentityZoneId`
 
