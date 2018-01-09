@@ -39,9 +39,6 @@ If you are submitting a lot of usage documents, you can make use of the [batch m
 
 This technique allows you to reduce the bandwidth and the latency, compared to using hundreds or thousands of single usage requests.
 
-If you use Node.js you can combine our [`abacus-request`](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/utils/request) and [`abacus-batch`](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/utils/batch
-) modules like this: `batch(request)`
-
 Or you can POST to the `/batch` endpoint of collector (https://abacus-usage-collector.<domain>/batch) with an array of requests.
 
 <details>
@@ -130,7 +127,7 @@ Here are the response codes and the recommended action you should take:
 
 Even with batching, the number of requests is not limited and it can grow beyond the capabilities of the physical machine. This, in turn, results in network failures or VM/engine errors and crashes, depending on the used stack.
 
-You can use connection pools, a dedicated client (that basically does the pooling), or the [throttle module](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/utils/throttle) with Node.js.
+You can use connection pools, that is a dedicated client (that basically does the pooling).
 
 ## Chaining Modules
 
