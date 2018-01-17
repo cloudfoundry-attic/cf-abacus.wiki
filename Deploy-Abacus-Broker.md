@@ -113,5 +113,5 @@ The steps below describe the procedure for deploying the Abacus Broker.
 
    where `$BROKER_USER` and `$BROKER_PASSWORD` are defined in the [manifest.yml](https://github.com/cloudfoundry-incubator/cf-abacus-broker/blob/mappings/lib/cf/broker/manifest.yml) and `<domain>` is the landscape apps domain.
 
-| [<< Set up Concourse](Set-up-Concourse) | [Use Abacus Broker >>](Use-Abacus-Broker)|
+| [<< Set up Concourse](Set-up-Concourse) | [Scale Abacus >>](Scale-Abacus)|
  :--------------| ----------------: 
