@@ -188,7 +188,7 @@ An alternative is to concat both, which might be more complete.
 const caller = token.client_id + ':' + (token.user_name || 'non-user');
 ```
 
-| [<<Secure Abacus](Secure-Abacus) | [Home>>](https://github.com/SAP/cf-abacus/wiki)|
+| [<<Secure Abacus](Secure-Abacus) | [Home>>](https://github.com/cloudfoundry-incubator/cf-abacus/wiki)|
  :--------------| ----------------: 
 
 ## Related Links:
