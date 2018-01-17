@@ -14,6 +14,7 @@
   * [Create a Plan](Create-a-Plan) 
   * [Submit Usage](Submit-Usage) 
   * [Generate Usage Reports](Usage-Reports)
+* [Use Abacus Broker](Use-Abacus-Broker)
 * [Deal With Network Issues](Deal-With-Network-Issues)
 * [Best Practices](Best-Practices)
 
@@ -23,7 +24,6 @@
 * [Install Abacus](Install-Abacus)
 * [Set up Concourse](Set-up-Concourse)
 * [Deploy Abacus Broker](Deploy-Abacus-Broker)
-* [Use Abacus Broker](Use-Abacus-Broker)
 * [Scale Abacus](Scale-Abacus)
 * [Secure Abacus](Secure-Abacus)
 * [User-Specific Token](User-Specific-Token)
