@@ -78,9 +78,7 @@ You can modify the profiles or add additional ones to comply with the needs of y
 # DB
 
 ## Types of databases
-Abacus applications work with two DBs:
-* input: works with time-based keys
-* output: uses key-based keys
+Abacus applications work with with time-based keys and with key-based keys in two DBs: input and output.
 
 ### Time-based
 Usually this can be configured to one per month, as most db writes and reads target the current month, and sometimes the previous month. With that, monthly DBs can be archived once they're not needed anymore.
