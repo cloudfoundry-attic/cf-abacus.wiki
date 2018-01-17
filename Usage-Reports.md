@@ -124,5 +124,5 @@ The [Demo client](https://github.com/cloudfoundry-incubator/cf-abacus/blob/maste
 403     |        Insufficient scope error encountered when the `resource_id` value is invalid |
 500     |        Internal server error |
 
-| [<< Submit Usage](Submit-Usage) | [Deal With Network Issues >>](Deal-With-Network-Issues)|
+| [<< Submit Usage](Submit-Usage) | [Use Abacus Broker >>](Use-Abacus-Broker)|
  :--------------| ----------------: 
