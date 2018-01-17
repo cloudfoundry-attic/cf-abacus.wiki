@@ -1,17 +1,13 @@
 Abacus runs as a set of applications deployed to Cloud Foundry. Each application is configured to run in multiple instances for availability and performance. Service usage data is stored in CouchDB or MongoDB databases.
 
-# Billing Epoch
+# Creating a Billing epoch and Abacus CF bridges
 
-Before starting Abacus for the first time you need to [create your billing epoch](https://docs.cloudfoundry.org/running/managing-cf/usage-events.html#creating-your-billing-epoch).
+Before starting Abacus for the first time you need to [create your billing epoch](https://docs.cloudfoundry.org/running/managing-cf/usage-events.html#creating-your-billing-epoch). 
+Abacus comes with a CF [app bridge](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/cf/applications) and [services bridge](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/cf/services) that act as Resource providers for Cloud Foundry app and service runtime usage. They read Cloud Foundry [usage events](https://docs.cloudfoundry.org/running/managing-cf/usage-events.html) using Cloud Controller [API](http://apidocs.cloudfoundry.org/280/) and report usage to the [Abacus usage collector](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/metering/collector). The Abacus CF bridges enables you to see runtime usage reports for the apps and services, running on your Cloud Foundry instance. 
+In order to start Abacus with its CF bridges, you should execute the [purge-events script](https://github.com/cloudfoundry-incubator/cf-abacus/blob/7c63535bb0ae4d28a6fdf974c99ff8de5e30557c/etc/concourse/scripts/purge-events) for your system once. Make sure you have exported the right environment variables and that you have the right [UAA clients](Install-Abacus#uaa-clients) created.
+To start the bridges, use the `cf` profile in the following way:
 
-In order to do that, execute the [purge-events script](https://github.com/cloudfoundry-incubator/cf-abacus/blob/7c63535bb0ae4d28a6fdf974c99ff8de5e30557c/etc/concourse/scripts/purge-events). Make sure you have exported the right environment variables and that you have the right [UAA clients](#uaa-clients) created.
-
-# Metering app and service usage
-
-Abacus comes with a CF [app bridge](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/cf/applications) and [services bridge](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/cf/services) that act as Resource providers for Cloud Foundry app and service runtime usage. They read Cloud Foundry [usage events](https://docs.cloudfoundry.org/running/managing-cf/usage-events.html) using Cloud Controller [API](http://apidocs.cloudfoundry.org/) and report usage to the Abacus usage [collector](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/metering/collector).
-
-The Abacus CF bridges enables you to see runtime usage reports for the apps and services, running on your Cloud Foundry instance. To start the bridges, use the `cf` profile in the following way:
-```bash
+```
 npm start -- cf
 ```
 
