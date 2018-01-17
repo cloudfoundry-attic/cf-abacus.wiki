@@ -86,7 +86,7 @@ The dashboard shows the metering plan for the resource provider application that
 1. On the Metrics tab, the application developer can add/edit/delete the Metrics for the metering plan.
 1. Navigate to a metric to maintain the details of the metric and its relevant functions - meter, accumulate, aggregate and summarize
 
-| [<<Deploy Abacus Broker](Deploy-Abacus-Broker) | [Scale Abacus >>](Scale-Abacus)|
+| [<< Generate Usage Reports](Usage-Reports) | [Deal With Network Issues >>](Deal-With-Network-Issues)|
  :--------------| ----------------: 
 
 ### Related Links:
