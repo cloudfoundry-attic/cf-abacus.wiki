@@ -143,7 +143,7 @@ const request = require('abacus-request');
 const reliableRequest = throttle(retry(breaker(batch(request))));
 ````
 
-| [<< Submit Usage](Submit-Usage) | [Best Practices >>](Best-Practices)|
+| [<< Use Abacus Broker](Use-Abacus-Broker) | [Best Practices >>](Best-Practices)|
  :--------------| ----------------: 
 
 ## Related links:
