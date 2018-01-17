@@ -52,27 +52,28 @@ Or you can POST to the `/batch` endpoint of collector (`https://abacus-usage-col
       "Content-Type": "application/json"
    },
    "body": { 
-      "org": "us-south:a3d7fe4d-3cb1-4cc3-a831-ffe98e20cf29",
-      "resource": "object-storage",
-      "plan": "basic/basic-object-storage/object-rating-plan/object-pricing-basic",
-      "timestamp": 1493279999999,
-      "usage": [ 
-         { 
-            "metric": "storage",
-            "day": 1,
-            "month": 1
-         },
-         { 
-            "metric": "thousand_light_api_calls",
-            "day": 3,
-            "month": 3
-         },
-         { 
-            "metric": "heavy_api_calls",
-            "day": 300,
-            "month": 300
-         }
-      ]
+     "start": 1516210236000,
+     "end": 1516210236000,
+     "organization_id": "us-south:a3d7fe4d-3cb1-4cc3-a831-ffe98e20cf27",
+     "space_id": "aaeae239-f3f8-483c-9dd0-de5d41c38b6a",
+     "consumer_id": "app:bbeae239-f3f8-483c-9dd0-de6781c38bab",
+     "resource_id": "object-storage",
+     "plan_id": "basic",
+     "resource_instance_id": "0b39fa70-a65f-4183-bae8-385633ca5c87",
+     "measured_usage": [
+       {
+         "measure": "storage",
+         "quantity": 1073741824
+       },
+       {
+         "measure": "light_api_calls",
+         "quantity": 1000
+       },
+       {
+         "measure": "heavy_api_calls",
+         "quantity": 100
+       }
+     ]
    }
 },
 { 
