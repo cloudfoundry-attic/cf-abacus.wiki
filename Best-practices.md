@@ -33,7 +33,7 @@ The strategies to handle these responses:
 * 409: ignore if start & end are the same, or if usage is guaranteed to be unique; correct the usage and resend it otherwise
 * 429: retry (preferably with exponential back-off)
 
-| [<< Deal With Network Issues](Deal-With-Network-Issues) | [Home>>](https://github.com/SAP/cf-abacus/wiki)|
+| [<< Deal With Network Issues](Deal-With-Network-Issues) | [Home>>](https://github.com/cloudfoundry-incubator/cf-abacus/wiki)|
  :--------------| ----------------: 
 
 ## Related Links
