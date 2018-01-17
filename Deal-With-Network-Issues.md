@@ -39,7 +39,7 @@ If you are submitting a lot of usage documents, you can make use of the [batch m
 
 This technique allows you to reduce the bandwidth and the latency, compared to using hundreds or thousands of single usage requests.
 
-Or you can POST to the `/batch` endpoint of collector (https://abacus-usage-collector.\<domain\>/batch) with an array of requests.
+Or you can POST to the `/batch` endpoint of collector (`https://abacus-usage-collector.<domain>/batch`) with an array of requests.
 
 <details>
 <summary>Sample batch request</summary>
