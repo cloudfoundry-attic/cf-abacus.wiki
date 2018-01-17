@@ -19,9 +19,9 @@ Service providers need to acquire tokens in order to send usage documents or to 
 
 With regards to the processing of submitted usage, the following rules apply:
 
-* Only [Resource Providers](Roles#resource-provider) can submit usage. Resource Providers can submit usage records only for their resources.
+* [Resource Providers](Roles#resource-provider) can submit usage. Resource Providers can submit usage records only for their resources.
 * In case of processing errors, only an authorized user can reprocess usage that have not been processed yet.
-* Only authorized users can view usage reports. Authorized users can view only their usage reports.
+* Only authorized users can view usage reports. Authorized users can view only their usage reports. By using the system scopes, the Abacus applications can also view all usages.
 
 ## Secure Communication
 
@@ -213,7 +213,7 @@ To work around the security and routing issues, you can scale Abacus micro-servi
 
 The Abacus pipeline has 2 services that are used as user/agent-facing endpoints. We want these to be accessible to users without forcing them to manually load-balance through several URLs, or granting them access to Eureka and thus binding them to our internal service discovery mechanism. These are the `abacus-usage-collector` that receives the usage reports from Resource Providers and `abacus-usage-reporting` that serves as an endpoint that generates usage reports.
 
-Both of these micro-services can scale via different applications. We need to provide a single URL for easy access to the [Resource providers](Roles#resource-provider) and [Usage consumers](Roles#usage-consumer). To do this, we should map each set of applications to a new Cloud Foundry route using `cf map-route`. We can use:
+Both of these micro-services can scale via different applications or by increasing the number of instances. We need to provide a single URL for easy access to the [Resource providers](Roles#resource-provider) and [Usage consumers](Roles#usage-consumer). To do this, we should map each set of applications to a new Cloud Foundry route using `cf map-route`. We can use:
 
 * `abacus-usage-reporting` for all usage-reporting-<number> apps
 * `abacus-usage-collector` for all usage-collecotr-<number> apps
