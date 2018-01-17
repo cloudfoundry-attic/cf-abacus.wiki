@@ -109,7 +109,7 @@ Abacus Broker project provides [Housekeeper application](https://github.com/clou
 
 You should consider any legal requirements for data retention when configuring the Housekeeper.
 
-| [<< Use Abacus Broker](Use-Abacus-Broker) | [Secure Abacus >>](Secure-Abacus)|
+| [<< Deploy Abacus Broker](Deploy-Abacus-Broker) | [Secure Abacus >>](Secure-Abacus)|
  :--------------| ----------------: 
 
 ### Related Links:
