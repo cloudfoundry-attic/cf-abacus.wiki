@@ -30,7 +30,7 @@ Abacus can return:
    * Not bound to a specific RP, but global for all RPs (no quota yet)
 
 The strategies to handle these responses:
-* 409: ignore if start & end are the same, or if usage is guaranteed to be unique; correct the usage and resend it otherwise
+* 409: ignore if usage is guaranteed to be unique; correct the usage and resend it otherwise
 * 429: retry (preferably with exponential back-off)
 
 | [<< Deal With Network Issues](Deal-With-Network-Issues) | [Home>>](https://github.com/cloudfoundry-incubator/cf-abacus/wiki)|
