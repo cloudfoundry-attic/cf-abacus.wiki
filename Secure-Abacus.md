@@ -105,16 +105,7 @@ uaac client add abacus-<resource-id> --name abacus-<resource-id> --authorized_gr
 
 _**Note:**_ Please make sure you have replaced the _resource-id_ and _secret_ above with the real ID and secret you want to use.
 
-
-The available predefined clients are as follows:
-
-| Client ID | Name | Description |
-|---|---|---|
-| abacus | Abacus system token | Abacus pipeline uses this token to transport usage documents in the pipeline |
-| abacus-cf-bridge | Abacus CF Bridge | Used to pull the [application usage events](http://apidocs.cloudfoundry.org/241/app_usage_events/list_all_app_usage_events.html) from CF Cloud Controller |
-| abacus-linux-container | Abacus Linux Container Resource | Resource token for linux containers (both CF containers and IaaS VMs) |
-| abacus-object-storage | Abacus Object Storage Resource | Resource token for object storage demo and smoke tests |
-| abacus-hystrix | Abacus Hystric monitoring | Used to get access to Hystrix streams from Abacus applications |
+Abacus is available on all productive landscapes.
 
 *Example:* 
 
