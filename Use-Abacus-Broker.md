@@ -65,18 +65,18 @@ Unbinds the service instance from all apps and deletes it.
 # Dashboard
 The Abacus Service dashboard offers the following features:
 * Displays metering plan associated with a Resource provider and allows you to update plan.
-* Define and maintain new [Measures](Measures) and [Metrics](Metrics)
-* Maintain the required functions - [meter](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Functions#meter), [accumulate](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Functions#accumulate), [aggregate](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Functions#aggregate) and [summarize](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Functions#summarize) - for the Metric
+* Enables you to define and maintain new [Measures](Measures) and [Metrics](Metrics)
+* Enables you to maintain the required functions - [meter](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Functions#meter), [accumulate](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Functions#accumulate), [aggregate](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Functions#aggregate) and [summarize](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Functions#summarize) - for the Metric
 
 ## Access
 
 🚨 To use the service dashboard first bind an application to your Abacus service instance. 🚨 
 
-1. To get the dashboard URL from CLI using following command:
+1. To get the dashboard URL from CLI, use the following command:
    ```bash
    cf service <service-instance-name>
    ```
-1. Log on using dashboard URL. 
+1. Log on using the dashboard URL. 
 
 ## Usage
 The dashboard shows the metering plan for the resource provider application that is bound to the service instance. The [metering plan](Plans#metering-plan) has a sample [Measure](Measures) and a sample [Metric](Metrics).
