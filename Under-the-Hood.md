@@ -32,11 +32,6 @@ Our demo application queries the current monthly usage via the [Abacus API](http
 
 The usage is per `organization_id` so we need to provide the same ID for which we submitted usage. Hence the URL for getting the usage contains the ID `https://abacus-broker-test-app.<domain>/summary/idz:sampleIdentityZoneId`
 
-## Plan
-
-To update the aggregated values Abacus uses formulas defined in a "plan". We reference to the plan in the payload above, using the `plan_id` and `resource_instance_id`.
-
-We need to develop and upload the plan to Abacus, so let's start by creating our first plan ...
 
 | [<< Quick Start](Quick-Start) | [Create a Resource Provider>>](Create-a-Resource-Provider)|
  :--------------| ----------------: 
