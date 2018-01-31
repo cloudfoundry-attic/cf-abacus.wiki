@@ -54,4 +54,4 @@ The diagram below shows the Resource Provider and Resource Consumer roles:
 
 * [Pipeline Concepts](Pipeline-Concepts)
 
-* [Plans](Plans)
+* [Create a Plan](Create-a-Plan)
