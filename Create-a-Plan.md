@@ -88,7 +88,7 @@ Abacus does not support `average` out of the box, but this is easily implemented
 
 ## Count of several metrics
 
-Here we are summing several kinds of transactions (`charges`, `refunds`, `others`) into individual metrics. Then we have a global sum transactions that counts the number of all operations. We want to keep a breakdown of the individual components, plus the total count of operations.
+Here we are summing several kinds of transactions (`charges`, `refunds`, `others`) into individual metrics. Then we have a global sum transactions that count the number of all operations. We want to keep a breakdown of the individual components, plus the total count of operations.
 
 ### Sum of all transactions
 
