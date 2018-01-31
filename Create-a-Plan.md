@@ -16,7 +16,7 @@ The pricing plan defines the pricing on per-measure basis. For example, check th
 
 # Sample Plans
 
-There are a few predefined plans available in Abacus. You can find the examples with the metrics contained for each plan in the examples below:
+There are a few predefined plans available in Abacus. You can find the examples with the metrics contained for each plan below:
 
 * [object storage](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/metering/basic-object-storage.js)
    * storage space
