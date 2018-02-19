@@ -2,7 +2,7 @@ As mentioned in the [time window section](Time-Windows), the [Abacus pipeline](P
 
 The Slack window is configured through `SLACK` environment variable for renewer, accumulator, aggregator and reporting applications. The default value is 10 minutes.
 
-The [Abacus Integrator](Roles#abacus-integrator) can configure the exact value of the slack window. We recommend setting the value to 3 days (`SLACK=3d`).
+The [Abacus Integrator](Roles#abacus-integrator) can configure the exact value of the slack window. We recommend setting the value to 3 days (`SLACK=3D`).
 
 Please consider the following aspects when changing the `SLACK` value:
 * usage older than the slack window will be rejected
