@@ -119,10 +119,11 @@ The [Demo client](https://github.com/cloudfoundry-incubator/cf-abacus/blob/maste
 
 | Code       | Description |
 | ------------- |:-------------|
-|200  |         Report has been successfully obtained. The response body will contain a `JSON` object containing details of the report as mentioned in the Abacus documentation |
-404      |       Usage is not found |
-403     |        Insufficient scope error encountered when the `resource_id` value is invalid |
-500     |        Internal server error |
+|200  | Report has been successfully obtained. The response body will contain a `JSON` object containing details of the report as mentioned in the Abacus documentation |
+| 403 | Insufficient scope error encountered when the `resource_id` value is invalid |
+| 404 | Usage is not found |
+| 429 | Too many requests in parallel |
+| 500 | Internal server error |
 
 | [<< Submit Usage](Submit-Usage) | [Use Abacus Broker >>](Use-Abacus-Broker)|
  :--------------| ----------------: 
