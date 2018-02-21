@@ -116,7 +116,7 @@ In order to obtain an app-usage token you need to use:
 You can do that with GET request:
 
 ```bash
-curl --user <client id>:<client secret> -s <host> 
+curl --user <client id>:<client secret> -s "https://uaa.cf.<hostname>/oauth/token?grant_type=client_credentials&scope=abacus.usage.<resource id>.write%20abacus.usage.<resource id>.read"
 ```
 
 ## Token validation
