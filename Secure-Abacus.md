@@ -116,7 +116,7 @@ In order to obtain an app-usage token you need to use:
 You can do that with GET request:
 
 ```bash
-curl --user <client id>:<client secret> -s 
+curl --user <client id>:<client secret> -s <host> 
 ```
 
 ## Token validation
