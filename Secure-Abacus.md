@@ -97,7 +97,7 @@ Tokens are provided by requesting a UAA client (for example `abacus-<resource-id
 * scopes: `abacus.usage.<resource-id>.write,abacus.usage.<resource-id>.read`
 * authorities: `abacus.usage.<resource-id>.write,abacus.usage.<resource-id>.read`
 
-The `uaac` command, which can be used for testing, looks like this:
+If Abacus is configured to use CF UAA, the following `uaac` command can be used for testing::
 
 ```bash
 uaac client add abacus-<resource-id> --name abacus-<resource-id> --authorized_grant_types client_credentials --authorities abacus.usage.<resource-id>.write,abacus.usage.<resource-id>.read --scope abacus.usage.<resource-id>.write,abacus.usage.<resource-id>.read --secret <secret>
