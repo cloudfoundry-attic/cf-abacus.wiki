@@ -41,9 +41,7 @@ This technique allows you to reduce the bandwidth and the latency, compared to u
 
 Or you can POST to the `/batch` endpoint of collector (`https://abacus-usage-collector.<domain>/batch`) with an array of requests.
 
-<details>
-<summary>Sample batch request</summary>
-
+Sample batch request:
 ```json
 [{ 
    "uri": "/v1/metering/collected/usage",
@@ -52,8 +50,8 @@ Or you can POST to the `/batch` endpoint of collector (`https://abacus-usage-col
       "Content-Type": "application/json"
    },
    "body": { 
-     "start": 1516210236000,
-     "end": 1516210236000,
+     "start": 1519630101156,
+     "end": 1519630101156,
      "organization_id": "us-south:a3d7fe4d-3cb1-4cc3-a831-ffe98e20cf27",
      "space_id": "aaeae239-f3f8-483c-9dd0-de5d41c38b6a",
      "consumer_id": "app:bbeae239-f3f8-483c-9dd0-de6781c38bab",
@@ -83,32 +81,31 @@ Or you can POST to the `/batch` endpoint of collector (`https://abacus-usage-col
       "Content-Type": "application/json"
    },
    "body": { 
-      "org": "us-south:a3d7fe4d-3cb1-4cc3-a831-ffe98e20cf29",
-      "resource": "object-storage",
-      "plan": "basic/basic-object-storage/object-rating-plan/object-pricing-basic",
-      "timestamp": 1494279999999,
-      "usage": [ 
-         { 
-            "metric": "storage",
-            "day": 1,
-            "month": 1
-         },
-         { 
-            "metric": "thousand_light_api_calls",
-            "day": 3,
-            "month": 3
-         },
-         { 
-            "metric": "heavy_api_calls",
-            "day": 300,
-            "month": 300
-         }
-      ]
+     "start": 1519630101157,
+     "end": 1519630101157,
+     "organization_id": "us-south:a3d7fe4d-3cb1-4cc3-a831-ffe98e20cf27",
+     "space_id": "aaeae239-f3f8-483c-9dd0-de5d41c38b6a",
+     "consumer_id": "app:bbeae239-f3f8-483c-9dd0-de6781c38bab",
+     "resource_id": "object-storage",
+     "plan_id": "basic",
+     "resource_instance_id": "0b39fa70-a65f-4183-bae8-385633ca5c87",
+     "measured_usage": [
+       {
+         "measure": "storage",
+         "quantity": 1073741824
+       },
+       {
+         "measure": "light_api_calls",
+         "quantity": 1000
+       },
+       {
+         "measure": "heavy_api_calls",
+         "quantity": 100
+       }
+     ]
    }
 }]
 ```
-</details>
-
 
 The API is not transactional, meaning that some operations might succeed, others might fail and there is no rollback of the already processed data. Clients have to scan the result and decide which records to re-post.
 
