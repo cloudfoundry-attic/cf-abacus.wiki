@@ -51,7 +51,7 @@ The steps below describe the procedure for deploying the Abacus Broker.
    NODE_TLS_REJECT_UNAUTHORIZED: 0
    PROVISIONING: abacus-provisioning-plugin
    ```
-  [Deploying Custom Themes for Dashboard](https://github.com/cloudfoundry-incubator/cf-abacus-broker/wiki/Deploying-Custom-Themes-for-Dashboard) **(Optional)**
+  [Deploying Custom Themes for Dashboard](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Deploying-Custom-Themes-for-Dashboard) **(Optional)**
 
 
 5. Create a security group (_optional_)
