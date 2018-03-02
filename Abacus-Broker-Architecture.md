@@ -1,4 +1,4 @@
-![Architecture](images/architecture.png)
+![Architecture](broker/architecture.png)
 
 # Roles
 
