@@ -1,4 +1,4 @@
-![Architecture](broker/architecture.png)
+![Architecture](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/broker/architecture.png)
 
 # Roles
 
