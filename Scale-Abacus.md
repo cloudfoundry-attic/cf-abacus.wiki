@@ -103,7 +103,7 @@ This however means that:
 * you need alerting when your DB is getting full (70%)
 
 ## Deleting DBs
-Abacus Broker project provides [Housekeeper application](https://github.com/cloudfoundry-incubator/cf-abacus-broker/tree/master/lib/extensions/housekeeper) that deletes DBs older than certain months. By default it is configured to 3 months.
+Abacus Broker project provides [Housekeeper application](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/extensions/housekeeper) that deletes DBs older than certain months. By default it is configured to 3 months.
 
 You should consider any legal requirements for data retention when configuring the Housekeeper.
 
