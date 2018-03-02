@@ -32,7 +32,7 @@ The dashboard shows the metering plan for the resource provider application that
 
 #### 4. Submit Your Usage
 
-In order to submit a usage document, use the [insert method](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/api.md#method-insert), described in the API doc with the URL of the Usage Event Collector. You can see the structure of the data which is to be sent through a Usage Document here. See [Submitting Usage](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Submitting-Usage).
+In order to submit a usage document, use the [insert method](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/api.md#method-insert), described in the API doc with the URL of the Usage Event Collector. You can see the structure of the data which is to be sent through a Usage Document here. See [Submitting Usage](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Submit-Usage).
 
 #### 5. Develop your application/service to send usage data according to your metric
 
