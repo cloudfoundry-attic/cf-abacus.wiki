@@ -4,15 +4,15 @@ The steps below describe the procedure for deploying the Abacus Broker.
 
    ```bash
    cd ~/workspace
-   git clone https://github.com/cloudfoundry-incubator/cf-abacus-broker.git
-   cd cf-abacus-broker
+   git clone https://github.com/cloudfoundry-incubator/cf-abacus.git
+   cd cf-abacus
    git submodule update --init --recursive
    ```
 
 1. Build the project
 
    ```bash
-   cd abacus/
+   cd cf-abacus/demo/java-demo-client/
    npm run provision
    cd ..
    npm run provision
