@@ -52,7 +52,7 @@ Scales like a regular Web app, gated by the query performance on your db:
 # Profiles
 We scale Abacus via profiles. The profile contains information on how many applications/instances and db partitions to use for a certain application.
 
-Abacus supports several profiles defined in [`apps.rc` file] (https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/etc/apps.rc). You can use these profiles when starting, stopping, or deploying Abacus to Cloud Foundry.
+Abacus supports several profiles defined in [`apps.rc` file](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/etc/apps.rc). You can use these profiles when starting, stopping, or deploying Abacus to Cloud Foundry.
 
 For example, you can push an Abacus pipeline to Cloud Foundry capable of handling more load by using the profile `large`:
 ```
