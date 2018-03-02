@@ -42,7 +42,7 @@ Run the report script with:
    cd ~/workspace/cf-abacus/demo/scripts
    ./get-abacus-report <organization id>
    ```
-   The **RESOURCE_ID** should be the same that was used to [submit usage](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Submitting-Usage) except if using a [system token](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Security#authentication-and-authorization).
+   The **RESOURCE_ID** should be the same that was used to [submit usage](Submit-Usage) except if using a [system token](Authentication-and-Authorization).
  
    The organization id can be obtained using the CF CLI:
 
