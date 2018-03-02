@@ -65,7 +65,7 @@ _**Note:**_ The abacus wiki provides [sample plans](https://github.com/cloudfoun
 
 ## 3. Submit Your Usage
 
-See [Submitting Usage](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Submitting-Usage)
+See [Submitting Usage](Submit-Usage)
 
 ## 4. Develop application/service to send usage data
 
