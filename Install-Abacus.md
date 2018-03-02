@@ -207,7 +207,7 @@ Also we do a replay of our input DB to guarantee no data is stuck in our input D
 
 There are several UAA clients that Abacus needs to function correctly in secured mode. In case you use the application and service bridges, you need to create UAA clients to fetch usage events from Cloud Controller. All of these are created by our [Concourse pipeline](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/etc/concourse).
 
-Additionally each [Resource Provider](Roles#resource-provider) needs to authenticate via token. We automate this via [Abacus broker project](https://github.com/cloudfoundry-incubator/cf-abacus-broker).
+Additionally each [Resource Provider](Roles#resource-provider) needs to authenticate via token. We automate this via [Abacus broker](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/cf/broker).
 
 All UAA client IDs and secrets can be changed, but they should contain the right scopes that Abacus uses for authentication/authorization of Resource Providers.
 
