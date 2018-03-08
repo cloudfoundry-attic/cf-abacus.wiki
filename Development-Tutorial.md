@@ -14,7 +14,7 @@ In order to create the service you need to run the following commands:
 * `cf marketplace`  
 
 * `cf create-service metering standard <myservice>`, where `<myservice>` is the name of your service. <br/>
-ℹ️  You could also provide your metering plan configuration via the `-c` option of `cf create-service` command as described under [Using-the-Project](https://github.com/cloudfoundry-incubator/cf-abacus-broker/wiki/Using-the-Project#manage).
+ℹ️  You could also provide your metering plan configuration via the `-c` option of `cf create-service` command as described under [Using-the-Project](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Use-Abacus-Broker#plan-configuration).
 
 #### 2. Bind the Service to Your Application
 
@@ -43,7 +43,7 @@ _**Note:**_ The abacus wiki provides [sample plans](https://github.com/cloudfoun
 
 II. Using the CF CLI
 
-To update your metering plan using the cf CLI use the `cf update-service` command as described under [Using-the-Project](https://github.com/cloudfoundry-incubator/cf-abacus-broker/wiki/Using-the-Project#manage).
+To update your metering plan using the cf CLI use the `cf update-service` command as described under [Using-the-Project](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Use-Abacus-Broker#plan-configuration).
 
 #### 4. Submit Your Usage
 
