@@ -6,7 +6,7 @@ Available videos:
 
 Example applications:
    * [Java](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/java-demo-client/README.md) project on how to send usage data to Abacus and how to get report back.
-   * [Node.js](https://github.com/cloudfoundry-incubator/cf-abacus-broker/blob/master/test/broker/src/test/app-utils/test-app/app.js) example application that can re-send metering data
+   * [Node.js](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/test/broker/src/test/apps/test-app/app.js) example application that can re-send metering data
 
 # Step-by-step
 
