@@ -13,8 +13,8 @@ cf create-service metering standard abacus
 
 ### 2. Deploy and bind the demo application
 ```bash
-git clone https://github.com/cloudfoundry-incubator/cf-abacus-broker.git
-cd cf-abacus-broker/test/broker/src/test/app-utils/test-app
+git clone git clone https://github.com/cloudfoundry-incubator/cf-abacus.git
+cd cf-abacus/test/broker/src/test/apps/test-app/
 cf push --no-start --random-route
 cf bind-service abacus-broker-test-app abacus
 cf start abacus-broker-test-app
