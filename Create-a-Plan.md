@@ -82,6 +82,8 @@ Abacus does not support `average` out of the box, but this is easily implemented
     accumulate: (a, c, start, end, from, to, twCell) => a ? 
         { sum: a.sum + c, count: a.count + 1, avg: (a.sum + c) / (a.count + 1) } : 
         { sum: c, count: 1, avg: c }
+    aggregate: (a, previous, current) => a ? a : current,
+    summarize: (t, qty) => new BigNumber(qty.sum).div(qty.count).toNumber()
   }]
 }
 ```
