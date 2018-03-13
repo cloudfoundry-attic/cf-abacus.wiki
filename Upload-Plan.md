@@ -107,7 +107,4 @@ The [default plan schema](https://github.com/cloudfoundry-incubator/cf-abacus/bl
  :--------------| ----------------: 
 
 ## Related Links:
-* [Measures](Measures)
-* [Metrics](Metrics)
-* [Metric Types](Metric-Types)
-* [Functions](Functions)
+* [Sample plans](Sample-Plans)
