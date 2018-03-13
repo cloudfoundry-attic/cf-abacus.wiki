@@ -15,7 +15,6 @@
   * [Upload Plan](Upload-Plan) 
   * [Submit Usage](Submit-Usage) 
   * [Generate Usage Reports](Usage-Reports)
-* [Use Abacus Broker](Use-Abacus-Broker)
 * [Deal With Network Issues](Deal-With-Network-Issues)
 * [Best Practices](Best-Practices)
 
