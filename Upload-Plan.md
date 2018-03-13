@@ -1,5 +1,3 @@
-# Quick start
-
 Available videos:
    * A [demo video](https://www.youtube.com/watch?v=H8xAboBY6yg) showing how to update your metering plan in the dashboard.
    * A [demo video](https://www.youtube.com/watch?v=YxnE6ucYQus) showing how to create and update your metering service instance plan definition via the command line.
@@ -8,7 +6,7 @@ Example applications:
    * [Java](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/java-demo-client/README.md) project on how to send usage data to Abacus and how to get report back.
    * [Node.js](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/test/broker/src/test/apps/test-app/app.js) example application that can re-send metering data
 
-# Step-by-step
+# To upload a plan
 
 ## 1. Create and Bind Service Instance
 
@@ -104,3 +102,12 @@ The [default plan schema](https://github.com/cloudfoundry-incubator/cf-abacus/bl
    ]
  }
 ```
+
+| [<< Create a Plan](Create-a-Plan) | [Submit Usage >>](Submit-Usage)|
+ :--------------| ----------------: 
+
+## Related Links:
+* [Measures](Measures)
+* [Metrics](Metrics)
+* [Metric Types](Metric-Types)
+* [Functions](Functions)
