@@ -63,20 +63,6 @@ The dashboard shows the metering plan for the resource provider application that
 
 _**Note:**_ The abacus wiki provides [sample plans](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Sample-Plans). If you decide to use them keep in mind that you don't need to convert the plan `toString()` as this is done implicitly by the dashboard for you.
 
-## 3. Submit Your Usage
-
-See [Submitting Usage](Submit-Usage)
-
-## 4. Develop application/service to send usage data
-
-Examples:
-   * [Java](https://github.com/cloudfoundry-incubator/cf-abacus-broker/blob/master/demo/java-demo-client/README.md) project on how to send usage data to Abacus and how to get report back.
-   * [Node.js](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/test/broker/src/test/apps/test-app/app.js) example application that can re-send metering data
-
-## 5. Get your Usage summary report
-
-You can get your usage summary report by using a GET method and the same credentials, used for sending metering data. See [Usage Reports](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Usage-Reports).
-
 # Automation
 
 Metering plan configuration can be provided inline command line, or in a file on your local file system. Only one metering plan is supported.
