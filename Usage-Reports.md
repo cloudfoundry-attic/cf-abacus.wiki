@@ -125,5 +125,5 @@ The [Demo client](https://github.com/cloudfoundry-incubator/cf-abacus/blob/maste
 | 429 | Too many requests in parallel |
 | 500 | Internal server error |
 
-| [<< Submit Usage](Submit-Usage) | [Use Abacus Broker >>](Use-Abacus-Broker)|
+| [<< Submit Usage](Submit-Usage) | [Deal With Network Issues >>](Deal-With-Network-Issues)|
  :--------------| ----------------: 
