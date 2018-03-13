@@ -12,6 +12,7 @@
 * [Demo: Under the Hood](Under-the-Hood) 
 * [Create a Resource Provider](Create-a-Resource-Provider)   
   * [Create a Plan](Create-a-Plan) 
+  * [Upload Plan](Upload-Plan) 
   * [Submit Usage](Submit-Usage) 
   * [Generate Usage Reports](Usage-Reports)
 * [Use Abacus Broker](Use-Abacus-Broker)
