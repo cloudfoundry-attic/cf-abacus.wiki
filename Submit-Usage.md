@@ -72,7 +72,7 @@ npm run demo
 | 500 | Server Error |
 
 
-| [<< Create a Plan](Create-a-Plan) | [Generate Usage Reports >>](Usage-Reports)|
+| [<< Upload Plan](Upload-Plan) | [Generate Usage Reports >>](Usage-Reports)|
  :--------------| ----------------: 
 
 ## Related Links:
