@@ -4,6 +4,7 @@
 |[**Under the Hood**](Under-the-Hood)|Understand the Quick Start flow.|
 |[**Create a Resource Provider:**](Create-a-Resource-Provider)|Create a plan and build Resource Provider application/service.|
 |<ul><li>[**Create a Plan**](Create-a-Plan)</li></ul>|Understand the types of plans and functions and how to create your customized ones.|
+|<ul><li>[**Upload Plan**](Upload-Plan)</li></ul>|Upload your plan to Abacus, using Dashboard or CF CLI.|
 |<ul><li>[**Submit Usage**](Submit-Usage)</li></ul>|Submit a usage document and understand the possible payload and response codes. |
 |<ul><li>[**Generate Usage Reports**](Usage-Reports)</li></ul>| Understand the types of reports and how to generate them.|
 |[**Use Abacus Broker**](Use-Abacus-Broker)|Manage a service and use the Abacus Service dashboard. |
