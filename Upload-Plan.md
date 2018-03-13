@@ -6,9 +6,7 @@ Example applications:
    * [Java](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/java-demo-client/README.md) project on how to send usage data to Abacus and how to get report back.
    * [Node.js](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/test/broker/src/test/apps/test-app/app.js) example application that can re-send metering data
 
-# Upload a plan
-
-## 1. Create and Bind Service Instance
+## Create and Bind Service Instance
 
 Run the following commands:
 
@@ -26,7 +24,7 @@ cf bind-service <myapp> <metering-service>
 cf restart <myapp>
 ```
 
-## 2. Edit your metering plans
+## Edit your metering plans
 
 ### Using CF CLI
 Execute `cf update-service <myservice> -c <metering plan configuration>` <sup>[1](#plan-configuration)</sup>
@@ -61,7 +59,7 @@ The dashboard shows the metering plan for the resource provider application that
 
 _**Note:**_ The abacus wiki provides [sample plans](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Sample-Plans). If you decide to use them keep in mind that you don't need to convert the plan `toString()` as this is done implicitly by the dashboard for you.
 
-# Automation
+## Automation
 
 Metering plan configuration can be provided inline command line, or in a file on your local file system. Only one metering plan is supported.
 
@@ -107,4 +105,5 @@ The [default plan schema](https://github.com/cloudfoundry-incubator/cf-abacus/bl
  :--------------| ----------------: 
 
 ## Related Links:
+* [Create a Plan](Create-a-Plan)
 * [Sample plans](Sample-Plans)
