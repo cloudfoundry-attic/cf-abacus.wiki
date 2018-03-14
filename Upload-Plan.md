@@ -1,4 +1,4 @@
-Available videos:
+To learn how to upload and update your metering plan, watch the available videos:
    * A [demo video](https://www.youtube.com/watch?v=H8xAboBY6yg) showing how to update your metering plan in the dashboard.
    * A [demo video](https://www.youtube.com/watch?v=YxnE6ucYQus) showing how to create and update your metering service instance plan definition via the command line.
 
@@ -29,9 +29,9 @@ cf restart <myapp>
 ### Using CF CLI
 Execute `cf update-service <myservice> -c <metering plan configuration>` <sup>[1](#plan-configuration)</sup>
 
-### Abacus Broker Dashboard
+### Using Abacus Broker Dashboard
 
-🚨 To use the service dashboard first bind an application to your Abacus service instance. 🚨 
+🚨 To use the service dashboard, first bind an application to your Abacus service instance. 🚨 
 
 Get the dashboard URL:
 ```bash
@@ -49,13 +49,13 @@ documentation:
 dashboard:       <url>
 ```
 
-Log on using the dashboard url above.
+Log on using the dashboard URL above.
 
 The dashboard shows the metering plan for the resource provider application that is bound to the service instance. The metering plan has a sample Measure and a sample Metric. It allows you to:
-* (Navigate to metering plan) maintain the Measures and Metrics of the metering plan
-* (Measures tab) add/edit/delete the Measures for the metering plan
-* (Metrics tab) add/edit/delete the Metrics for the metering plan
-* (Navigate to a metric) maintain the details of the metric and its relevant functions - _meter_, _accumulate_, _aggregate_, and _summarize_.
+* Navigate to metering plan - maintain the Measures and Metrics of the metering plan
+* Measures tab - add/edit/delete the Measures for the metering plan
+* Metrics tab - add/edit/delete the Metrics for the metering plan
+* Navigate to a metric - maintain the details of the metric and its relevant functions - _meter_, _accumulate_, _aggregate_, and _summarize_.
 
 _**Note:**_ The abacus wiki provides [sample plans](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Sample-Plans). If you decide to use them keep in mind that you don't need to convert the plan `toString()` as this is done implicitly by the dashboard for you.
 
