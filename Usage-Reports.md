@@ -1,6 +1,6 @@
 By using `get` methods a Report Consumer can obtain the following:
 
-* [Usage Summary Report](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/api.md#usage-summary-report) - this report provides a summary of aggregated cloud resource consumption, specific to an organization at a specific time period. On [secured Abacus](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Secure-Abacus) the scope of the OAuth token determines the response. If a system token is used an aggregated report containing all consumed resources for the specified organization will be returned. When resource token is used than the report will contain only the resource that is part from the token scope.
+* [Usage Summary Report](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/api.md#usage-summary-report) - this report provides a summary of aggregated cloud resource consumption, specific to an organization at a specific time period. On [secured Abacus](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Secure-Abacus) the scope of the OAuth token determines the response. If a system token is used, an aggregated report containing all consumed resources for the specified organization will be returned. When resource token is used than the report will contain only the resource that is part from the token scope.
 * [Resource Instance Report](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/api.md#resource-instance-usage-summary-report) - this report provides a summary of aggregated cloud resource usage incurred by a specific resource instance within an organization and specific plans at a particular time.
 * [Aggregated Usage Report](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/api.md#graphql-usage-query) - this report provides a summary of cloud resource usage. This information can be queried by using GraphQL query language.
 
@@ -10,7 +10,7 @@ All reports are requested from the _Reporting_ micro-service, with a URL in the 
 
 [GraphQL](https://github.com/facebook/graphql) is a query language used by Abacus to allow users to navigate and query the graph of aggregated usage.
 
-There are [several examples](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/api.md#graphql-usage-query) in the Abacus [API doc](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/api.md) on how to use GraphQL. [GraphiQL IDE](https://github.com/graphql/graphiql) can help when designing new queries.
+There are [several examples](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/api.md#graphql-usage-query) in the Abacus [API documentation](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/api.md) on how to use GraphQL. [GraphiQL IDE](https://github.com/graphql/graphiql) can help when designing new queries.
 
 ## Examples
 
@@ -104,7 +104,7 @@ Run the report script with:
 <details>
 <summary><b>Demo client</b></summary>
 
-The [Demo client](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/client/src/test/test.js) simulates a Service Provider and a Usage Consumer. Submits usage and verifies the submission by retrieving a usage report. Works with a secured Abacus.
+The [Demo client](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/client/src/test/test.js) simulates a Service Provider and a Usage Consumer. it submits usage and verifies the submission by retrieving a usage report. The client works with a secured Abacus.
 
    To run the demo client:
 
@@ -119,7 +119,7 @@ The [Demo client](https://github.com/cloudfoundry-incubator/cf-abacus/blob/maste
 
 | Code       | Description |
 | ------------- |:-------------|
-|200  | Report has been successfully obtained. The response body will contain a `JSON` object containing details of the report as mentioned in the Abacus documentation |
+|200  | Report has been successfully obtained. The response body will be a `JSON` object containing details of the report as mentioned in the Abacus documentation |
 | 403 | Insufficient scope error encountered when the `resource_id` value is invalid |
 | 404 | Usage is not found |
 | 429 | Too many requests in parallel |
