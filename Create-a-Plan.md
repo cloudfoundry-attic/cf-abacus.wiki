@@ -4,27 +4,27 @@ Based on what the plan is responsible for, there are three plan categories: _met
 
 ## Metering Plan
 
-The metering plan defines the metering part of the calculations that Abacus will execute. `meter`, `accumulate`, and `aggregate` [functions](Functions) can be used with a metering plan. For example, consider the [object storage](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/metering/basic-object-storage.js) metering plan.
+The metering plan defines the metering part of the calculations that Abacus will execute. `meter`, `accumulate`, and `aggregate` [functions](Functions) can be used with a metering plan. For example, consider the [object storage](files/metering/basic-object-storage.json) metering plan.
 
 ## Rating Plan
 
-The rating plan defines the rating calculations. The `charge` and `rate` [functions](Functions) can be used with a metering plan. For example, see [object storage](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/rating/object-rating-plan.js) rating plan.
+The rating plan defines the rating calculations. The `charge` and `rate` [functions](Functions) can be used with a metering plan. For example, see [object storage](files/rating/object-rating-plan.json) rating plan.
 
 ## Pricing Plan
 
-The pricing plan defines the pricing on per-measure basis. For example, check the [object storage](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/pricing/object-pricing-standard.js) pricing plan.
+The pricing plan defines the pricing on per-measure basis. For example, check the [object storage](files/pricing/object-pricing-standard.json) pricing plan.
 
 # Sample Plans
 
 There are a few predefined plans available in Abacus. You can find the examples with the metrics contained for each plan below:
 
-* [object storage](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/metering/basic-object-storage.js)
+* [object storage](files/metering/basic-object-storage.json)
    * storage space
    * number of API calls
-* [basic analytics](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/metering/basic-analytics.js)
+* [basic analytics](files/metering/basic-analytics.json)
    * average number of instances
    * number of API calls
-* [linux container](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/metering/basic-linux-container.js)
+* [linux container](files/metering/basic-linux-container.json)
    * memory usage [GB/h]
 
 _**Note:**_ The basic analytics metrics use deprecated formulas and you can use them as a reference on how to migrate from the formulas to the new functions format.
