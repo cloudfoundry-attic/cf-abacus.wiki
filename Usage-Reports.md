@@ -104,7 +104,7 @@ Run the report script with:
 <details>
 <summary><b>Demo client</b></summary>
 
-The [Demo client](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/client/src/test/test.js) simulates a Service Provider and a Usage Consumer. it submits usage and verifies the submission by retrieving a usage report. The client works with a secured Abacus.
+The [Demo client](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/demo/client/src/test/test.js) simulates a Service Provider and a Usage Consumer. It submits usage and verifies the submission by retrieving a usage report. The client works with a secured Abacus.
 
    To run the demo client:
 
