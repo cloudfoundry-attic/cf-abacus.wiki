@@ -84,7 +84,8 @@ Abacus does not support `average` out of the box, but this is easily implemented
       "summarize": "(t, qty) => new BigNumber(qty.sum).div(qty.count).toNumber()"
     }
   ]
-}```
+}
+```
 
 ## Count of several metrics
 
