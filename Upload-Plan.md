@@ -57,7 +57,7 @@ The dashboard shows the metering plan for the resource provider application that
 * Metrics tab - add/edit/delete the Metrics for the metering plan
 * Navigate to a metric - maintain the details of the metric and its relevant functions - _meter_, _accumulate_, _aggregate_, and _summarize_.
 
-_**Note:**_ The abacus wiki provides [sample plans](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Sample-Plans). If you decide to use them keep in mind that you don't need to convert the plan `toString()` as this is done implicitly by the dashboard for you.
+_**Note:**_ The abacus wiki provides [sample plans](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Sample-Plans). 
 
 ## Automation
 
