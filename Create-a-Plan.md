@@ -64,24 +64,26 @@ Abacus does not support `average` out of the box, but this is easily implemented
 
 ### Average sum plan
 
-```javascript
-{ 
-  plan_id: 'average_value', 
-  measures: [{ 
-    name: 'store', 
-    unit: 'BYTE' 
-  }], 
-  metrics: [{ 
-    name: 'store', 
-    unit: 'GIGABYTE', 
-    type: 'discrete', 
-    meter: (m) => new BigNumber(m.warm_store).div(1073741824).toNumber(),
-    accumulate: (a, c, start, end, from, to, twCell) => a ? 
-        { sum: a.sum + c, count: a.count + 1, avg: (a.sum + c) / (a.count + 1) } : 
-        { sum: c, count: 1, avg: c }
-    aggregate: (a, previous, current) => a ? a : current,
-    summarize: (t, qty) => new BigNumber(qty.sum).div(qty.count).toNumber()
-  }]
+```json
+{
+  "plan_id": "average_value",
+  "measures": [
+    {
+      "name": "store",
+      "unit": "BYTE"
+    }
+  ],
+  "metrics": [
+    {
+      "name": "store",
+      "unit": "GIGABYTE",
+      "type": "discrete",
+      "meter": "(m) => new BigNumber(m.store).div(1073741824).toNumber()",
+      "accumulate": "(a, c) => a ? { sum: a.sum + c, count: a.count + 1 } : { sum: c, count: 1 }",
+      "aggregate": "(a, previous, current) => a ? a : current",
+      "summarize": "(t, qty) => new BigNumber(qty.sum).div(qty.count).toNumber()"
+    }
+  ]
 }
 ```
 
