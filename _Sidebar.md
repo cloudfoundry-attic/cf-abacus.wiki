@@ -14,7 +14,7 @@
   * [Create a Plan](Create-a-Plan) 
   * [Upload Plan](Upload-Plan) 
   * [Submit Usage](Submit-Usage) 
-  * [Generate Usage Reports](Usage-Reports)
+  * [Generate Usage Reports](Generate-Usage-Reports)
 * [Deal With Network Issues](Deal-With-Network-Issues)
 * [Best Practices](Best-Practices)
 
