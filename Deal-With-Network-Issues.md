@@ -141,7 +141,7 @@ const request = require('abacus-request');
 const reliableRequest = throttle(retry(breaker(batch(request))));
 ````
 
-| [<< Generate Usage Reports](Usage-Reports) | [Best Practices >>](Best-Practices)|
+| [<< Generate Usage Reports](Generate-Usage-Reports) | [Best Practices >>](Best-Practices)|
  :--------------| ----------------: 
 
 ## Related links:
