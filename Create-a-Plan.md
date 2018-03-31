@@ -86,7 +86,7 @@ Abacus does not support `average` out of the box, but this is easily implemented
   ]
 }
 ```
-:rotating_light: Note that this plan bypasses the aggregation. The resource it meters does not need aggregation and if used by several applications in different spaces for example we'll not take this into account. Usually this is the case for DB or storage solutions.
+:rotating_light: Note that this plan bypasses the aggregation. If the resource is used by applications in different spaces we'll not take this into account. Usually this is the case for DB or storage solutions.
 
 ## Count of several metrics
 
