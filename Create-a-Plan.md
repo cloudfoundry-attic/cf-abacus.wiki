@@ -80,11 +80,13 @@ Abacus does not support `average` out of the box, but this is easily implemented
       "type": "discrete",
       "meter": "(m) => new BigNumber(m.store).div(1073741824).toNumber()",
       "accumulate": "(a, current) => a ? { sum: a.sum + current, count: a.count + 1 } : { sum: current, count: 1 }",
+      "aggregate": "(a, previous, current) => current",
       "summarize": "(t, qty) => new BigNumber(qty.sum).div(qty.count).toNumber()"
     }
   ]
 }
 ```
+:rotating_light: Note that this plan bypasses the aggregation. The resource it meters does not need aggregation and if used by several applications in different spaces for example we'll not take this into account. Usually this is the case for DB or storage solutions.
 
 ## Count of several metrics
 
