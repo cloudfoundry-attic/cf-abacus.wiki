@@ -1,6 +1,6 @@
 Submitting usage documents or getting usage reports involves network operations. As with every network, failure is inevitable and the [Resource Provider](Roles#resource-provider) needs to take care of all network issues.
 
-In this section, you can find several ways to deal with an unreliable network (circuit breaker, retry) and bandwidth, and latency problems (batching, throttling).
+In this section, you can find several ways to deal with an unreliable network (circuit breaker, retry) and bandwidth, and latency problems (throttling).
 
 * [Retrying requests](#retrying-requests)  
 * [Circuit breakers](#circuit-breakers)  
@@ -34,7 +34,7 @@ Abacus itself provides hystrix compatible streams for all its micro-services bui
 
 ## Throttling Requests
 
-Even with batching, the number of requests is not limited and it can grow beyond the capabilities of the physical machine. This, in turn, results in network failures or VM/engine errors and crashes, depending on the used stack.
+The number of requests is not limited and it can grow beyond the capabilities of the physical machine. This, in turn, results in network failures or VM/engine errors and crashes, depending on the used stack.
 
 You can use connection pools, that is a dedicated client (that basically does the pooling).
 
