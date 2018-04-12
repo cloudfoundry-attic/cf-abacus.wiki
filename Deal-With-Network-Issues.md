@@ -43,13 +43,12 @@ You can use connection pools, that is a dedicated client (that basically does th
 Abacus modules can be chained. For example, in order to get a request that is throttled, retries, has breaker and batches, simply use:
 
 ```javascript
-const batch = require('abacus-batch');
 const retry = require('abacus-retry');
 const breaker = require('abacus-breaker');
 const throttle = require('abacus-throttle');
 const request = require('abacus-request');
 
-const reliableRequest = throttle(retry(breaker(batch(request))));
+const reliableRequest = throttle(retry(breaker(request)));
 ````
 
 | [<< Generate Usage Reports](Generate-Usage-Reports) | [Best Practices >>](Best-Practices)|
