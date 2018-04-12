@@ -40,7 +40,7 @@ You can use connection pools, that is a dedicated client (that basically does th
 
 ## Chaining Modules
 
-Abacus modules can be chained. For example, in order to get a request that is throttled, retries, has breaker and batches, simply use:
+Abacus modules can be chained. For example, in order to get a request that is throttled, retries and has breaker, simply use:
 
 ```javascript
 const retry = require('abacus-retry');
