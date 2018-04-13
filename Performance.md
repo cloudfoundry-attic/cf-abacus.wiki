@@ -5,6 +5,8 @@ This page contains a summary of the Abacus scalability testing performed and the
 
 # Test landscape
 
+Abacus deployed on SAP Cloud Platform with MongoDB backend.
+
 # Functional correctness
 
 1. Setup current landscape 
