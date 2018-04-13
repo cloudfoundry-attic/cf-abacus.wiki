@@ -74,8 +74,6 @@ MongoDB is not loaded:
 * write locks average wait time 370 ms
 * read locks average wait time 171 ms
 
-## eu10
-
 We normally see around 3x450 req/minute = 1250 req/min. This makes around 22.5 req/sec
 
 The theoretical maximum is now 3 x 300 = 900 req/sec, however one request takes 11 seconds to be processed, so this reduces the throughput to 81 req/sec
