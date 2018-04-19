@@ -4,6 +4,6 @@ Abacus provides a REST API allowing cloud service providers to submit usage data
 
 For more information about the service, how to enable it and use it, select your [_role_](Roles):
 
-* [**Resource Provider**](Resource-Provider-Tutorial)
-* [**Abacus Integrator**](Abacus-Integrator-Tutorial)
+[![alt text](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/Resource_provider.png "Resource Provider")](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Resource-Provider-Tutorial)
+[![alt text](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/doc/Abacus_integrator.png "Abacus Integrator")](https://github.com/cloudfoundry-incubator/cf-abacus/wiki/Abacus-Integrator-Tutorial)
 
