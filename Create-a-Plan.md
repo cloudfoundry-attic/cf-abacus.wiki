@@ -47,7 +47,7 @@ const aggregate = (a, prev, curr, aggTwCell, accTwCell) =>
 const summarize = (t, qty) => qty ? qty : 0;
 ```
 
-By default the `metric` function uses measure with the same name. The `accumulate` and `aggregate` functions do simple sum. `summarize` returns the sum.
+By default the `meter` function uses measure with the same name. The `accumulate` and `aggregate` functions do simple sum. `summarize` returns the sum.
 
 ## Rating
 
