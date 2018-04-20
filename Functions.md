@@ -82,7 +82,7 @@ The function is usually used to add up usage from:
 In most of the cases, the function is used to sum up the measures as shown in the example [object store](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/metering/basic-object-storage.js) metering plan:
 
 ```js
-((a, prev, curr, aggTwCell, accTwCell) => new BigNumber(a || 0).add(curr).sub(prev).toNumber()).toString()
+(a, prev, curr, aggTwCell, accTwCell) => new BigNumber(a || 0).add(curr).sub(prev).toNumber()
 ```
 
 ## rate
