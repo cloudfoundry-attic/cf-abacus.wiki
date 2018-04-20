@@ -132,7 +132,7 @@ The return value is the charge.
 The example [object store](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/rating/object-rating-plan.js) rating plan uses the cost as charge and does nothing.
 
 ```js
-((t, cost, from, to) => cost ? cost : 0).toString()
+(t, cost, from, to) => cost ? cost : 0
 ```
 
 ## Related Links:
