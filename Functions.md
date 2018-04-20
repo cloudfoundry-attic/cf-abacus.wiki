@@ -50,7 +50,7 @@ The return value consists of the new accumulated result. A typical use-case of t
 The function is often implemented as a maximum value over a given period of time. For example, the object store finds the maximum memory used by the storage, as shown below:
 
 ```js
-((a, qty, start, end, from, to, twCell) => end < from || end >= to ? null : Math.max(a, qty)).toString()
+(a, qty, start, end, from, to, twCell) => end < from || end >= to ? null : Math.max(a, qty)
 ```
 
 Another example could be an "average" function with the help of a compound object:
