@@ -15,8 +15,8 @@ These metrics are _stateless_. The usage records are submitted in a log-like man
         name: 'storage',
         unit: 'GIGABYTE',
         type: 'discrete',
-        meter: ((m) => new BigNumber(m.storage).div(1073741824).toNumber()).toString(),
-        aggregate: ((a, prev, curr, aggTwCell, accTwCell) => new BigNumber(a || 0).add(curr).toNumber()).toString()
+        meter: ((m) => new BigNumber(m.storage).div(1073741824).toNumber()),
+        aggregate: ((a, prev, curr, aggTwCell, accTwCell) => new BigNumber(a || 0).add(curr).toNumber())
 }
 ```
 
