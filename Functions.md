@@ -101,7 +101,7 @@ A typical _rate_ function will multiply the metered usage by a given price in or
 The example [object store](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/rating/object-rating-plan.js) rating plan uses simple multiplication to get the cost:
 
 ```js
-((price, qty) => new BigNumber(qty).mul(price || 0).toNumber()).toString()
+(price, qty) => new BigNumber(qty).mul(price || 0).toNumber()
 ```
 ## summarize
 
