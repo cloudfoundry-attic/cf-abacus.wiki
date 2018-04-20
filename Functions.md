@@ -29,7 +29,7 @@ The return value consists of the metered measure.
 In Abacus example [object store](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/plugins/provisioning/src/plans/metering/basic-object-storage.js) metering plan, a thousands of light API calls are metered, so the meter function will map the measure `x` to `x / 1000`:
 
 ```js
-((m) => new BigNumber(m.light_api_calls).div(1000).toNumber()).toString()
+(m) => new BigNumber(m.light_api_calls).div(1000).toNumber()
 ```
 
 ## accumulate
