@@ -14,7 +14,7 @@ There are [several examples](https://github.com/cloudfoundry-incubator/cf-abacus
 
 ## Examples
 
-Abacus provides several examples on how to submit usage:
+Abacus provides several examples on how to obtain usage report:
 
 <details>
 <summary><b>Usage report</b></summary>
