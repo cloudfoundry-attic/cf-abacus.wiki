@@ -2,7 +2,7 @@
 - Your Cloud Foundry Platform has Abacus and [Abacus Broker](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/cf/broker) installed
 - You have downloaded and installed [Cloud Foundry Command Line Interface](https://docs.cloudfoundry.org/cf-cli/install-go-cli.html)
 - You have downloaded and installed [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
-- You have a Cloud Foundry global account
+- You have a SAP global account with enabled SpaceDeveloper role for your Cloud Foundry space.
 - You have logged on to the Cloud Foundry instance using the [Command Line Interface](https://docs.cloudfoundry.org/cf-cli/getting-started.html#login)
 
 ## Procedure:
