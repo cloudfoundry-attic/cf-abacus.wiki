@@ -75,6 +75,10 @@ The [Reporting settings](https://github.com/cloudfoundry-incubator/cf-abacus/blo
 
 You can modify the profiles or add additional ones to comply with the needs of your own installation.
 
+# Performance measurements
+
+We conducted several experiments to determine the optimal values for the profiles. The results can be found on the [Performance page](Performance).
+
 # DB
 
 ## Types of databases
