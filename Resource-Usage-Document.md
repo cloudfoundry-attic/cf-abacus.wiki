@@ -52,10 +52,6 @@ The body of the insert/POST request looks like this:
 
    Organization GUID can be uniquely identified by using the [space GUID](http://apidocs.cloudfoundry.org/253/spaces/retrieve_a_particular_space.html). That's why this field contains [UAA Identity zone](https://docs.cloudfoundry.org/api/uaa/#identity-zones) ID and **not** organization guid. 
    
-   Identity zones are created by the Onboarding service, together with customer's organization. Organizations, created internally do not have an associated identity zone. To add an identity zone follow the processes described here: 
-   * https://jam4.sapjam.com/groups/ApFhQ0NCGAzAtXQWsdqB3B/overview_page/p8JIXj2pstIcY7TegLyOp8
-   * https://wiki.wdf.sap.corp/wiki/display/xs2/Tenant+Onboarding
-
 * **space_id**
 
    Space GUID of the consuming application. Service Brokers receive the consumer's space GUID when a service instance is created. Applications read their own space GUID from `VCAP_APPLICATION`
