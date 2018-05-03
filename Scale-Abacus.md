@@ -1,4 +1,4 @@
-We recommend 2 of each Abacus applications as a minimum for high availability if instances crash or if you need to restart them individually.
+We recommend at least two of each Abacus applications for high availability if instances crash or if you need to restart them individually.
 
 # Applications
 
