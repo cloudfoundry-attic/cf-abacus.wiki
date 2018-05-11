@@ -40,7 +40,7 @@ Run the report script with:
    export RESOURCE_ID=<usage resource id> # not required if system client is used
    
    cd ~/workspace/cf-abacus/demo/scripts
-   ./get-abacus-report <organization id>
+   ./abacus-get-report.sh <organization id>
    ```
    The **RESOURCE_ID** should be the same that was used to [submit usage](Submit-Usage) except if using a [system token](Authentication-and-Authorization).
  
