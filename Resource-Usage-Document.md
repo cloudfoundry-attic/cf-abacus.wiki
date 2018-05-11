@@ -74,12 +74,12 @@ The body of the insert/POST request looks like this:
 
    Resources can have instances (DB tables/schemes, CPU core, etc.). Can be service instance ID or used to sub-structuring the usage data.
 
+   ⚠️ **Note:** Resource instance ID should be unique under across resources
+
 ### Measures
 * **measured_usage**
 
    Array of `measure` and `quantity` pairs
-
-   ⚠️ **Note:** Resource instance ID should be unique under across resources
 
 Usually all measures are mandatory since we consider the metrics to be built by all of the measures.
 
