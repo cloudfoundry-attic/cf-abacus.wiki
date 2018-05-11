@@ -60,7 +60,7 @@ The body of the insert/POST request looks like this:
 
    GUID of the application or entity (VM, DB, API) that consumes the resources. Service Brokers receive the consumer's app GUID (optional) and binding GUID when a service binding is created. Applications read their own app GUID from `VCAP_APPLICATION`
 
-(⚠️) *Note:* Consumer ID should be unique under across spaces
+   ⚠️ **Note:** Consumer ID should be unique under across spaces
 
 * **resource_id**
 
@@ -78,6 +78,8 @@ The body of the insert/POST request looks like this:
 * **measured_usage**
 
    Array of `measure` and `quantity` pairs
+
+   ⚠️ **Note:** Resource instance ID should be unique under across resources
 
 Usually all measures are mandatory since we consider the metrics to be built by all of the measures.
 
