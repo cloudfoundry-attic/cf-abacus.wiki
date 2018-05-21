@@ -178,3 +178,7 @@ Note the `resource_instances` references under `consumers`:
 ],
 ```
 The metadata inside can be used to call the resource instance report API.
+
+| [<< Generate Usage Reports](Generate Usage Reports) | [Deal With Network Issues >>](Deal-With-Network-Issues)|
+ :--------------| ----------------: 
+
