@@ -1,6 +1,6 @@
 After you have obtained a Usage Summary Report, it is time to learn how to process it.
 
-This is a sample of a Report:
+This is a sample of a Usage Report:
 ```
 {
   "organization_id": "d0b88119-c0c4-4e0c-a3f8-b32aeac83ec1",  
