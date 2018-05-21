@@ -15,7 +15,7 @@ This is a sample of a Usage Report:
 }
 ```
 
-Where the parameters have the following meanings:
+The parameters have the following meanings:
 
 * `start/end` - range of the report
 * `processed` - time at which it was requested
@@ -24,7 +24,7 @@ Where the parameters have the following meanings:
 * `resources` - resources breakdown
 * `spaces` - spaces breakdown
 
-`Resources` contains breakdown of all resources used in the organization and the plans for these resources. 
+`resources` contains breakdown of all resources used in the organization and the plans for these resources. 
 
 You can access a monthly usage for “memory_in_16_gb_blocks” by referring it as follows:
 1. From resources find resource with `resource_id = c118eae1-92ca-43f7-93a1-eaca74f898bf`
