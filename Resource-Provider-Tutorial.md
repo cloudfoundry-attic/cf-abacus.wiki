@@ -7,5 +7,6 @@
 |<ul><li>[**Upload Plan**](Upload-Plan)</li></ul>|Upload your plan to Abacus, using Dashboard or CF CLI.|
 |<ul><li>[**Submit Usage**](Submit-Usage)</li></ul>|Submit a usage document and understand the possible payload and response codes. |
 |<ul><li>[**Generate Usage Reports**](Generate-Usage-Reports)</li></ul>| Understand the types of reports and how to generate them.|
+|<ul><li>[**Process Usage Reports**](Generate-Usage-Reports)</li></ul>| Understand how to process a generated Usage Report.|
 |[**Deal With Network Issues**](Deal-With-Network-Issues)|Deal with an unreliable network, bandwidth, and latency problems.|
 |[**Best Practices**](Best-Practices)|Understand the established best practices and how to apply them.|
