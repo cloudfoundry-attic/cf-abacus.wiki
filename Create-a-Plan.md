@@ -81,7 +81,7 @@ Abacus does not support `average` out of the box, but this is easily implemented
       "meter": "(m) => new BigNumber(m.store).div(1073741824).toNumber()",
       "accumulate": "(a, current) => a ? { sum: a.sum + current, count: a.count + 1 } : { sum: current, count: 1 }",
       "aggregate": "(a, previous, current) => current",
-      "summarize": "(t, qty) => new BigNumber(qty.sum).div(qty.count).toNumber()"
+      "summarize": "(t, qty) => qty ? new BigNumber(qty.sum).div(qty.count).toNumber() : 0"
     }
   ]
 }
