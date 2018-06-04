@@ -67,7 +67,7 @@ The _aggregate_ function is responsible for aggregating usage in Cloud Foundry e
 The input arguments are as follows:
 
 * `a`: current aggregated result. It is undefined if there is no usage
-* `prev`: previous accumulated result
+* `prev`: previous accumulated result.
 * `curr`: current accumulated measure. It is undefined if the usage was rejected by _accumulate_
 * `aggTwCell`: aggregation time-window cell
 * `accTwCell`: accumulation time-window cell
