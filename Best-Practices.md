@@ -1,5 +1,5 @@
 ## Acknowledgement
-Ensure that you have received acknowledgement after sending your usage data. If you receive 409 "Out of slack" or 5XX response, you need to resend your usage.
+Ensure that you have received acknowledgement after sending your usage data. If you receive 429 "Too Many Requests" or 5XX response, you need to resend your usage.
 
 ## Buffer Billing-related Data
 Metering data related to billing is quite important. Therefore it's required to ensure that it is processed by Abacus. To do so, you need to receive acknowledgement from Abacus that the data is received and processed. 
