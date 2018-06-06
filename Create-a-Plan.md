@@ -138,6 +138,28 @@ Here we are summing several kinds of transactions (`charges`, `refunds`, `others
     }
   }]
 }
+
+## Calculate Max Value
+
+## Max value for metric
+{
+  "plan_id": "max_value",
+  "measures": [
+    {
+      "name": "agent_count",
+      "unit": "number"
+    }
+  ],
+  "metrics": [
+    {
+      "name": "users",
+      "unit": "users",
+      "type": "discrete",
+      "meter": "(m) => new BigNumber(m.agent_count).toNumber()",
+      "accumulate": "((a, qty, start, end, from, to, twCell) => end < from || end >= to ? null : Math.max(a, qty))"
+    }
+  ]
+}
 ```
 
 
