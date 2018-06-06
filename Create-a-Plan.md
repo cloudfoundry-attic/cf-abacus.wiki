@@ -138,10 +138,13 @@ Here we are summing several kinds of transactions (`charges`, `refunds`, `others
     }
   }]
 }
+```
+
 
 ## Calculate Max Value
 
 ## Max value for metric
+```javascript
 {
   "plan_id": "max_value",
   "measures": [
@@ -161,7 +164,6 @@ Here we are summing several kinds of transactions (`charges`, `refunds`, `others
   ]
 }
 ```
-
 
 | [<< Create a Resource Provider](Create-a-Resource-Provider) | [Upload Plan >>](Upload-Plan)|
  :--------------| ----------------: 
