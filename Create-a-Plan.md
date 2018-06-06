@@ -140,10 +140,11 @@ Here we are summing several kinds of transactions (`charges`, `refunds`, `others
 }
 ```
 
-## Calculate Max Value of all measures
+## Calculate Max Value of measure
 
+Calculate Max value of `agent_count` measure.
 
-## Max Value plan
+### Max Value plan
 ```javascript
 {
   "plan_id": "max_value",
