@@ -71,6 +71,12 @@ npm run demo
 | 500 | Server Error |
 | 503 | Server Overloaded. The server is overloaded by too many requests. Try again later. |
 
+### Location Header
+If the usage document is successfully submitted a Location header is returned in the response. 
+There are three possible responses when a get request with the location header is performed:
+* 404 not found: the usage document has not been processed yet;
+* 200 with body original usage document: the usage has been successfully processed and it will be included in the report
+* 200 with body original usage document and an error field: there is a problem with the plan and usage document will not be processed successfully even with retry
 
 | [<< Upload Plan](Upload-Plan) | [Generate Usage Reports >>](Generate-Usage-Reports)|
  :--------------| ----------------: 
