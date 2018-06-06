@@ -5,18 +5,9 @@ The steps below describe the procedure for deploying the Abacus Broker.
    ```bash
    cd ~/workspace
    git clone https://github.com/cloudfoundry-incubator/cf-abacus.git
-   cd cf-abacus
-   git submodule update --init --recursive
+   cd cf-abacus/lib/cf/broker
    ```
 
-1. Build the project
-
-   ```bash
-   cd cf-abacus/demo/java-demo-client/
-   npm run provision
-   cd ..
-   npm run provision
-   ```
 
 1. Change the broker's `manifest.yml` by changing the values below:
 
@@ -74,10 +65,10 @@ The steps below describe the procedure for deploying the Abacus Broker.
 
    ```js
    cf create-security-group cf-api-access groups.json
-   cf bind-security-group cf-api-access <abacus-ext-cf-broker-org> <abacus-ext-cf-broker-space>
+   cf bind-security-group cf-api-access <abacus-broker-org> <abacus-broker-space>
    ```
 
-   where `abacus-ext-cf-broker-org` and `abacus-ext-cf-broker-space` are the organization and space, where you are going to push the application.
+   where `abacus-broker-org` and `abacus-broker-space` are the organization and space, where you are going to push the application.
 
 1. Create UAA clients
 
@@ -97,21 +88,17 @@ The steps below describe the procedure for deploying the Abacus Broker.
 1. Run the following commands:
 
    ```js
-   export ADDITIONAL_PACK_DIR="abacus/lib"
-   export ABACUS_ROOT=`pwd`
-   cd lib/cf/broker
-   npm install
-   npm run cfpack
-   npm run cfpush
+   npm install --production
+   cf push
 
-   cf start abacus-ext-cf-broker
-   cf create-service-broker abacus-ext-cf-broker $BROKER_USER $BROKER_PASSWORD https://abacus-ext-cf-broker.<domain>
+   cf start abacus-broker
+   cf create-service-broker abacus-broker $BROKER_USER $BROKER_PASSWORD https://abacus-broker.<domain>
    cf enable-service-access metering
 
    cf start abacus-service-dashboard
    ```
 
-   where `$BROKER_USER` and `$BROKER_PASSWORD` are defined in the [manifest.yml](https://github.com/cloudfoundry-incubator/cf-abacus-broker/blob/mappings/lib/cf/broker/manifest.yml) and `<domain>` is the landscape apps domain.
+   where `$BROKER_USER` and `$BROKER_PASSWORD` are defined in the [manifest.yml](https://github.com/cloudfoundry-incubator/cf-abacus/blob/master/lib/cf/broker/manifest.yml) and `<domain>` is the landscape apps domain.
 
 | [<< Set up Concourse](Set-up-Concourse) | [Scale Abacus >>](Scale-Abacus)|
  :--------------| ----------------: 
