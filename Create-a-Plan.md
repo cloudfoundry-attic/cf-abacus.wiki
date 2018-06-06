@@ -139,6 +139,8 @@ Here we are summing several kinds of transactions (`charges`, `refunds`, `others
   }]
 }
 ```
+
+
 | [<< Create a Resource Provider](Create-a-Resource-Provider) | [Upload Plan >>](Upload-Plan)|
  :--------------| ----------------: 
 
