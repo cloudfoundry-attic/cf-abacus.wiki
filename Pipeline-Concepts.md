@@ -4,7 +4,7 @@ Resource providers are responsible for generating the usage events (documents) a
 
 [[/images/pipeline.png|Abacus pipeline]]
 
-* **Usage Event Collector** receives and stores usage events.
+* **Usage Event Collector** receives and forward usage events to the asynchronous pipeline.
 * **Meter** applies metering formulas.
 * **Accumulator** accumulates daily and monthly usage.
 * **Aggregator** aggregates by organization, space, service, and so on.
