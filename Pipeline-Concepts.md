@@ -4,7 +4,7 @@ Resource providers are responsible for generating the usage events (documents) a
 
 [[/images/pipeline.png|Abacus pipeline]]
 
-* **Usage Event Collector** receives and forward usage events to the asynchronous pipeline.
+* **Usage Event Collector** stores and forwards usage events to the asynchronous pipeline.
 * **Meter** applies metering formulas.
 * **Accumulator** accumulates daily and monthly usage.
 * **Aggregator** aggregates by organization, space, service, and so on.
@@ -12,9 +12,9 @@ Resource providers are responsible for generating the usage events (documents) a
 
 ## Related Links
 
-* [Functions](Functions)  
-* [Measures](Measures)  
-* [Metrics](Metrics)  
+* [Functions](Functions)
+* [Measures](Measures)
+* [Metrics](Metrics)
 * [Plans](Plans)
-* [Time Windows](Time-Windows)  
+* [Time Windows](Time-Windows)
 * [Slack Window](Slack-Window)
