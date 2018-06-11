@@ -58,11 +58,35 @@ const charge = (t, cost) => cost ? cost : 0;
 
 # Plan Snippets
 
+## Calculate Max Value of measure
+
+Calculate Max value of `agent_count` measure.
+
+### Max Value plan
+```javascript
+{
+  "plan_id": "max_value",
+  "measures": [
+    {
+      "name": "agent_count",
+      "unit": "number"
+    }
+  ],
+  "metrics": [
+    {
+      "name": "users",
+      "unit": "users",
+      "type": "discrete",
+      "meter": "(m) => new BigNumber(m.agent_count).toNumber()",
+      "accumulate": "((a, qty, start, end, from, to, twCell) => end < from || end >= to ? null : Math.max(a, qty))"
+    }
+  ]
+}
+```
+
 ## Calculate the average sum of all measures
 
 Abacus does not support `average` out of the box, but this is easily implemented by keeping the sum and the count of elements in compound object. This also increases the accuracy of the result.
-
-### Average sum plan
 
 ```json
 {
@@ -88,11 +112,11 @@ Abacus does not support `average` out of the box, but this is easily implemented
 ```
 :rotating_light: Note that this plan bypasses the aggregation. If the resource is used by applications in different spaces, we'll not take this into account. Usually this is the case for DB or storage solutions.
 
-## Count of several metrics
+## Multiple measures and metrics
+
+### Multiple measures in one metric
 
 Here we are summing several kinds of transactions (`charges`, `refunds`, `others`) into individual metrics. Then we have a global sum transactions that count the number of all operations. We want to keep a breakdown of the individual components, plus the total count of operations.
-
-### Sum of all transactions
 
 ```javascript
 {
@@ -140,27 +164,32 @@ Here we are summing several kinds of transactions (`charges`, `refunds`, `others
 }
 ```
 
-## Calculate Max Value of measure
+### Multiple metrics using one measure
 
-Calculate Max value of `agent_count` measure.
-
-### Max Value plan
 ```javascript
 {
-  "plan_id": "max_value",
+  "plan_id": "average_and_sum",
   "measures": [
     {
-      "name": "agent_count",
-      "unit": "number"
+      "name": "storage",
+      "unit": "GIGABYTE"
     }
   ],
   "metrics": [
     {
-      "name": "users",
-      "unit": "users",
-      "type": "discrete",
-      "meter": "(m) => new BigNumber(m.agent_count).toNumber()",
-      "accumulate": "((a, qty, start, end, from, to, twCell) => end < from || end >= to ? null : Math.max(a, qty))"
+       "meter" : "(m) => new BigNumber(m.storage).toNumber()",
+       "accumulate" : "(a, current) => a ? { sum: a.sum + current, count: a.count + 1 } : { sum: current, count: 1 }",
+       "aggregate" : "(a, previous, current) => current",
+       "summarize" : "(t, qty) => qty ? new BigNumber(qty.sum).div(qty.count).toNumber() : 0",
+       "type" : "discrete",
+       "name" : "average",
+       "unit" : "GIGABYTE"
+    },
+    {
+       "meter" : "(m) => new BigNumber(m.storage).toNumber()",
+       "type" : "discrete",
+       "name" : "sum",
+       "unit" : "GIGABYTE"
     }
   ]
 }
