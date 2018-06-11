@@ -58,11 +58,10 @@ const charge = (t, cost) => cost ? cost : 0;
 
 # Plan Snippets
 
-## Calculate Max Value of measure
+## Max Value
 
-Calculate Max value of `agent_count` measure.
+Calculates Max value of `agent_count` measure.
 
-### Max Value plan
 ```javascript
 {
   "plan_id": "max_value",
@@ -84,7 +83,7 @@ Calculate Max value of `agent_count` measure.
 }
 ```
 
-## Calculate the average sum of all measures
+## Average sum
 
 Abacus does not support `average` out of the box, but this is easily implemented by keeping the sum and the count of elements in compound object. This also increases the accuracy of the result.
 
