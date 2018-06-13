@@ -77,6 +77,7 @@ The body of the response might be JSON, and can include at least an `error` fiel
 {
   error: 'license'
 } 
+```
 
 ### Location Header
 If the usage document is successfully submitted, a Location header is returned in the response. 
