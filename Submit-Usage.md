@@ -72,7 +72,7 @@ npm run demo
 | 500 | Server Error |
 | 503 | Server Overloaded. The server is overloaded by too many requests. Try again later. |
 
-The body of the response might be JSON, and can include at least an `error` field:
+Some responses have JSON body that includes at least an `error` field:
 ```json
 {
   "error": "license"
