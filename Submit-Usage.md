@@ -68,8 +68,15 @@ npm run demo
 | 403 | Insufficient scope error, encountered when the `resource_id` value is invalid |
 | 404 | A value in one of the ID fields is invalid or is missing |
 | 429 | Too many requests sent by resource provider. Try again later |
+| 451 | Organization license type not supported |
 | 500 | Server Error |
 | 503 | Server Overloaded. The server is overloaded by too many requests. Try again later. |
+
+The body of the response might be JSON, and can include at least an `error` field:
+```json
+{
+  error: 'license'
+} 
 
 ### Location Header
 If the usage document is successfully submitted, a Location header is returned in the response. 
