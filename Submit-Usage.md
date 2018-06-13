@@ -75,7 +75,7 @@ npm run demo
 The body of the response might be JSON, and can include at least an `error` field:
 ```json
 {
-  error: 'license'
+  "error": "license"
 } 
 ```
 
