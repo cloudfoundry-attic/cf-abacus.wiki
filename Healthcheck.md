@@ -2,7 +2,43 @@
 Abacus [healtchecker](https://github.com/cloudfoundry-incubator/cf-abacus/tree/46f566634c8de801a760a0c0228ef5a6b7939de8/lib/extensions/healthchecker) is responsible for acquiring the current health of all Abacus applications.
 It is configurable by the following environment variables:
 
-They indicate which application will be monitored by the `/healthcheck` endpoint and which applications will be monitored by the `/healthcheck/internal` endpoint.
+| Environment vairable| Meaning |
+| ------------------- | ------- |
+| APPLICATION_GROUPS | Map of **all** applications and their number ofinstances |
+| INTERNAL_APPLICATIONS | List of applications which will be monitored by the `/healthcheck/internal` endpoint <br> All other applications wil be monitored by the `/healthcheck` endpoint |
+
+For example:
+```bash
+APPLICATION_GROUPS:
+{
+  "abacus-account-plugin": 1,
+  "abacus-broker": 1,
+  "abacus-service-dashboard": 1,
+  "abacus-housekeeper": 1,
+  "abacus-provisioning-plugin": 1,
+  "abacus-applications-bridge": 1,
+  "abacus-cf-renewer": 1,
+  "abacus-eureka-plugin": 1,
+  "abacus-usage-accumulator": 6,
+  "abacus-usage-aggregator": 6,
+  "abacus-usage-collector": 1,
+  "abacus-usage-meter": 1,
+  "abacus-usage-reporting": 3
+  ,"abacus-services-bridge": 1
+}
+
+INTERNAL_APPLICATIONS: [
+  "abacus-usage-meter",
+  "abacus-usage-accumulator",
+  "abacus-usage-aggregator",
+  "abacus-cf-renewer",
+  "abacus-housekeeper",
+  "abacus-eureka-plugin",
+  "abacus-services-bridge",
+  "abacus-applications-bridge"
+]
+
+```
 
 Both return a response, containing a json object with all of the the applications monitored and their status.
 
