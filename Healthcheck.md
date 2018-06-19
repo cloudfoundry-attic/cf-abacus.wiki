@@ -5,7 +5,7 @@ It is configurable by the following environment variables:
 | Environment vairable| Meaning |
 | ------------------- | ------- |
 | APPLICATION_GROUPS | Map of **all** applications and their number of instances |
-| INTERNAL_APPLICATIONS | List of applications which will be monitored by the `/healthcheck/internal` endpoint <br> All other applications wil be monitored by the `/healthcheck` endpoint |
+| INTERNAL_APPLICATIONS | List of applications which will be monitored by the `/healthcheck/internal` endpoint <br><br> All other applications wil be monitored by the `/healthcheck` endpoint |
 
 For example:
 ```bash
