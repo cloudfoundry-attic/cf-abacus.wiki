@@ -6,3 +6,4 @@
 |[**Scale Abacus**](Scale-Abacus)|Scale Abacus or different constituent micro-services.|
 |[**Secure Abacus**](Secure-Abacus)|Understand the security concept, the validation and configuration processes incorporated in Abacus.|
 |[**User-Specific Token**](User-Specific-Token)|Understand the authentication and authorization flows performed by Abacus. |
+|[**Healthcheck**](Healthcheck)|Understand how to check if Abacus is healthy|
