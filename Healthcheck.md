@@ -40,9 +40,9 @@ INTERNAL_APPLICATIONS: [
 
 ```
 
-Both return a response, containing a json object with all of the the applications monitored and their status.
+Both return a response, containing a json object with all of the applications monitored and their statuses.
 
-For example:
+Following is an exemplary response:
 ```json
 # client-facing 
 {
@@ -109,13 +109,15 @@ For example:
 # Client-facing components health
 ## /healthcheck
 
-Applications monitored by this endpoint are considered 'client-facing'. Any disturbences in the response here indicates a big problem. Abacus is currently not accepting all usage documents.
+Applications monitored by this endpoint are considered 'client-facing'. Any disturbances in the response here indicate a big problem. Abacus is currently not accepting all usage documents.
 
 #  Internal health
 ## /healthcheck/internal
 
-Applications monitored by this endpoint are considered 'internal'. Any disturbences in the response here do not indicate a big problem, since Abacus is working with a RabbitMQ Buffer.
+Applications monitored by this endpoint are considered 'internal'. Any disturbances in the response here do not indicate a big problem, since Abacus is working with a RabbitMQ Buffer.
 
 # How to use?
-[call this script](https://github.infra.hana.ondemand.com/cloudfoundry/mac-scripts/blob/26ac6cb209720f5d0458e71d5d525c06420801e0/config/abacus/abacus-healthcheck.sh)
+In order to use Abacus healthchecker, [call this script](https://github.infra.hana.ondemand.com/cloudfoundry/mac-scripts/blob/26ac6cb209720f5d0458e71d5d525c06420801e0/config/abacus/abacus-healthcheck.sh).
 
+|[<<User-Specific Token](User-Specific-Token)|[Home>>](https://github.com/cloudfoundry-incubator/cf-abacus/wiki)|
+ :--------------| ----------------: 
