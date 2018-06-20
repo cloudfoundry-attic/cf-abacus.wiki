@@ -1,10 +1,10 @@
 ## Abstract
 
-Abacus is a system composed of a number of micro-services, where each micro-service exposes a number of REST APIs used by other micro-services and external clients to communicate and exchange data.
+Abacus is a system composed of a number of micro-services, where each micro-service exposes a number of REST APIs, used by other micro-services and external clients to communicate and exchange data.
 
-All endpoints are secured with OAuth. Abacus performs authentication of requests by verifying that incoming requests contain a valid (properly signed, intact, and not expired) OAuth token. Authentication is not enough, however, since any Cloud Foundry user can obtain a valid OAuth token from UAA. This is why authorization is also performed by Abacus, by verifying that the request tokens contain the required set of scopes. Depending on the micro-service and the endpoint being called, these scopes may differ.
+All endpoints are secured with OAuth. Abacus performs authentication of requests by verifying that incoming requests contain a valid (properly signed, intact, and not expired) OAuth token. Authentication is not enough, however, since any Cloud Foundry user can obtain a valid OAuth token from UAA. This is why authorization is also performed by Abacus by verifying that the request tokens contain the required set of scopes. Depending on the micro-service and the endpoint being called, these scopes may differ.
 
-Following is an example of some of the Abacus scopes used.
+Following is an example of some of the Abacus scopes used:
 
 * `abacus.usage.write` - required for API endpoints which mutate data in Abacus.
 * `abacus.usage.read` - required for read-only API endpoints of Abacus.
@@ -188,7 +188,7 @@ An alternative is to concat both, which might be more complete.
 const caller = token.client_id + ':' + (token.user_name || 'non-user');
 ```
 
-| [<<Secure Abacus](Secure-Abacus) | [Home>>](https://github.com/cloudfoundry-incubator/cf-abacus/wiki)|
+| [<<Secure Abacus](Secure-Abacus) | [Healthcheck>>](Healthcheck)
  :--------------| ----------------: 
 
 ## Related Links:
