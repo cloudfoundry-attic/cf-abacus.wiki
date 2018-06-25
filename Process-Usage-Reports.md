@@ -1,4 +1,4 @@
-After you have obtained a Usage Summary Report, it is time to learn how to process it.
+After you have obtained a Usage Summary Report, it is time to parse it.
 
 This is a sample of a Usage Report:
 ```
@@ -26,7 +26,7 @@ The parameters have the following meanings:
 
 `resources` contains breakdown of all resources used in the organization and the plans for these resources. 
 
-You can access a monthly usage for “memory_in_16_gb_blocks” by referring it as follows:
+Next step is to extract a specific metric. For example the "memory_in_16_gb_blocks" metric can be referred as follows:
 1. From resources find resource with `resource_id = c118eae1-92ca-43f7-93a1-eaca74f898bf`
 2. In plans find `plan_id = standard/c118eae1-92ca-43f7-93a1-eaca74f898bf-c118eae1-92ca-43f7-93a1-eaca74f898bf/c118eae1-92ca-43f7-93a1-eaca74f898bf-c118eae1-92ca-43f7-93a1-eaca74f898bf/c118eae1-92ca-43f7-93a1-eaca74f898bf-c118eae1-92ca-43f7-93a1-eaca74f898bf`
 3. Access `aggregated_usage metric = memory_in_16_gb_blocks`
@@ -88,7 +88,7 @@ You can access a monthly usage for “memory_in_16_gb_blocks” by referring it 
 
 > :grey_exclamation: Using indexes to access resources or plans is not a good idea if you have multiple plans as adding or removing plans/metrics/usage might change the order.
 
-Spaces breakdown is pretty similar:
+Doing spaces breakdown is pretty similar:
 
 ```
 "spaces": [
