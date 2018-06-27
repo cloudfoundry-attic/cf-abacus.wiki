@@ -63,7 +63,7 @@ npm run demo
 
 | Code       | Description | 
 | :------------- |:-------------| 
-| 202 | Successful submission of the usage document with no response body |
+| 202 | Usage document is successfully accepted for processing. No response body is returned |
 | 400 | A field in the usage document is missing, i.e the organization field is missing. The response body will have a `JSON` object mentioning the missing field |
 | 403 | Insufficient scope error, encountered when the `resource_id` value is invalid |
 | 404 | A value in one of the ID fields is invalid or is missing |
