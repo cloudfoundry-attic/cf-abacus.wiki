@@ -120,6 +120,7 @@ The [Demo client](https://github.com/cloudfoundry-incubator/cf-abacus/blob/maste
 | Code       | Description |
 | ------------- |:-------------|
 |200  | Report has been successfully obtained. The response body will have a `JSON` object containing details of the report as mentioned in the Abacus documentation |
+| 206 | Report contains partial content. For example missing consumer or space data for particular time of report|
 | 403 | Insufficient scope error encountered when the `resource_id` value is invalid |
 | 404 | Usage is not found |
 | 429 | Too many requests in parallel |
