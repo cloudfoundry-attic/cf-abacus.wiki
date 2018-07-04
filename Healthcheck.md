@@ -47,61 +47,61 @@ Following is an exemplary response:
 # client-facing 
 {
   "abacus-service-dashboard": {
-    "https://abacus-service-dashboard.cf.landscape-dev-sof-qual-lss.sapcloud.io": 200
+    "https://abacus-service-dashboard.cf.<cf-domain>": 200
   },
   "abacus-usage-collector": {
-    "https://abacus-usage-collector.cf.landscape-dev-sof-qual-lss.sapcloud.io": 200
+    "https://abacus-usage-collector.cf.<cf-domain>": 200
   },
   "abacus-broker": {
-    "https://abacus-broker.cf.landscape-dev-sof-qual-lss.sapcloud.io": 200
+    "https://abacus-broker.cf.<cf-domain>": 200
   },
   "abacus-provisioning-plugin": {
-    "https://abacus-provisioning-plugin.cf.landscape-dev-sof-qual-lss.sapcloud.io": 200
+    "https://abacus-provisioning-plugin.cf.<cf-domain>": 200
   },
   "abacus-account-plugin": {
-    "https://abacus-account-plugin.cf.landscape-dev-sof-qual-lss.sapcloud.io": 200
+    "https://abacus-account-plugin.cf.<cf-domain>": 200
   },
   "abacus-usage-reporting": {
-    "https://abacus-usage-reporting-0.cf.landscape-dev-sof-qual-lss.sapcloud.io": 200,
-    "https://abacus-usage-reporting-1.cf.landscape-dev-sof-qual-lss.sapcloud.io": 200,
-    "https://abacus-usage-reporting-2.cf.landscape-dev-sof-qual-lss.sapcloud.io": 200
+    "https://abacus-usage-reporting-0.cf.<cf-domain>": 200,
+    "https://abacus-usage-reporting-1.cf.<cf-domain>": 200,
+    "https://abacus-usage-reporting-2.cf.<cf-domain>": 200
   }
 }
 # client-internal
 {
   "abacus-usage-meter": {
-    "https://abacus-usage-meter.cf.landscape-dev-sof-qual-lss.sapcloud.io": 200
+    "https://abacus-usage-meter.cf.<cf-domain>": 200
   },
   "abacus-usage-accumulator": {
-    "https://abacus-usage-accumulator-0.cf.landscape-dev-sof-qual-lss.sapcloud.io": 200,
-    "https://abacus-usage-accumulator-1.cf.landscape-dev-sof-qual-lss.sapcloud.io": 200,
-    "https://abacus-usage-accumulator-2.cf.landscape-dev-sof-qual-lss.sapcloud.io": 200,
-    "https://abacus-usage-accumulator-3.cf.landscape-dev-sof-qual-lss.sapcloud.io": 200,
-    "https://abacus-usage-accumulator-4.cf.landscape-dev-sof-qual-lss.sapcloud.io": 200,
-    "https://abacus-usage-accumulator-5.cf.landscape-dev-sof-qual-lss.sapcloud.io": 200
+    "https://abacus-usage-accumulator-0.cf.<cf-domain>": 200,
+    "https://abacus-usage-accumulator-1.cf.<cf-domain>": 200,
+    "https://abacus-usage-accumulator-2.cf.<cf-domain>": 200,
+    "https://abacus-usage-accumulator-3.cf.<cf-domain>": 200,
+    "https://abacus-usage-accumulator-4.cf.<cf-domain>": 200,
+    "https://abacus-usage-accumulator-5.cf.<cf-domain>": 200
   },
   "abacus-usage-aggregator": {
-    "https://abacus-usage-aggregator-0.cf.landscape-dev-sof-qual-lss.sapcloud.io": 200,
-    "https://abacus-usage-aggregator-1.cf.landscape-dev-sof-qual-lss.sapcloud.io": 200,
-    "https://abacus-usage-aggregator-2.cf.landscape-dev-sof-qual-lss.sapcloud.io": 200,
-    "https://abacus-usage-aggregator-3.cf.landscape-dev-sof-qual-lss.sapcloud.io": 200,
-    "https://abacus-usage-aggregator-4.cf.landscape-dev-sof-qual-lss.sapcloud.io": 200,
-    "https://abacus-usage-aggregator-5.cf.landscape-dev-sof-qual-lss.sapcloud.io": 200
+    "https://abacus-usage-aggregator-0.cf.<cf-domain>": 200,
+    "https://abacus-usage-aggregator-1.cf.<cf-domain>": 200,
+    "https://abacus-usage-aggregator-2.cf.<cf-domain>": 200,
+    "https://abacus-usage-aggregator-3.cf.<cf-domain>": 200,
+    "https://abacus-usage-aggregator-4.cf.<cf-domain>": 200,
+    "https://abacus-usage-aggregator-5.cf.<cf-domain>": 200
   },
   "abacus-cf-renewer": {
-    "https://abacus-cf-renewer.cf.landscape-dev-sof-qual-lss.sapcloud.io": 200
+    "https://abacus-cf-renewer.cf.<cf-domain>": 200
   },
   "abacus-housekeeper": {
-    "https://abacus-housekeeper.cf.landscape-dev-sof-qual-lss.sapcloud.io": 200
+    "https://abacus-housekeeper.cf.<cf-domain>": 200
   },
   "abacus-eureka-plugin": {
-    "https://abacus-eureka-plugin.cf.landscape-dev-sof-qual-lss.sapcloud.io": 200
+    "https://abacus-eureka-plugin.cf.<cf-domain>": 200
   },
   "abacus-services-bridge": {
-    "https://abacus-services-bridge.cf.landscape-dev-sof-qual-lss.sapcloud.io": 200
+    "https://abacus-services-bridge.cf.<cf-domain>": 200
   },
   "abacus-applications-bridge": {
-    "https://abacus-applications-bridge.cf.landscape-dev-sof-qual-lss.sapcloud.io": 200
+    "https://abacus-applications-bridge.cf.<cf-domain>": 200
   }
 }
 ```
