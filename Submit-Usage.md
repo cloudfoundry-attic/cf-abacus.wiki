@@ -86,6 +86,8 @@ When a get request with the location header is performed, there are three possib
 * 200 with body original usage document: the usage has been successfully processed and it will be included in the report;
 * 200 with body original usage document and an error field: there is a problem with the plan and usage document will not be processed successfully even with retry.
 
+If multiple duplicate usage documents have been submitted, the response contains the first usage document that has been submitted and successfully processed by Abacus. 
+
 | [<< Upload Plan](Upload-Plan) | [Generate Usage Reports >>](Generate-Usage-Reports)|
  :--------------| ----------------: 
 
