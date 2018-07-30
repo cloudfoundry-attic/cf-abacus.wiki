@@ -22,6 +22,9 @@ The service needs to provide their _organization_id_, _space_id_, _consumer_id_,
 Further, the **resource_id**, **plan_id**, and **resource_instance_id** provide the services with a further level of aggregation that can be incorporated. Any distinct values in these fields will allow Abacus to aggregate usage records in a hierarchical method in the following order:  
 _account -> organization -> space -> consumer -> resource -> resource_instance_  
 
+Two Usage Documents are duplicate if they have same values for start, end, organization_id, space_id, consumer_id, resource_id, plan_id and resource_instance_id fields.
+Duplicate usage is ignored from Abacus. Duplicate Usage Document is not processed and the usage data would not be included in the usage report.
+
 The HTTP POST call should address the end point `/v1/metering/collected/usage` on your respective landscapes.  
 
 ## Usage payload
