@@ -35,7 +35,7 @@ The usage is per `organization_id` so we need to provide the same ID for which w
 To update the aggregated values Abacus uses formulas defined in a "plan". We reference to the plan in the payload above, using the `plan_id` and `resource_instance_id`.
 
 
-| [<< Quick Start](Quick-Start) | [Create a Resource Provider>>](Create-a-Resource-Provider)|
+| [<< Quick Start](Quick-Start) | [Resource Provider Scenarios>>](Resource-Provider-Scenarios)|
  :--------------| ----------------: 
 
 ### Related Links:
