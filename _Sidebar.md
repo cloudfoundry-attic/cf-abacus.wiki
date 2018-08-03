@@ -10,6 +10,7 @@
 
 * [Quick Start](Quick-Start) 
 * [Demo: Under the Hood](Under-the-Hood) 
+* [Resource Provider Scenarios>>](Resource-Provider-Scenarios)
 * [Create a Resource Provider](Create-a-Resource-Provider)   
   * [Create a Plan](Create-a-Plan) 
   * [Upload Plan](Upload-Plan) 
