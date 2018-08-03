@@ -2,6 +2,7 @@
 | :--------|:-------------|
 |[**Quick Start**](Quick-Start)|Send usage data and get a consumption report from Abacus.|
 |[**Under the Hood**](Under-the-Hood)|Understand the Quick Start flow.|
+|[**Resource Provider Scenarios**](Resource-Provider-Scenarios)|Learn more about the possible Resource Provider scenarios.|
 |[**Create a Resource Provider:**](Create-a-Resource-Provider)|Create a plan and build Resource Provider application/service.|
 |<ul><li>[**Create a Plan**](Create-a-Plan)</li></ul>|Understand the types of plans and functions and how to create your customized ones.|
 |<ul><li>[**Upload Plan**](Upload-Plan)</li></ul>|Upload your plan to Abacus, using Dashboard or CF CLI.|
