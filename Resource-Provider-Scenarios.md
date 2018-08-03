@@ -145,3 +145,6 @@ Fields:
 * `"resource_instance_id": "na"`
 
    Hardcoded value "na". 
+
+| [<< Under the Hood](Under-the-Hood) | [Create a Resource Provider>>](Create-a-Resource-Provider)|
+ :--------------| ----------------: 
