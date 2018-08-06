@@ -41,11 +41,11 @@ The body of the insert/POST request looks like this:
 ### Temporal
 * **start**
 
-   Start timestamp of the usage. Milliseconds
+   Start timestamp of the usage. UNIX time format in milliseconds since Unix epoch (1970).
 
 * **end**
 
-   End timestamp of the usage. Milliseconds 
+   End timestamp of the usage. UNIX time format in milliseconds since Unix epoch (1970).
 
 ### Resource hierarchy
 * **organization_id**
