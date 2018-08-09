@@ -22,7 +22,7 @@ The service needs to provide their _organization_id_, _space_id_, _consumer_id_,
 Further, the **resource_id**, **plan_id**, and **resource_instance_id** provide the services with a further level of aggregation that can be incorporated. Any distinct values in these fields will allow Abacus to aggregate usage records in a hierarchical method in the following order:  
 _account -> organization -> space -> consumer -> resource -> resource_instance_  
 
-Two Usage Documents are duplicate if they have same values for start, end, organization_id, space_id, consumer_id, resource_id, plan_id and resource_instance_id fields.
+Two Usage Documents are duplicate if they have same values for start, end, organization_id, consumer_id, resource_id, plan_id and resource_instance_id fields.
 Duplicate usage is ignored from Abacus. Duplicate Usage Document is not processed and the usage data would not be included in the usage report.
 
 The HTTP POST call should address the end point `/v1/metering/collected/usage` on your respective landscapes.  
@@ -87,7 +87,31 @@ If the usage document is successfully submitted, a Location header is returned i
 When a get request with the location header is performed, there are three possible responses :
 * 404 not found: the usage document has not been processed yet;
 * 200 with body original usage document: the usage has been successfully processed and it will be included in the report;
-* 200 with body original usage document and an error field: there is a problem with the plan and usage document will not be processed successfully even with retry.
+* 200 with body original usage document and an error field. The error could be: 
+   * a problem with metering plan.   
+   * the usage is out of slack
+and the usage document will not be processed successfully even with retry.
+```
+{
+    "consumer_id" : "consumer-id",
+    "space_id" : "space-guid",
+    "organization_id" : "org-guid",
+    "resource_id" : "resource-id",
+    "resource_instance_id" : "resource-instance-id",
+    "plan_id" : "standard",
+    "start" : 1529409600000.0,
+    "end" : 1530360000000.0,
+    "measured_usage" : [ 
+        {
+            "measure" : "Sample-Unit",
+            "quantity" : 200
+        }
+    ]
+    "error" : {
+        "isPlanBusinessError" : true
+    }
+}
+```
 
 If multiple duplicate usage documents have been submitted, the response contains the first usage document that has been submitted and successfully processed by Abacus. 
 
