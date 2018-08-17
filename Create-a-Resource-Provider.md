@@ -56,7 +56,7 @@ To update the aggregated values Abacus uses formulas defined in a "plan". We ref
 We need to develop and upload the plan to Abacus, so let's start by creating our first plan ...
 
 
-| [<<Resource Provider Scenarios](Resource-Provider-Scenarios) | [Create a Plan >>](Create-a-Plan)|
+| [<< Under the Hood](Under-the-Hood) | [Create a Plan >>](Create-a-Plan)|
  :--------------| ----------------: 
 
 ## Related Links:
