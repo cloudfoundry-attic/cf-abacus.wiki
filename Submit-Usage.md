@@ -17,7 +17,7 @@ The service needs to provide their _organization_id_, _space_id_, _consumer_id_,
 - **consumer_id** represents the ID of the app that is consuming the resource.  
 - **resource_id** refers to the identifier of the service.  
 - **plan_id** refers to the ID of the plan that Abacus is going to use.  
-- **resource_instance_id** refers to the tenant that is running on the resource, which is going to be metered.  
+- **resource_instance_id** can be either service instance guid (for Service Brokers) or guid identifying the tenant using the resource.  
 
 Further, the **resource_id**, **plan_id**, and **resource_instance_id** provide the services with a further level of aggregation that can be incorporated. Any distinct values in these fields will allow Abacus to aggregate usage records in a hierarchical method in the following order:  
 _account -> organization -> space -> consumer -> resource -> resource_instance_  
