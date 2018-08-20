@@ -30,7 +30,7 @@ Next step is to extract a specific metric. For example the "memory_in_16_gb_bloc
 1. From resources find resource with `resource_id = c118eae1-92ca-43f7-93a1-eaca74f898bf`
 2. In plans find `plan_id = standard/c118eae1-92ca-43f7-93a1-eaca74f898bf-c118eae1-92ca-43f7-93a1-eaca74f898bf/c118eae1-92ca-43f7-93a1-eaca74f898bf-c118eae1-92ca-43f7-93a1-eaca74f898bf/c118eae1-92ca-43f7-93a1-eaca74f898bf-c118eae1-92ca-43f7-93a1-eaca74f898bf`
 3. Access `aggregated_usage metric = memory_in_16_gb_blocks`
-4. Open windows[4][0] – current month. Check [time windows](../Time-Windows) page for more info.
+4. Open windows[4][0] – current month. Check [time windows](./Time-Windows) page for more info.
 
 ```
 {
