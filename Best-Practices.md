@@ -19,6 +19,9 @@ Due to limitation in current Abacus implementation, it's best to update plans as
 ## Time-based Metrics
 If you want to provide time-based metrics, you need to consider a "renewer component", that should take care of resubmitting cross-month usage data. This is required as Abacus uses different databases for each month.
 
+If you use time-based metrics, you will only be able to see the usage in the daily window that corresponds to the `end` property of your usage. It will be present in the monthly usage report aggregation but will not be propagated in ongoing daily windows. 
+If this was not the case, posting start for time-based metric would mean you’ll be able to see it in each daily window in the future until you post stop event. 
+
 ## Handling responses
 
 Abacus can return:
