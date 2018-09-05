@@ -117,7 +117,7 @@ Applications monitored by this endpoint are considered 'client-facing'. Any dist
 Applications monitored by this endpoint are considered 'internal'. Any disturbances in the response here do not indicate a big problem, since Abacus is working with a RabbitMQ Buffer.
 
 # How to use?
-In order to use Abacus healthchecker, [call this script](https://gist.github.com/astefanova/384e29415a593e255dec15b216741e2a).
+In order to use Abacus healthchecker, [call this script](https://github.infra.hana.ondemand.com/cloudfoundry/mac-scripts/blob/master/config/abacus/abacus-healthcheck.sh).
 
 |[<<User-Specific Token](User-Specific-Token)|[Home>>](https://github.com/cloudfoundry-incubator/cf-abacus/wiki)|
  :--------------| ----------------: 
