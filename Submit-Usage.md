@@ -26,7 +26,7 @@ Two Usage Documents are duplicate if they have same values for start<sup>*</sup>
 Duplicate usage is ignored from Abacus. Duplicate Usage Document is not processed and the usage data would not be included in the usage report.
 
 The service may also provide an _optional_ field.
-- **dedup_id_** it is used if the Resource provider needs to submit multiple usages with the same values for start<sup>*</sup> , end, organization_id, consumer_id, resource_id, plan_id and resource_instance_id fields, without that leading to duplicate usage.
+- **dedup_id** it is used if the Resource provider needs to submit multiple usages with the same values for start<sup>*</sup> , end, organization_id, consumer_id, resource_id, plan_id and resource_instance_id fields, without that leading to duplicate usage.
 <br>_Note:_ Have in mind that if you send two usage documents with the same _dedup_id_, but different _organization_id_, _consumer_id_, _plan_id_, _resource_id_ and _resource_instance_id_ information, they will be treated as different documents.
 
 
