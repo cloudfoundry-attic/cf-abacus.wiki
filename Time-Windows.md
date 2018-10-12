@@ -49,10 +49,13 @@ A conceptual representation as a JSON of the above object may look like:
 
 **_Note:_** The structure above does not exist, it is used to make things easier to explain. Abacus provides a few helpful functions in the [timewindow module](https://github.com/cloudfoundry-incubator/cf-abacus/tree/master/lib/utils/timewindow).
 
+
+
 In the _month_ dimension, we have a quantity of 31 for the whole month of January. In the day usage, we have a quantity of 1 for the day of January 31st, 30th, 29th, 28th, and 27th. A null means that there is no quantity in that particular time.
 
 The purpose of keeping track of the previous days is to allow a submission of usage up to several days late. When usage is retrieved, it has a processed time in milliseconds. Those previous indices are saying "I know of all this usage at the processed time". If Abacus allows submission up to 5 days late, the date when a Report Consumer can get the most up-to-date data for the whole month of January is February 4th.
 
+**_Note:_** Abacus supports only months and day windows. The seconds, minutes and hours windows are disabled and left for backward compatibility. That's why they'll always contain `null`.
 
 <details>
 <summary>Example: Charting usage</summary>
