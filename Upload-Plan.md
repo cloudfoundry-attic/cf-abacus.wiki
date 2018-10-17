@@ -87,7 +87,7 @@ The [default plan schema](https://github.com/cloudfoundry-incubator/cf-abacus/bl
              "name": "storage",
              "unit": "GIGABYTE",
              "type": "discrete",
-             "meter": "(m) => new BigNumber(m.storage).div(1073741824).toNumber()",
+             "meter": "(m) => new BigNumber(m.storage || 0).div(1073741824).toNumber()",
              "accumulate": "(a, qty, start, end, from, to, twCell) => end < from || end >= to ? null : Math.max(a, qty)"
            }
          ]
