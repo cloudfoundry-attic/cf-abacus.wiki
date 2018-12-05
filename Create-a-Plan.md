@@ -76,7 +76,7 @@ Calculates Max value of `agent_count` measure.
       "name": "users",
       "unit": "users",
       "type": "discrete",
-      "meter": "(m) => new BigNumber(m.agent_count).toNumber()",
+      "meter": "(m) => new BigNumber(m.agent_count || 0).toNumber()",
       "accumulate": "((a, qty, start, end, from, to, twCell) => end < from || end >= to ? null : Math.max(a, qty))"
     }
   ]
@@ -101,7 +101,7 @@ Abacus does not support `average` out of the box, but this is easily implemented
       "name": "store",
       "unit": "GIGABYTE",
       "type": "discrete",
-      "meter": "(m) => new BigNumber(m.store).div(1073741824).toNumber()",
+      "meter": "(m) => new BigNumber(m.store || 0).div(1073741824).toNumber()",
       "accumulate": "(a, current) => a ? { sum: a.sum + current, count: a.count + 1 } : { sum: current, count: 1 }",
       "aggregate": "(a, previous, current) => current",
       "summarize": "(t, qty) => qty ? new BigNumber(qty.sum).div(qty.count).toNumber() : 0"
@@ -176,7 +176,7 @@ Here we are summing several kinds of transactions (`charges`, `refunds`, `others
   ],
   "metrics": [
     {
-       "meter" : "(m) => new BigNumber(m.storage).toNumber()",
+       "meter" : "(m) => new BigNumber(m.storage || 0).toNumber()",
        "accumulate" : "(a, current) => a ? { sum: a.sum + current, count: a.count + 1 } : { sum: current, count: 1 }",
        "aggregate" : "(a, previous, current) => current",
        "summarize" : "(t, qty) => qty ? new BigNumber(qty.sum).div(qty.count).toNumber() : 0",
@@ -185,7 +185,7 @@ Here we are summing several kinds of transactions (`charges`, `refunds`, `others
        "unit" : "GIGABYTE"
     },
     {
-       "meter" : "(m) => new BigNumber(m.storage).toNumber()",
+       "meter" : "(m) => new BigNumber(m.storage || 0).toNumber()",
        "type" : "discrete",
        "name" : "sum",
        "unit" : "GIGABYTE"
