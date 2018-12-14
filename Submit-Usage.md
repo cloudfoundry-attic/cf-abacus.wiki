@@ -7,7 +7,7 @@ You can also submit your usage by selecting the **_Create and send usage documen
 With respect to the _start_ and _end timestamp_, there are several points to note:
 
 * The _start timestamp_ should have a value numerically smaller or even the _end timestamp_.
-* The _end timestamp_ should be no greater than the current day, or it will not be processed.
+* The _end timestamp_ should be no greater than the current day, otherwise it will not be processed.
 * [Slack Window](Slack-Window) –  specifies the amount of time by which a usage document can be submitted late.
 
 There is no _UPDATE_ or _DELETE API_ available. Data is maintained with the principles of bookkeeping.
